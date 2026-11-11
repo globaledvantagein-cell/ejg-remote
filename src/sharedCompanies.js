@@ -11,15 +11,25 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), 'ats', 'shared-companies.json');
+const DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), 'ats');
+// shared-companies.json: the German pipeline's boards (sync-main-companies.js).
+// extra-companies.json: public directories, e.g. the LastRound AI ATS Company
+// Directory (CC BY 4.0, datahub.io/lastroundai-hiring-data), added 11 Nov 2026.
+const FILES = ['shared-companies.json', 'extra-companies.json'];
 
 let shared = null;
 function load() {
     if (shared) return shared;
-    try {
-        shared = JSON.parse(fs.readFileSync(FILE, 'utf8'));
-    } catch {
-        shared = {};
+    shared = {};
+    for (const file of FILES) {
+        try {
+            const data = JSON.parse(fs.readFileSync(path.join(DIR, file), 'utf8'));
+            for (const [platform, list] of Object.entries(data)) {
+                if (Array.isArray(list)) shared[platform] = [...(shared[platform] || []), ...list];
+            }
+        } catch {
+            // missing or unreadable file: that source simply adds nothing
+        }
     }
     return shared;
 }
