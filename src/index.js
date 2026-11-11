@@ -36,7 +36,8 @@ import * as personio from './ats/personio.js';
 import * as smartRecruiters from './ats/smartRecruiters.js';
 import * as teamtailor from './ats/teamtailor.js';
 
-import { isWhitelistedCountry, isFullyRemote, hasRestriction, hasPositiveSignal } from './remote/remoteFilter.js';
+import { isWhitelistedCountry, isFullyRemote, hasRestriction, hasPositiveSignal, classifyRemoteLocation } from './remote/remoteFilter.js';
+import { mergeSharedCompanies } from './sharedCompanies.js';
 import { categorizeFromTitle, buildDedupKey, normalizeCountryCode } from './remote/remoteSaver.js';
 import { resolveAll } from './remote/filterNormalizer.js';
 import { deriveExperienceLevelFromTitle, deriveIsEntryLevelFromTitle } from './utils/jobFields.js';
@@ -205,25 +206,24 @@ function buildJobDocument(ats, job, sourceSlug) {
 }
 
 /**
- * True when a Location string describes a role with NO geographic restriction.
+ * Location gate (8 Nov 2026).
  *
- * isFullyRemote() reads WorkplaceType, which normalizeWorkplaceType() derives
- * with a `lower.includes('remote')` test — so "Remote - US" normalises to
- * "Remote" and sails through. The Location field is where the restriction
- * actually survives, and it is the only place it can be seen.
+ * The English-speaking country lock stays first: jobs from those markets are
+ * written in English, so this pipeline needs no AI language check. Within it,
+ * a Location of bare "Remote", global ("Anywhere", "Worldwide") or Europe
+ * ("Remote - Europe", "EMEA", "CET") is open to someone living in Germany.
+ * Before, only bare "Remote" passed, so a US company's "Remote - EMEA" role
+ * was thrown away as geo-locked. "Remote - US", "Remote, Japan" stay rejected;
+ * Germany is left to the German pipeline (it routes its remote roles here).
  *
- *   ""                       → accept (many ATSs omit Location for global roles)
- *   "Remote" / "  remote  "  → accept
- *   "Remote - US"            → reject
- *   "Remote, United Kingdom" → reject
- *   "New York"               → reject
- *
- * Deliberately strict: anything beyond the bare word is a qualifier, and a
- * qualifier means somebody somewhere cannot take the job.
+ * @returns {'ok'|'filtered'|'geo'}
  */
-function isGlobalRemoteLocation(rawLocation) {
-    const cleaned = String(rawLocation ?? '').trim().toLowerCase();
-    return cleaned === '' || cleaned === 'remote';
+function locationVerdict(ats, job) {
+    if (!isWhitelistedCountry(ats.extractCountry(job))) return 'filtered';
+    const scope = classifyRemoteLocation(ats.extractLocation(job));
+    if (scope === 'bare' || scope === 'global' || scope === 'europe') return 'ok';
+    if (scope === 'germany') return 'filtered';
+    return 'geo';
 }
 
 // ─── Phase 2: per-company work ────────────────────────────────────────────────
@@ -330,23 +330,23 @@ async function processCompanyJobs(db, ats, result, ctx) {
         }
 
         try {
-            // 1. Country whitelist — free, and kills the overwhelming majority.
-            if (!isWhitelistedCountry(ats.extractCountry(rawJob))) {
-                bump('filtered');
-                continue;
-            }
-
-            // 2. Remote check — also free. Hybrid and Onsite are rejected.
+            // 1. Remote check — free. Hybrid and Onsite are rejected.
             if (!isFullyRemote(ats.extractWorkplaceType(rawJob), ats.extractIsRemote(rawJob))) {
                 bump('filtered');
                 continue;
             }
 
-            // 2b. isFullyRemote passed — now verify the Location carries no
-            //     geographic qualifier. Checked here, before enrichment, so an
-            //     obviously geo-locked posting never costs a network request.
+            // 2. Location gate (see locationVerdict): English-speaking country
+            //    lock first, then bare / global / Europe locations pass and
+            //    "Remote - US", "Remote, Japan" are geo-locked. Before enrichment, so
+            //    an obviously geo-locked posting never costs a network request.
             const rawLocation = ats.extractLocation(rawJob);
-            if (!isGlobalRemoteLocation(rawLocation)) {
+            const rawVerdict = locationVerdict(ats, rawJob);
+            if (rawVerdict === 'filtered') {
+                bump('filtered');
+                continue;
+            }
+            if (rawVerdict === 'geo') {
                 console.log(
                     '[RemoteFilter] Rejected geo-locked: "%s" — %s at %s',
                     rawLocation,
@@ -373,7 +373,12 @@ async function processCompanyJobs(db, ats, result, ctx) {
             // empty on the list payload and only populate it here, so the raw
             // check above would have waved those through as "no location".
             const enrichedLocation = ats.extractLocation(job);
-            if (!isGlobalRemoteLocation(enrichedLocation)) {
+            const enrichedVerdict = locationVerdict(ats, job);
+            if (enrichedVerdict === 'filtered') {
+                bump('filtered');
+                continue;
+            }
+            if (enrichedVerdict === 'geo') {
                 console.log(
                     '[RemoteFilter] Rejected geo-locked: "%s" — %s at %s',
                     enrichedLocation,
@@ -460,7 +465,8 @@ async function processAts(db, ats, ctx) {
     const atsName = ats.ATS_NAME;
     const startedAt = Date.now();
 
-    const allSlugs = ats.COMPANY_SLUGS;
+    // Own list + the German pipeline's boards for the same platform (shared-companies.json).
+    const allSlugs = mergeSharedCompanies(atsName, ats.COMPANY_SLUGS, slugOf);
     const slugs = COMPANY_LIMIT === null ? allSlugs : allSlugs.slice(0, COMPANY_LIMIT);
     const concurrency = CONCURRENCY_BY_ATS[atsName] ?? DEFAULT_CONCURRENCY;
 

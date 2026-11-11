@@ -25,6 +25,10 @@ const JOBS_COLLECTION = 'remoteJobs';
 // has genuinely left the ATS become eligible again rather than blacklisting an
 // ID for all time.
 const REJECT_COLLECTION = 'remoteRejectCache';
+// Version of the location rule a rejection was made under. 8 Nov 2026 (v2):
+// "Remote - Europe", "EMEA", "Anywhere" now pass, so v1 rejections (no field)
+// are ignored and those jobs get re-checked once; v2 ones are honoured.
+export const REJECT_RULE_VERSION = 2;
 
 /**
  * Loads every remembered rejection.
@@ -34,7 +38,7 @@ const REJECT_COLLECTION = 'remoteRejectCache';
  */
 export async function loadRejectCache(db) {
     const docs = await db.collection(REJECT_COLLECTION)
-        .find({}, { projection: { JobID: 1, dedupKey: 1 } })
+        .find({ ruleVersion: { $gte: REJECT_RULE_VERSION } }, { projection: { JobID: 1, dedupKey: 1 } })
         .toArray();
 
     const rejectedJobIds = new Set();
@@ -167,7 +171,7 @@ export async function saveRejectionsBulk(db, rejections, cache) {
             updateOne: {
                 filter: { JobID: jobId },
                 update: {
-                    $set: { JobID: jobId, dedupKey: dedupKey ?? null },
+                    $set: { JobID: jobId, dedupKey: dedupKey ?? null, ruleVersion: REJECT_RULE_VERSION },
                     $setOnInsert: { createdAt: now },
                 },
                 upsert: true,

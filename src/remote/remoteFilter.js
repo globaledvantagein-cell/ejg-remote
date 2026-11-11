@@ -203,6 +203,41 @@ export function hasRestriction(descriptionText) {
     return { restricted: false };
 }
 
+// ─── Location scope ───────────────────────────────────────────────────────────
+//
+// What a remote role's Location string says about WHERE the candidate may live.
+// Before 8 Nov 2026 only "" and "Remote" were accepted, so "Remote - Europe",
+// "Remote (EMEA)", "Anywhere" and "Worldwide" were all thrown away as geo-locked,
+// although a candidate in Germany can take every one of them.
+//
+//   'bare'    ""  "Remote"  "Fully remote"     → no qualifier; country whitelist decides
+//   'global'  "Anywhere"  "Worldwide"  "Remote - Global"
+//   'europe'  "Remote - Europe"  "EMEA"  "Remote, EU"  "CET ±2"  "DACH"
+//   'germany' "Remote - Germany"  "Berlin (Remote)"  → the German pipeline's job
+//   'other'   "Remote - US"  "Remote, Japan"  "LATAM"  "Toronto" → geo-locked
+//
+// A list naming Europe/global anywhere counts as open ("Remote - US or Europe").
+
+const GLOBAL_SCOPE = /\b(?:anywhere|worldwide|world[\s-]?wide|global(?:ly)?|international|any\s+(?:location|country|where)|all\s+(?:countries|locations)|work\s+from\s+anywhere)\b/;
+const EUROPE_SCOPE = /\b(?:europe|european|eu|e\.u\.|eea|emea|dach|cet|cest|central\s+europe(?:an)?(?:\s+time)?|gmt\s*[+±]\s*[0-3]|utc\s*[+±]\s*[0-3]|european\s+time\s*zones?)\b/;
+const GERMANY_SCOPE = /\b(?:germany|deutschland|berlin|munich|m[üu]nchen|hamburg|frankfurt|cologne|k[öo]ln|stuttgart|d[üu]sseldorf|leipzig|dresden|hanover|hannover|nuremberg|n[üu]rnberg|bremen|essen|dortmund|bonn|mannheim|karlsruhe)\b/;
+// Words that only restate "remote" and say nothing about place.
+const REMOTE_WORDS = /\b(?:fully|100\s*%|full[\s-]time|part[\s-]time|remote(?:ly)?|work\s+from\s+home|wfh|home[\s-]?(?:office|based)|telecommute|distributed|virtual|flexible|location)\b/g;
+
+/**
+ * @param {string|null|undefined} rawLocation
+ * @returns {'bare'|'global'|'europe'|'germany'|'other'}
+ */
+export function classifyRemoteLocation(rawLocation) {
+    const text = String(rawLocation ?? '').toLowerCase().replace(/\s+/g, ' ').trim();
+    if (!text) return 'bare';
+    if (GLOBAL_SCOPE.test(text)) return 'global';
+    if (EUROPE_SCOPE.test(text)) return 'europe';
+    if (GERMANY_SCOPE.test(text)) return 'germany';
+    const rest = text.replace(REMOTE_WORDS, ' ').replace(/[^a-z]+/g, ' ').trim();
+    return rest ? 'other' : 'bare';
+}
+
 // Phrases that actively confirm a role is open to Germany/Europe. These do not
 // filter anything today — they are recorded so quality ranking can prefer jobs
 // with explicit European intent over jobs that merely lack a red flag.

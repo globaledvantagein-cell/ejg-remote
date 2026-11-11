@@ -1,0 +1,11804 @@
+{
+ "syncedAt": "2026-11-08T05:46:41.944Z",
+ "greenhouse": [
+  "airbnb",
+  "stripe",
+  "figma",
+  "airtable",
+  "gitlab",
+  "reddit",
+  "pinterest",
+  "twitch",
+  "deliveryhero",
+  "getaround",
+  "wolt",
+  "personio",
+  "contentful",
+  "celonis",
+  "adjust",
+  "signavio",
+  "sennder",
+  "n26",
+  "gorillas",
+  "flink",
+  "trade-republic",
+  "taxfix",
+  "raisin",
+  "heyjobs",
+  "omio",
+  "scalablecapital",
+  "eyeo",
+  "jimdo",
+  "shopify",
+  "datadog",
+  "notion",
+  "miro",
+  "zapier",
+  "asana",
+  "dropbox",
+  "docusign",
+  "confluent",
+  "databricks",
+  "snowflake",
+  "hashicorp",
+  "cloudflare",
+  "mongodb",
+  "elastic",
+  "okta",
+  "zendesk",
+  "hubspot",
+  "intercom",
+  "segment",
+  "amplitude",
+  "mixpanel",
+  "launchdarkly",
+  "pagerduty",
+  "sumo-logic",
+  "new-relic",
+  "splunk",
+  "dynatrace",
+  "doctolib",
+  "sumup",
+  "flix",
+  "jetbrains",
+  "ionos",
+  "helsing",
+  "isaraerospace",
+  "staffbase",
+  "moia",
+  "freenow",
+  "scout24",
+  "parloa",
+  "autoscout24",
+  "trustpilot",
+  "finanzcheck",
+  "nice",
+  "grafanalabs",
+  "catawiki",
+  "navvis",
+  "clickhouse",
+  "flaconi",
+  "moonfare",
+  "trivago",
+  "adyen",
+  "zscaler",
+  "anaplan",
+  "think-cell",
+  "commercetools",
+  "grover",
+  "pleo",
+  "apaleo",
+  "idnow",
+  "typeform",
+  "dataiku",
+  "workato",
+  "mirakl",
+  "bitpanda",
+  "tanium",
+  "smartsheet",
+  "anydesk",
+  "spryker",
+  "strato",
+  "fivetran",
+  "tripadvisor",
+  "fireblocks",
+  "bitgo",
+  "beyondtrust",
+  "tekla",
+  "adahealth",
+  "qualtrics",
+  "sofi",
+  "riotgames",
+  "udemy",
+  "klaviyo",
+  "cultureamp",
+  "planradar",
+  "five9",
+  "wooga",
+  "braze",
+  "bloomreach",
+  "konux",
+  "jfrog",
+  "cockroachlabs",
+  "scaleai",
+  "algolia",
+  "veracode",
+  "wrike",
+  "zuora",
+  "propstack",
+  "pendo",
+  "hellofresh",
+  "getyourguide",
+  "solarisbank",
+  "dept",
+  "remotecom",
+  "formlabs",
+  "caronsale",
+  "hubspotjobs",
+  "talonone",
+  "superchat",
+  "mozilla",
+  "hive",
+  "linkedinjobs",
+  "ebury",
+  "valtech",
+  "marvelfusion",
+  "toogoodtogo",
+  "tide",
+  "gigs",
+  "spire",
+  "flatironhealth",
+  "ivalua",
+  "cognite",
+  "pandadoc",
+  "ledgy",
+  "samsara",
+  "flexport",
+  "forter",
+  "rubrik",
+  "vay",
+  "relex",
+  "gostudent",
+  "chainguard",
+  "wunderflats",
+  "prophet",
+  "agency",
+  "newrelic",
+  "temporaltechnologies",
+  "sumologic",
+  "anthropic",
+  "urbansportsclub",
+  "blacklane",
+  "ecoworks",
+  "oliver",
+  "coalition",
+  "singlestore",
+  "shifttechnology",
+  "mentimeter",
+  "scandit",
+  "mattermost",
+  "traderepublic",
+  "project44",
+  "descope",
+  "storyblok",
+  "jamf",
+  "postman",
+  "solarwinds",
+  "kayak",
+  "playlist",
+  "ireland",
+  "artefact",
+  "gallup",
+  "goodman",
+  "onemedical",
+  "quince",
+  "mullins",
+  "tulip",
+  "braineffectjobs",
+  "eucalyptus",
+  "asm",
+  "octagon",
+  "berlinbrands",
+  "equipmentsharecom",
+  "monks",
+  "fetch",
+  "fender",
+  "airship",
+  "staged",
+  "spektrum",
+  "flipp",
+  "janes",
+  "teampicnic",
+  "wppmedia",
+  "speechify",
+  "alixpartners",
+  "cfoinsights",
+  "ionos2",
+  "veeamsoftware",
+  "blackforestlabs",
+  "emnify",
+  "auterion",
+  "atolls",
+  "dkbcodefactory",
+  "headborneai",
+  "verifone",
+  "airup",
+  "stackadapt",
+  "boxinc",
+  "unframe",
+  "forvismazars",
+  "andurilindustries",
+  "intersystems",
+  "thequalitygroupgmbh2",
+  "suitsupply",
+  "ogilvygermany",
+  "via",
+  "brunswickgroup",
+  "cresta",
+  "wizinc",
+  "de-coalition",
+  "akqa",
+  "realtimeboardglobal",
+  "purestorage",
+  "internationalcopyrightenterpriseservices",
+  "thoughtworks",
+  "thefork",
+  "thequalitygroupgmbh1",
+  "rocketfactoryaugsburgag",
+  "kayzen",
+  "onlinebirdsgmbhen",
+  "appinio",
+  "capgeminideutschlandgmbh",
+  "projectaservicesgmbhcokg",
+  "arxroboticsgmbh",
+  "feverup",
+  "capco",
+  "avimedical",
+  "nebius",
+  "aloyoga",
+  "unitedmedia",
+  "tripactions",
+  "planetlabs",
+  "smavagmbh",
+  "gympass",
+  "alpineeagle",
+  "wayve",
+  "axon",
+  "mediabrands",
+  "betterhelp",
+  "lanesplanes",
+  "awin",
+  "firstglobalmanagementservicesinc",
+  "audibenehearcom",
+  "lucanetgroup",
+  "gotion",
+  "intrinsicrobotics",
+  "tripledotstudios",
+  "lucidmotors",
+  "wpp",
+  "corcepttherapeutics",
+  "traderepublicbank",
+  "engineeringatgigs",
+  "butternutbox",
+  "classpass",
+  "netskope",
+  "referralsuseonly",
+  "quixquantumbv",
+  "esri",
+  "applovin",
+  "diligentcorporation",
+  "geotab",
+  "zetaglobal",
+  "tenstorrent",
+  "sentinellabs",
+  "asteralabs",
+  "enchargeai36",
+  "vercel",
+  "knowbe4",
+  "landor",
+  "fgsglobal",
+  "opentable",
+  "payhawkio",
+  "pfm",
+  "platformsh",
+  "precisionmedicinegroup",
+  "soundcloud71",
+  "venturatravel",
+  "onrunning",
+  "appian",
+  "axs",
+  "catonetworks",
+  "charlesriverassociates",
+  "bluefishai",
+  "cvx",
+  "liveperson",
+  "rti",
+  "theorchard",
+  "schrdinger",
+  "unybrands",
+  "whalarinc",
+  "redwoodsoftware",
+  "sonyinteractiveentertainmentglobal",
+  "simscale",
+  "acadiapharmaceuticals",
+  "bdainc",
+  "cannondale",
+  "castaigroupinc",
+  "coveoen",
+  "eositsolutions",
+  "feedzai",
+  "lenusehealth",
+  "nielenschuman",
+  "neo4j",
+  "mintel",
+  "gongio",
+  "okx",
+  "opswat",
+  "realchemistry",
+  "sonicwall",
+  "phiture",
+  "remotereferralboardinternaluseonly",
+  "sparetech",
+  "talkdesk2",
+  "onetrust",
+  "tenableinc",
+  "veracyte",
+  "xometryeurope",
+  "lastpass",
+  "telnyx54",
+  "airspace",
+  "accenturefederalservices",
+  "alamarbiosciences",
+  "agecareers",
+  "altamiratechnologies",
+  "aperaaiinc",
+  "appdirect",
+  "archer56",
+  "bitmovin",
+  "blackduck",
+  "beelinemedicines",
+  "brandwatch",
+  "broadsign",
+  "buynomics",
+  "c3iot",
+  "cision",
+  "catapultsports",
+  "cloudbeds",
+  "cyluscybersecurity",
+  "duettoresearch",
+  "elementbiosciences",
+  "harnessinc",
+  "fastly",
+  "guardsquare",
+  "headoutcareers",
+  "humansignal",
+  "headoutlinkedin",
+  "inmobi",
+  "iterativehealth",
+  "cognism",
+  "kaseya",
+  "mitratech",
+  "miqdigital",
+  "movableink",
+  "nintex",
+  "pacvue",
+  "ipfabric",
+  "nlcventures",
+  "pqshield",
+  "recycleye",
+  "refeyn",
+  "retailnext",
+  "preciselyinternationaljobs",
+  "sezzle",
+  "skillsoft",
+  "soldejaneiro",
+  "showpad",
+  "taboola",
+  "wekatest",
+  "yext",
+  "yousician",
+  "oneacrefund",
+  "verkada",
+  "wundermanthompson",
+  "minitab",
+  "evernest",
+  "gropyus",
+  "rubyhotels",
+  "indiecampers",
+  "kinexon",
+  "simtrabps",
+  "proalphagroup",
+  "privateequityinsights",
+  "mindsquareag",
+  "wongdoody",
+  "crfamilyofcompanies",
+  "revolutionmedicines",
+  "alaika",
+  "grey",
+  "thirdbridge",
+  "sharkninjaoperatingllc",
+  "michelscorporation",
+  "orcristtechnologies",
+  "ogilvy",
+  "clariness",
+  "constructortech",
+  "cmbluenergyag",
+  "sohohouseco",
+  "numagroupgmbh",
+  "aircallioinc",
+  "amoriabond",
+  "sonymusicentertainment",
+  "florafoodgroup",
+  "verve",
+  "swissitsecuritygroup",
+  "4lu44n1n37w012k",
+  "enmacc",
+  "artefactlinkedin",
+  "baringa",
+  "mewssystems",
+  "mirumpharmaceuticals",
+  "zattoo",
+  "avepoint",
+  "shopfully",
+  "secretariatadvisorsllc",
+  "crewmeister",
+  "sonymusicde",
+  "bursonglobalcareers",
+  "affinidi",
+  "alphasights",
+  "banyansoftware",
+  "alphafmcroles",
+  "efihr",
+  "engelhart",
+  "kao",
+  "smartlyio",
+  "reolink",
+  "sprengnetter",
+  "examplecorpsandbox",
+  "smxtech",
+  "svetness",
+  "charles",
+  "inceptive",
+  "phenogyeuropegmbh",
+  "interbrand",
+  "remotewoman",
+  "readdle70",
+  "rtbhouse",
+  "seyond",
+  "zam",
+  "scbitdefendersrl",
+  "warburgpincusllc",
+  "logicmonitor",
+  "atariinc",
+  "adjustjobs",
+  "atricure",
+  "barbaricum",
+  "bybit",
+  "cloudbedsthirdpartyboard",
+  "jackmortonworldwide",
+  "ecosio",
+  "leasingmarkt",
+  "kadmos3",
+  "kaizengaming",
+  "swissitgermany",
+  "yondrgroup",
+  "velocityelectronics",
+  "viralnation",
+  "prisma6",
+  "portwest",
+  "appviewx",
+  "autoproff",
+  "axicom",
+  "cargoo",
+  "butterflynetwork",
+  "clevr",
+  "constructorknowledg",
+  "connectwise",
+  "blueprintmedicines",
+  "dna",
+  "digitalocean98",
+  "dominodatalab",
+  "druva",
+  "emplifi",
+  "eqtpartners",
+  "fschumacherco",
+  "hunterdouglas",
+  "interworks",
+  "jointqg",
+  "koddi",
+  "maxcessinternational",
+  "mbarecruitingcra",
+  "hasbro",
+  "netcracker",
+  "moltonbrown",
+  "ntconcepts",
+  "nscaleoperationsukltd",
+  "ompexternaljobboards",
+  "phenogyag",
+  "putnamassociatesllc",
+  "saasgroup",
+  "sedo",
+  "pokaeu",
+  "sonatus",
+  "teneolinkedin",
+  "thehutgroup",
+  "theriversidecompany",
+  "teneo",
+  "ubiquiti",
+  "thevitacococompany",
+  "ultragenyxpharmaceutical",
+  "yubico",
+  "zyngacareers",
+  "openenergytransition",
+  "locusrobotics",
+  "coreview",
+  "designbridge",
+  "thinkcellsoftware",
+  "webershandwick",
+  "rocketfactoryaugsburgag_de",
+  "beat81",
+  "onlinebirdsgmbh",
+  "digitalservice",
+  "nlighten",
+  "sitsgroup",
+  "berylls",
+  "constructorknowledgelabs",
+  "thesocialhub",
+  "sfweb",
+  "terraquantum",
+  "ultratendency",
+  "eterniteamgmbh",
+  "soficonv",
+  "hourglasscosmetics",
+  "openup",
+  "attotude",
+  "bakerhicks",
+  "eggai",
+  "eunetworks",
+  "highradius",
+  "phagenesisltd",
+  "secondfoundation",
+  "swordhealth",
+  "xntltd",
+  "bioptimus-careers",
+  "globaldimensionsllc",
+  "agilerobotsse",
+  "commvault",
+  "bwessmanagementgmbh",
+  "coreweaveu",
+  "dragos",
+  "alnylampharmaceuticals",
+  "deliveroo",
+  "84674th44metrea9999",
+  "auto1group",
+  "boomilp",
+  "bridgebio",
+  "castrol",
+  "conga",
+  "cribl",
+  "dotmatics",
+  "endorlabs",
+  "kelsoindustries"
+ ],
+ "ashby": [
+  "Ashby",
+  "Deel",
+  "OpenAI",
+  "Cohere",
+  "Linear",
+  "Notion",
+  "Ramp",
+  "Mercury",
+  "Lattice",
+  "Supabase",
+  "Vercel",
+  "Replit",
+  "Cal",
+  "Modal",
+  "Sourcegraph",
+  "Grammarly",
+  "Scale",
+  "Hugging-Face",
+  "Weights-Biases",
+  "dbt-labs",
+  "Replicate",
+  "Together",
+  "Perplexity",
+  "Cursor",
+  "Anthropic",
+  "Mistral",
+  "Stability",
+  "Adept",
+  "Character",
+  "Inflection",
+  "Personio",
+  "Contentful",
+  "Celonis",
+  "Taxfix",
+  "Raisin",
+  "N26",
+  "Trade-Republic",
+  "Sennder",
+  "Adjust",
+  "GetYourGuide",
+  "Delivery-Hero",
+  "Auto1",
+  "Zalando",
+  "HelloFresh",
+  "Rocket-Internet",
+  "moss",
+  "upvest",
+  "deepl",
+  "amboss",
+  "bunch",
+  "leapsome",
+  "carwow",
+  "rohlik",
+  "pleo",
+  "lemon-markets",
+  "forto",
+  "billie",
+  "alephalpha",
+  "docker",
+  "babbel",
+  "mollie",
+  "cosmos",
+  "rasa",
+  "airwallex",
+  "redis",
+  "uipath",
+  "deliveroo",
+  "camunda",
+  "enpal",
+  "neon",
+  "langchain",
+  "kestra",
+  "voodoo",
+  "doctolib",
+  "statista",
+  "andercore",
+  "almedia",
+  "voize",
+  "sereact",
+  "vrey",
+  "focused",
+  "reonic",
+  "n8n",
+  "applied",
+  "taktile",
+  "langdock",
+  "nelly",
+  "pliant",
+  "telli",
+  "zenjob",
+  "buena",
+  "jupus",
+  "klim",
+  "plancraft",
+  "trading212",
+  "knowunity",
+  "trawa",
+  "mercura",
+  "mapbox",
+  "doinstruct",
+  "kayak",
+  "snowflake",
+  "eye-security",
+  "pplwise",
+  "praxipal",
+  "toogoodtogo",
+  "pennylane",
+  "ideals",
+  "yepoda",
+  "legora",
+  "harvey",
+  "bettermile",
+  "zeit-ai",
+  "synthesia",
+  "egym",
+  "kittl",
+  "secfix",
+  "choco",
+  "flip",
+  "uplane",
+  "powerus",
+  "zip",
+  "ostrom",
+  "taxforce",
+  "satispay",
+  "qonto",
+  "litmus",
+  "dataleap",
+  "climatiq",
+  "passionfroot",
+  "onebrief",
+  "odys-aviation",
+  "temporal",
+  "quantexa",
+  "viessmann",
+  "miro",
+  "luminovo",
+  "ygo",
+  "overview",
+  "supercell",
+  "bynder",
+  "epidemic-sound",
+  "rescale",
+  "complir",
+  "docebo",
+  "benchling",
+  "kong",
+  "chainalysis-careers",
+  "constructor",
+  "sanity",
+  "sardine",
+  "wayflyer",
+  "mural",
+  "illumio",
+  "tourlane",
+  "cognition",
+  "barnes",
+  "comena",
+  "vogel",
+  "peec",
+  "lio",
+  "perk",
+  "kuro",
+  "augustus",
+  "reteam",
+  "cello",
+  "synthflow",
+  "dandy",
+  "hiya",
+  "zeno",
+  "industrious",
+  "artsy",
+  "molecule",
+  "gorilla",
+  "zauber",
+  "zuru",
+  "clera",
+  "the-exploration-company",
+  "proxima-fusion",
+  "munich-electrification",
+  "adjoe",
+  "sunday-natural",
+  "integral-de",
+  "sosafe",
+  "skalar",
+  "dataguard",
+  "almetra",
+  "anyone-ai",
+  "sensmore",
+  "blp-digital",
+  "netbird",
+  "atira",
+  "lyceum",
+  "pergolux",
+  "yazio",
+  "dash0",
+  "siteminder",
+  "phlair",
+  "bowatt",
+  "founders-factory",
+  "orbem",
+  "workerbase",
+  "omegga",
+  "deepslate",
+  "gotphoto",
+  "omaze",
+  "angi",
+  "rhoda-ai",
+  "engflow",
+  "liqid-lam",
+  "thrivo-wealth",
+  "3e",
+  "linro",
+  "alta-ares",
+  "lupapets",
+  "publiccloudgroup",
+  "buildlinx",
+  "emagine",
+  "salonkee",
+  "elevenlabs",
+  "tacto",
+  "black-forest-labs",
+  "zeal-network",
+  "lap",
+  "lightspeedhq",
+  "the-global-talent-co",
+  "Kombo",
+  "jiga",
+  "vinci4d",
+  "krakentech",
+  "netgear",
+  "Sunday-GmbH",
+  "neura-robotics-gmbh",
+  "bjakcareer",
+  "roadsurfer.com",
+  "airapps",
+  "avelios-medical",
+  "blacksemiconductor",
+  "robco",
+  "lilt-production",
+  "mistral.ai",
+  "stackfuel",
+  "galvany",
+  "iwoca.co.uk",
+  "prior-labs",
+  "taxfix.com",
+  "wemolo",
+  "cosuno",
+  "amber",
+  "wayve",
+  "fonio",
+  "happyhotel",
+  "se3",
+  "10xteam",
+  "comstruct",
+  "SearchApi",
+  "clickhouse",
+  "uncountable",
+  "manex",
+  "nomos",
+  "saltz",
+  "hawk",
+  "codesphere",
+  "limetax",
+  "iceye",
+  "applike-group",
+  "cortea",
+  "berlitz",
+  "spaitial",
+  "partyhat",
+  "mirelo",
+  "8returns",
+  "viktor",
+  "remberg",
+  "finmid.com",
+  "attio",
+  "voyfai",
+  "finto",
+  "superhuman platform inc",
+  "factor-eleven",
+  "Keyrock",
+  "aerovect",
+  "The-Flex",
+  "bliro",
+  "neuralconcept",
+  "qontext",
+  "vclusterlabs",
+  "rootglobal",
+  "ceezer",
+  "tandem-health",
+  "langfuse",
+  "everai",
+  "cuspai",
+  "furo",
+  "glow25",
+  "ispeedtolead",
+  "justplay-gmbh",
+  "aceve",
+  "emidat",
+  "deepsetai",
+  "hivemq",
+  "axelera",
+  "lexroom",
+  "tebi",
+  "paires",
+  "melotech",
+  "aios",
+  "mimica",
+  "singu",
+  "elliptic",
+  "sierra",
+  "jimdo.com",
+  "paradox",
+  "steuerbot",
+  "adaption",
+  "causaprima",
+  "checkly",
+  "tools for humanity",
+  "decagon",
+  "lumaai",
+  "qorelo",
+  "oyster",
+  "qdrant.tech",
+  "trm-labs",
+  "percona",
+  "heidihealth.com.au",
+  "onhires",
+  "rivianvw.tech",
+  "ellamind",
+  "everfield",
+  "roompricegenie",
+  "cube",
+  "plasmidsaurus",
+  "ceilix",
+  "colonist",
+  "neara",
+  "aurorasolar",
+  "filigran",
+  "happyrobot.ai",
+  "foxelligroup",
+  "easygenerator",
+  "growthprotocol",
+  "inworld-ai",
+  "justDice",
+  "pebl",
+  "namespace",
+  "justtrack",
+  "neko-health",
+  "nebuly",
+  "nomic.foundation",
+  "jellyfishcareers",
+  "Uberall",
+  "owkin",
+  "supermodular.ai",
+  "porters",
+  "zoe",
+  "singular",
+  "solidgate",
+  "wundergraph",
+  "tempo-io",
+  "terac",
+  "horizon3ai",
+  "plane",
+  "neurons-lab.com",
+  "1password",
+  "coderabbit",
+  "5bluesoftware",
+  "akur8",
+  "astronomer",
+  "bratte",
+  "primer.io",
+  "delinea",
+  "cargo-one",
+  "ceartas",
+  "coachhub careers",
+  "conductorai",
+  "comand-ai",
+  "instructure",
+  "light-inc",
+  "granular-energy.com",
+  "ekumenlabs",
+  "genpeach",
+  "featherlessai",
+  "motherduck",
+  "Fiducial",
+  "brooklyn-health",
+  "reedsy",
+  "hirehire",
+  "patlytics",
+  "greenlight-workforce-solutions",
+  "lilt-corporate",
+  "higgsfieldai",
+  "searchable",
+  "montu-uk",
+  "nexxa",
+  "quantcast",
+  "checkout.com",
+  "plaud",
+  "uprootclean",
+  "Resilience Care",
+  "optro",
+  "vistar",
+  "restate",
+  "Voltir",
+  "polene-paris",
+  "worldly",
+  "sentient-foundation",
+  "shook",
+  "splitmetrics",
+  "spearbio",
+  "thatgamecompany",
+  "scalera",
+  "watershed",
+  "pallon.com",
+  "re-cap",
+  "semperis",
+  "pandektes",
+  "wordsmith",
+  "hv",
+  "aegiron",
+  "arrive",
+  "thorit",
+  "hrs",
+  "jameda",
+  "mindpeak",
+  "ddn",
+  "share",
+  "lingodotdev",
+  "platform-engineering",
+  "wonderful",
+  "shield-ai",
+  "clar",
+  "flinn",
+  "skr-reisen",
+  "liqid-lig",
+  "futrue-neuroscience",
+  "basecompute",
+  "kandou-ai",
+  "phrase",
+  "won.ai",
+  "kijimea",
+  "vaeridion",
+  "stealthrocketrystartup",
+  "koro",
+  "ppro",
+  "rematiq-gmbh",
+  "neuverge-tron",
+  "oviva",
+  "kertos",
+  "dryft",
+  "patronus",
+  "dewarmte",
+  "eggai",
+  "kyrall",
+  "virtual-identity",
+  "dedale-intelligence",
+  "qlub",
+  "hipeople-official",
+  "infisical",
+  "neuralframes",
+  "the-rec-hub",
+  "true-talent-solutions-partners",
+  "vound"
+ ],
+ "lever": [
+  "welocalize",
+  "veeva",
+  "crytek",
+  "sonarsource",
+  "agicap",
+  "coupa",
+  "qonto",
+  "pipedrive",
+  "brevo",
+  "spotify",
+  "contentsquare",
+  "bazaarvoice",
+  "didomi",
+  "sophos",
+  "finn",
+  "justwatch",
+  "ppro",
+  "sila",
+  "aircall",
+  "lyrahealth",
+  "researchgate",
+  "kolibrigames",
+  "emburse",
+  "gopuff",
+  "deliverect",
+  "loftorbital",
+  "malt",
+  "pigment",
+  "ajax",
+  "fresha",
+  "kepler",
+  "azul",
+  "mindy",
+  "jobgether",
+  "extremenetworks",
+  "storiogroup",
+  "novaspace",
+  "valiantys",
+  "quantco-",
+  "spreetail",
+  "rover",
+  "appzen",
+  "alimentiv-2",
+  "innocraft",
+  "hypersonica-prod",
+  "netlight",
+  "vivenu",
+  "emma-sleep",
+  "Packmatic",
+  "yuno",
+  "impossiblecloud",
+  "ircagroup",
+  "doonails",
+  "apex-ai",
+  "qwello.eu",
+  "freiheit-2",
+  "360learning",
+  "valpeo.com",
+  "walkme",
+  "dilitrust",
+  "zurichinstruments",
+  "hophr",
+  "sonatype",
+  "unisoninfra",
+  "doctrine",
+  "trustyou",
+  "brafton",
+  "everbridge",
+  "valdera",
+  "global-cxm",
+  "veepee",
+  "GurobiOptimization",
+  "Civitta",
+  "actian",
+  "adlook",
+  "ampeco-global",
+  "caliza-financial-technologies",
+  "BTSE",
+  "bluecatnetworks",
+  "companial",
+  "controlup",
+  "Sprinto",
+  "duetti",
+  "bigblue",
+  "fuellabs",
+  "ghsmartjobs",
+  "deltasands",
+  "firemon",
+  "economicmodeling",
+  "capital",
+  "burga",
+  "gmo",
+  "foxitsoftware",
+  "prilenia",
+  "diamondfoundry",
+  "eleks",
+  "radformation",
+  "canarytechnologies",
+  "q-ctrl",
+  "propellerhead",
+  "mythic-ai.com",
+  "theinformationlab",
+  "apryse",
+  "Clearer",
+  "vestiairecollective",
+  "trendyol",
+  "equativ",
+  "Nomagic",
+  "veo",
+  "zencore",
+  "ogury",
+  "idt",
+  "unlimit",
+  "kpler",
+  "zimperium",
+  "Fliff",
+  "wmg",
+  "sambatv",
+  "redhorsecorp",
+  "lovehoneygroup",
+  "insiderone",
+  "unzer",
+  "efficioconsulting",
+  "infinit",
+  "mendix",
+  "karllagerfeld",
+  "xentral",
+  "espace",
+  "keyloop",
+  "oni",
+  "olx",
+  "saviynt",
+  "appen",
+  "shieldai"
+ ],
+ "recruitee": [
+  "limehome",
+  "eleqtron",
+  "forwardearth",
+  "formo",
+  "bego",
+  "represent",
+  "gateway",
+  "impact",
+  "share",
+  "testimonials",
+  "steamulationjobs",
+  "valuezon",
+  "sicherheitnord",
+  "bettybarclaygroup",
+  "haaszeitarbeit",
+  "bernardgruppe",
+  "spiegltec",
+  "60secondstonapoli",
+  "cigusgmbh",
+  "connectpeople",
+  "accso",
+  "8advisory",
+  "ahcgmbh",
+  "bonial",
+  "constellr",
+  "cmcom",
+  "simpex",
+  "hrworks",
+  "epilot",
+  "tecosim",
+  "uneedgmbh",
+  "ibexa",
+  "wusthof",
+  "cyclomediatechnology",
+  "fixico",
+  "nucsai",
+  "berlinmetropolitanschool",
+  "up42gmbh",
+  "routesin1",
+  "hygraph",
+  "apolloventures",
+  "foodlabs1",
+  "xiaorestaurant",
+  "cordesconsulting",
+  "pmpg",
+  "planethomegroupgmbh",
+  "bedachungenschmidtgmbh",
+  "skkarriere",
+  "kiesertrainingag",
+  "karatefachsportschule",
+  "mittwaldcmservicegmbhcokg",
+  "willibrord",
+  "karriereboeckelsbestede",
+  "abriogmbh",
+  "karriereresonads",
+  "hamelin",
+  "karrierehall",
+  "123fahrschule",
+  "kfzteile24",
+  "evolvedigital",
+  "trustedshops",
+  "beautyholicgmbh",
+  "karrierepapiersprick",
+  "beautyholic",
+  "halbersbacherhospitalitygroup",
+  "karriererheinzeitung",
+  "everdrop",
+  "bbht",
+  "michelscom",
+  "miebachconsulting",
+  "timeoutstiftungggmbh",
+  "etlheimfarthgruppe",
+  "hauptstadtfloss",
+  "shopmanufaktur",
+  "signode",
+  "bbkampfsport",
+  "ewald",
+  "metzgereischafergmbh",
+  "shopwareag",
+  "accilium",
+  "transperfect",
+  "evia",
+  "hausmeisterkrause",
+  "karriereteachingsocials",
+  "kesslerhirsch",
+  "eskandary",
+  "kallebaecker",
+  "miladeus",
+  "skfberlin",
+  "missionmitglieder",
+  "24loggmbh",
+  "copasystemegmbhcokg",
+  "hausfursicherheit",
+  "physioteamfulda",
+  "triffterer",
+  "trustfactory",
+  "wohlbehagen",
+  "planeground",
+  "hermosautomation",
+  "westerhorstmann",
+  "wolthersbrotkate",
+  "winterhoffedelstahl",
+  "wjgruppe",
+  "bauersohnegmbhcokg",
+  "bergerspartner",
+  "hausderbaecker",
+  "consulteer1",
+  "karrierebeimunsch",
+  "singularitysales",
+  "kbonnabfallwirtschaftsgmbhcokg",
+  "wurttembergerwohnkonzeptegmbh",
+  "treuge",
+  "tisgmbh",
+  "milcafeagmbh",
+  "abacusmaschinenbaugmbh",
+  "cremilkgmbh",
+  "cronimetenvirotec",
+  "etterundpartner",
+  "evangelischesozialstationeppingenev",
+  "crossing",
+  "12build",
+  "eversmann",
+  "kampfsportakademiechemnitz",
+  "kayflygmbh",
+  "physiotherapievelvichiagmbh",
+  "mkh",
+  "skgroup",
+  "miaplaza",
+  "skovik",
+  "rebootmonkey",
+  "wwd",
+  "wortmannkg",
+  "lbb",
+  "solarvoltgmbh",
+  "feinbaeckereithiele",
+  "inovex",
+  "solutions30deutschland",
+  "delkeskampverpackungswerke",
+  "medasportakademiegmbh",
+  "bright",
+  "eetechnik",
+  "adamhallgroup",
+  "josefschnellunternehmensgruppe",
+  "sozialgruppekasselev",
+  "techpartnerships",
+  "yaya",
+  "grossgartenconsulting",
+  "schweinertperters",
+  "ecomtrading",
+  "edmundgoebgenssvsgmbh",
+  "eifelmoselmakler",
+  "finestmarketing",
+  "hamburgcare",
+  "temicongmbh",
+  "btgbadischetreuhandgesellschaftmbh",
+  "insidem2m",
+  "kandinsky",
+  "newyorkpizza2",
+  "rckt",
+  "scholarshipowl",
+  "sossoftware",
+  "aviapartner",
+  "ehrenkindgmbh",
+  "griesergutackerpartnerschaftmbb",
+  "hanabgermany",
+  "marktlink",
+  "max",
+  "paragonpartners",
+  "wuesthof",
+  "han",
+  "passaderbackhaus",
+  "socialfind",
+  "soundcareers",
+  "tesaeurope",
+  "digitalreload",
+  "ros",
+  "hsonlinemarketing",
+  "encome",
+  "agenturfuerhaushaltshilfe",
+  "allingroup",
+  "mpkarriere",
+  "mattesehlert",
+  "meinmakler24",
+  "archimed",
+  "becongmbh",
+  "odysseyhotelgroup",
+  "onemobility",
+  "sgbsmitgroup",
+  "enomyc",
+  "nomios",
+  "iwell",
+  "pramac",
+  "mainwebsolutions",
+  "ennovationhub",
+  "netknights",
+  "outsourcing4work"
+ ],
+ "teamtailor": [
+  "teamviewer",
+  "grouponede",
+  "roccofortehotelsgermany",
+  "leaseweb",
+  "cacustomeralliancegmbh",
+  "teamlewis",
+  "mintos",
+  "tibber",
+  "polestar",
+  "securitas",
+  "bryter",
+  "oatly",
+  "esker",
+  "raidboxes",
+  "replika",
+  "podimo",
+  "fresha",
+  "sigmaai",
+  "dfdsgermany",
+  "pinchonationgermany",
+  "chapter2",
+  "career",
+  "quinyx",
+  "unicornhospitalitygroup",
+  "nextlottogmbh",
+  "resourcify",
+  "iloq",
+  "grailtalent-1730296269",
+  "eyesandmoregmbh-1681220218",
+  "huaweiresearchcentergermanyaustria",
+  "nachhilfeunterricht",
+  "orderyoyo",
+  "edelmanngroup",
+  "partseurope-1661956441",
+  "leytonglobal-germany",
+  "stillfrontgroup",
+  "cerdiainternationalgmbh",
+  "pilotcentralservicesgmbh-1732700099",
+  "vi2vi-1743597718",
+  "imaschellinggroupgmbh",
+  "eathappygroup",
+  "dunigroup",
+  "sdworxgroup",
+  "huaweidusseldorf-1719303222",
+  "frontrowgroup",
+  "epicompany",
+  "dcubed",
+  "eitrawmaterialsgmbh",
+  "skylotec",
+  "siemersspezialistengmbh-1738597040",
+  "hanseranking",
+  "plantedfoodsag",
+  "bessystemhausgmbh",
+  "heydata",
+  "coinpoker",
+  "medline",
+  "aleidogroup",
+  "iqm",
+  "sandboxinteractive",
+  "gacmotoreuropebv-1747132357",
+  "manual-1734607080-formel-skin",
+  "twinharbour",
+  "joinbuena",
+  "maritimeandhealthcaregroup",
+  "orbia-orbia-building-infrastructure-wavin",
+  "ascom",
+  "eworgmbh",
+  "birnpartners",
+  "whereversimgmbh-1747224713",
+  "montessorivereinigungnuernbergerlandev",
+  "shd",
+  "enfuceoy",
+  "bsm",
+  "habiagermany",
+  "kellydelipartnerships-1692187640",
+  "twlglobalservicessrl",
+  "zanders",
+  "tfscro",
+  "parkster",
+  "awaze-die-ferienhaus-agentur",
+  "tunstallgermany",
+  "coacgmbh-1728891424",
+  "proxima",
+  "vialytics",
+  "whyhirewrong",
+  "tfbank",
+  "winid",
+  "goodgamestudios",
+  "vistaverbundfurintegrativesozialeun",
+  "doodle",
+  "minnov",
+  "hrneuefische",
+  "infrontsportsmediaag",
+  "volue",
+  "owen",
+  "davidkennedyrecruitment",
+  "francework",
+  "agiledayoy",
+  "montessori-erlangen",
+  "eossaunatechnikgmbh",
+  "webworks",
+  "pfx",
+  "truvio",
+  "bloqit",
+  "eerpoland",
+  "orbia",
+  "wspcentraleurope",
+  "again",
+  "damaemedical",
+  "bihr",
+  "pinkinternetgmbh",
+  "paretosecurities",
+  "playagames",
+  "aignostics",
+  "reelenergy-1727862339",
+  "globalswitch-",
+  "missmoneypennytechnologies",
+  "aafdinair",
+  "seedtag",
+  "supersub",
+  "cainiao",
+  "agileretail",
+  "trainingorchestra",
+  "sinclair",
+  "aebr",
+  "acumetis",
+  "autouncle",
+  "ciliatech",
+  "ilpvfx",
+  "dnpphotoimagingeurope-1732191906",
+  "eficode",
+  "linical",
+  "liveringoy-1700040088",
+  "dedge-1743088149",
+  "imsm",
+  "multiversecomputing",
+  "nudiejeans-1624353382",
+  "mangopay",
+  "gmlhr",
+  "montel",
+  "northstarnetwork-1711439398",
+  "synmatchai",
+  "starship",
+  "synthesized",
+  "biotage-1708019070",
+  "vicarius",
+  "xci",
+  "allinpeoplecultureaipcug-1736947759",
+  "vitechuvudsida",
+  "passivelogic",
+  "fonrochelighting-1741108097",
+  "tecnicagroup",
+  "cmdscale",
+  "worldia",
+  "hadronlabs",
+  "talentin",
+  "hyperionrobotics",
+  "maersk",
+  "parcellab",
+  "carcutter",
+  "vitrolife",
+  "templafy",
+  "lhigroup",
+  "knaufaquapanel",
+  "visiativ",
+  "clunetech",
+  "influencer",
+  "worksterjobs",
+  "prismatgmbh-1738940659",
+  "knaufgroup",
+  "doktorde",
+  "comberagmbh",
+  "sdworxnv",
+  "schauenburghosetechnologygmbh",
+  "brunnerco",
+  "maison123",
+  "winaparbeitsvermittlung",
+  "elunic",
+  "kapres",
+  "wsa1",
+  "dexiongmbh",
+  "patronusgrouprrtechnologiesgmbh",
+  "belstaff",
+  "genii",
+  "zeekreu",
+  "fiveguysde",
+  "teamblue",
+  "ecomeurope",
+  "fredperry",
+  "mrmarvis",
+  "noisolation",
+  "rurhotelbetriebsgmbh",
+  "keepit",
+  "paper-design-jobs",
+  "southpole",
+  "butter",
+  "coverflex",
+  "eathappygmbh-1734343618",
+  "kiekert",
+  "printfulinc",
+  "trakkenwebservicesgmbh",
+  "vitamin",
+  "avencore",
+  "bsm-bsm-cruise",
+  "buyin-1720596909",
+  "compart",
+  "cvlcosmetics",
+  "firstvet",
+  "johnhenric",
+  "mediaplanet",
+  "printcombv",
+  "scrive-1581940106",
+  "thornsds-1744735181",
+  "awgermany",
+  "axcel",
+  "axelarigato",
+  "bdo",
+  "clunetech-transfermate",
+  "cotrallab",
+  "dcycle",
+  "deepki",
+  "filippak",
+  "firefly",
+  "garantibankinternationalnvnew",
+  "huberholdingag",
+  "iprally",
+  "jlindeberg",
+  "kempoweroy",
+  "lotuscars",
+  "megablockgaming",
+  "nobiaab",
+  "qargo-1711385673",
+  "sport1",
+  "swiftgames",
+  "teambluemaxcluster",
+  "vitecnetherlands",
+  "vivobarefoot",
+  "auctuscapitalpartnersag-1743583356",
+  "hectorrailgermany",
+  "bakkenbaeck",
+  "aukera",
+  "jochenschweizermydaysholdinggmbh-1734018413",
+  "baronphilippederothschild",
+  "bernhardschulte",
+  "bullfinch",
+  "ingridcapacity",
+  "anicurade",
+  "bearingpointgmbh-1716386772",
+  "goldjungegmbh",
+  "wellnest",
+  "bminehotels",
+  "autolivgermany",
+  "wspberuf",
+  "astrumitgmbh",
+  "cafeyn",
+  "candisgmbh-1732193829",
+  "axpogroup",
+  "bookbeat",
+  "canatuoy",
+  "pasqal",
+  "ancotrans-1606164612",
+  "auctionet",
+  "mkspampgroup",
+  "griepenstrohpersonalvermittlung",
+  "glamox",
+  "talentlify",
+  "infotreeglobalsolutions"
+ ],
+ "smartrecruiters": [
+  "BoschGroup",
+  "aboutyougmbh",
+  "ScalableGmbH",
+  "SIXT",
+  "alten",
+  "Flink3",
+  "StepStoneGroup",
+  "ServiceNow",
+  "ifs1",
+  "AltagramGmbH",
+  "Endava",
+  "ecovadis",
+  "Bosch-HomeComfort",
+  "Meta1",
+  "smartrecruiters",
+  "check24",
+  "redcare-pharmacy",
+  "brainlab",
+  "sevensenders",
+  "rolandberger",
+  "continental",
+  "gerresheimer",
+  "home24",
+  "redcarepharmacy",
+  "auto1",
+  "deliveryhero",
+  "manara",
+  "beamery",
+  "bundesdruckerei",
+  "abbvie",
+  "omio",
+  "wundermobility",
+  "freshworks",
+  "nexthink",
+  "tomra",
+  "coolblue",
+  "kombo",
+  "yassir",
+  "mirantis",
+  "believe",
+  "fella",
+  "electry",
+  "celia",
+  "matterhorn",
+  "ktronik",
+  "motelone",
+  "haufegroup",
+  "devoteam",
+  "swarco",
+  "hubertburdamedia",
+  "jysk",
+  "wheregroup",
+  "contilia1",
+  "ebreuningergmbhco",
+  "axelspringernewsmedianational",
+  "dreessommerse",
+  "firevanderrwthaachen",
+  "atparchitekteningenieure",
+  "artemedse",
+  "afry",
+  "doco1",
+  "deutschepruefservicegmbh",
+  "avaloq1",
+  "enertrag",
+  "deindentaledg",
+  "bew",
+  "acetate",
+  "colliersinternationalemea",
+  "lgcgroup",
+  "avivgroup",
+  "analysysmason1",
+  "securitas",
+  "krombacher",
+  "europeanhomecaregmbh",
+  "coface",
+  "asburycommunities",
+  "expeditors",
+  "formelsconsulting",
+  "brainnest",
+  "heimstaden",
+  "msxinternational",
+  "rentokilinitial1",
+  "metromakro",
+  "ayming",
+  "coliseefrance",
+  "ib-vogt-gmbh",
+  "vusiongroupsa",
+  "audiinteractiongmbh",
+  "beumergroup1",
+  "baywaag",
+  "medmix",
+  "staubligroup",
+  "wuestpartner",
+  "aumovio",
+  "deltaelectronics",
+  "keenfinity",
+  "waremarenkhoffse",
+  "bitlane",
+  "epro360",
+  "jacklinksproteinsnacks",
+  "sectigo",
+  "hitachisolutions",
+  "jacobsdouweegberts",
+  "drreddyslaboratorieslimited",
+  "lendigroup1",
+  "trupanion1",
+  "accorhotel",
+  "umdaschgroup",
+  "advens",
+  "californiaclosets",
+  "everience",
+  "teamworkcorporate",
+  "thenielsencompany",
+  "linkedin3",
+  "northroprealty",
+  "2ntelekomunikaceas",
+  "applusidiada1",
+  "blend360",
+  "cint",
+  "easyvista",
+  "enero",
+  "hmgroup",
+  "ikanoretail",
+  "iomaxisllc",
+  "locinox",
+  "o-i",
+  "streemenergy",
+  "sosi1",
+  "ubisoft2",
+  "vonq",
+  "accorcorpo",
+  "antonpaar1",
+  "aristanetworks",
+  "assent",
+  "apmgroup",
+  "rrdonnelley",
+  "thetileshop1",
+  "worldwidetechservices",
+  "beckersgroup",
+  "crealogix",
+  "courir",
+  "nochmall",
+  "robertbosch",
+  "deutscheglasfaser",
+  "schnelleckelogistics",
+  "konecranes",
+  "akpowerlogistics",
+  "rzteversorgungniedersachsen",
+  "Eurofins",
+  "HRDpt",
+  "CheckPointSoftwareTechnologies2",
+  "ZooplusSE",
+  "Jobpal1",
+  "Kayzen1",
+  "3FacesRecruitmentLimited",
+  "Cielo2",
+  "RVAllgemeineVersicherungenAG",
+  "ATUAuto-Teile-Unger",
+  "Bertelsmann-Jobs",
+  "BarmeniaGothaerAG",
+  "vitosggmbh",
+  "ramboll3",
+  "StrerSECoKGaAStrerGruppe",
+  "SopraSteria1",
+  "tipico",
+  "RobertBoschKrankenhausGmbH",
+  "ThaliaBcherGmbH1",
+  "RheinGroup",
+  "Wiegel",
+  "SMCP",
+  "ContinentalGroupSectorContiTech",
+  "RHG",
+  "sgs",
+  "SikaAG",
+  "Vattenfall",
+  "turnertownsend",
+  "aecom2",
+  "OTTOFUCHSKG",
+  "RedBull",
+  "intuitive",
+  "renesaselectronics",
+  "KOSTALGroup",
+  "FischerGroup",
+  "kanadeviainova",
+  "NETZSCHGroup",
+  "nagarro1",
+  "SedusGruppe",
+  "miltenyibiotec1",
+  "SYNTEGON",
+  "Projekt0708GmbH",
+  "wabtec",
+  "Kronospan",
+  "citrusgloballtd",
+  "fusionconsulting",
+  "CliffordChance",
+  "WernerMertzGmbH",
+  "atialtd",
+  "implementconsultinggroup",
+  "ATLAS4",
+  "AlpadiaLanguageSchoolsSA",
+  "berlinerverkehrsbetriebebvg1",
+  "LEONI1",
+  "rhaegalsandbox",
+  "Tieto2",
+  "rexel1",
+  "GRAUGmbHCoKG",
+  "gesellschaftfrgesundheitundpdagogikmbh",
+  "uatalents",
+  "Accor",
+  "SBBCargoDeutschlandGmbH",
+  "smithsgroup2",
+  "ingrop",
+  "VeoliaEnvironnementSA",
+  "sobi",
+  "synava",
+  "radiuslimited",
+  "nielseniq",
+  "AVANCOGmbH",
+  "angloamericandebeersgroup",
+  "statkraft1",
+  "Aviko",
+  "TheAdaptavistGroup",
+  "MontamoGmbH",
+  "TOPdesk",
+  "experian",
+  "averydennison",
+  "ElatecGmbH",
+  "repagroup",
+  "rocketinternet",
+  "BexTechnologiesGmbH",
+  "somfygroup",
+  "adeebaeservicespvtltd",
+  "LACROIX1",
+  "joveosandbox",
+  "systabuildsoftwaregroup",
+  "McArthurGlenUKLtd1",
+  "jobsforhumanity",
+  "crb",
+  "relaischateaux",
+  "rotork1",
+  "louisdreyfuscompany",
+  "AudemarsPiguet",
+  "KingAndMoffatt",
+  "SyngentaGroup",
+  "FinanzennetGmbH",
+  "CipMarketingGmbH1",
+  "SeniorPlc1",
+  "stowgroup",
+  "Akirolabs",
+  "BlackbirdCollective",
+  "VolkerWesselsTelecomDeutschlandGmbH",
+  "ogegmbh1",
+  "qima",
+  "mattelinc",
+  "embassysporthandelgmbh",
+  "DENSOINTERNATIONALEUROPE",
+  "boskalis",
+  "Financeactive",
+  "psicro",
+  "sinergiach",
+  "COMPOEXPERTGmbH",
+  "canva",
+  "blackapplesolutionsltd1",
+  "Salomon",
+  "westerndigital",
+  "CapitolInternationalServicesLtd",
+  "Vosker",
+  "xppower2",
+  "TeleconnectGmbH",
+  "Primark",
+  "KoTAGmbH",
+  "PremiumEntertainmentGmbH",
+  "hashtagtalent",
+  "HoistGroup",
+  "sqli1",
+  "sportradar",
+  "bectondickinson2",
+  "ACT-ON",
+  "BSInternational",
+  "Autodoc3",
+  "IPsoft",
+  "Lesaffre",
+  "Quadient1",
+  "gcore",
+  "dev2",
+  "careerteam",
+  "AustroHolding",
+  "sigmasoftware2",
+  "nbcuniversal3",
+  "ChiquitaBrandsInternationalSrl",
+  "GIANTSSoftwareGmbH",
+  "ODIONGmbH",
+  "VariosystemsAG",
+  "Wise",
+  "Cosun2",
+  "InfinityQuest",
+  "JobTeaser",
+  "WegnerExpressGmbH",
+  "LegalAndGeneral",
+  "senndergmbh",
+  "liftedanupworkcompany",
+  "deepspin",
+  "digitalvirgo",
+  "allegisglobalsolutions",
+  "evolution",
+  "cybervadis",
+  "jsheldllc",
+  "internations",
+  "metgroup",
+  "miratech1",
+  "qadinc",
+  "natuviongmbh",
+  "mountfitchetgroup",
+  "prosidianconsulting",
+  "revalize",
+  "sia",
+  "repriskag",
+  "iad",
+  "speexx",
+  "versant3",
+  "ABL2",
+  "Averna1",
+  "Ergomed",
+  "stackone",
+  "DecipheraPharmaceuticals1",
+  "Nemera",
+  "GenerixGroup",
+  "TessenderloGroup",
+  "Unit44",
+  "10xValuePartnersGmbH",
+  "CoDominicMultererGmbH",
+  "BaluLogistikUGhaftungsbeschrankt",
+  "EmsExpressGmbH",
+  "Heitman",
+  "EtihadAirways5",
+  "InfoBeans",
+  "HermesBorderGuruGmbH",
+  "Hybeio",
+  "JULIANMATTHEWSGmbH",
+  "Kadmos",
+  "ManimaLogistikGmbH",
+  "MigrateCorp",
+  "RSConsultants",
+  "Scalian",
+  "malengo",
+  "SeaToSummitPtyLtd",
+  "SpeedUUpGmbH",
+  "fantium",
+  "ulbrichsteel",
+  "heycater",
+  "ipsoftinc1",
+  "salesianermiettex",
+  "pixibo",
+  "McMakler1",
+  "PatronusGroup1",
+  "HyperganicGroup",
+  "Physikit",
+  "GMSServices",
+  "caci",
+  "AmvaDev1",
+  "Jobbatical",
+  "businesstodaynetworkgmbh",
+  "b2bleadfactorygmbh",
+  "bdelectronics",
+  "advancedcomputersystemsacs-dgmbh",
+  "astorfilmtheaterbraunschweig",
+  "betriebsarztserviceholdinggmbh",
+  "artoftransfer",
+  "dohlergmbh",
+  "sapitbusinesssysteme",
+  "ipsways",
+  "hierbeidircom",
+  "neax",
+  "ryanairgroupholdings",
+  "wwag",
+  "lastmilemanagementgmbh",
+  "louvrehotelsgroup",
+  "moyostuttgartgmbh",
+  "advancedmedicalsolutions1",
+  "consultygmbh",
+  "deliveryexpertsgmbh",
+  "hrminstitutegmbhcokg",
+  "schuhelkegmbh",
+  "flyactsgmbh",
+  "hirewise",
+  "iotagroup",
+  "lgrecruitment",
+  "mndeliveryservicegmbh",
+  "mr80gmbh",
+  "outpostvfx",
+  "sd-transportug",
+  "buyinglabs",
+  "amirsyrgmbh",
+  "amalitech",
+  "antibodies-onlinegmbh",
+  "azallogisticsgmbh",
+  "brendelpersonalmanagement",
+  "brauereizurmalzmhleschwartzgmbhcokg",
+  "diebrilledsergmbh",
+  "fastdeliveryservicegmbh",
+  "fantasticexpressgmbh",
+  "futureorbisgmbh",
+  "heatlogisticsgmbh",
+  "ifbinternationalfreighbridgedeutschlandgmbh",
+  "microstrategy1",
+  "newamsterdamtechnologyandbusinessventures",
+  "ontracklogisticsgmbh",
+  "perspektiv",
+  "raddeliverygmbh",
+  "rheindatagmbh",
+  "wakandaexpressgmbh",
+  "weserexpressgmbh",
+  "outsourcing4work"
+ ],
+ "personio": [
+  {
+   "subdomain": "workidentity",
+   "tld": "de"
+  },
+  {
+   "subdomain": "agile-robots-se",
+   "tld": "de"
+  },
+  {
+   "subdomain": "miles-mobility",
+   "tld": "de"
+  },
+  {
+   "subdomain": "peter-park",
+   "tld": "de"
+  },
+  {
+   "subdomain": "trg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "unternehmertum",
+   "tld": "de"
+  },
+  {
+   "subdomain": "impower",
+   "tld": "de"
+  },
+  {
+   "subdomain": "carbmee",
+   "tld": "com"
+  },
+  {
+   "subdomain": "yoummday-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aiya-europe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "data4life",
+   "tld": "de"
+  },
+  {
+   "subdomain": "zdf-digital",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pitch",
+   "tld": "de"
+  },
+  {
+   "subdomain": "altagramgroup",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bliq",
+   "tld": "de"
+  },
+  {
+   "subdomain": "anton",
+   "tld": "com"
+  },
+  {
+   "subdomain": "kemmler-kemmler-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "zipmend",
+   "tld": "de"
+  },
+  {
+   "subdomain": "certivity",
+   "tld": "de"
+  },
+  {
+   "subdomain": "everience",
+   "tld": "de"
+  },
+  {
+   "subdomain": "studysmarter",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tech11",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pm-team",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ht-ventures-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "epages-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hafencity-hamburg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "azeti",
+   "tld": "de"
+  },
+  {
+   "subdomain": "berlin-bytes",
+   "tld": "de"
+  },
+  {
+   "subdomain": "socialhub",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aignostics",
+   "tld": "de"
+  },
+  {
+   "subdomain": "robco",
+   "tld": "de"
+  },
+  {
+   "subdomain": "stark",
+   "tld": "de"
+  },
+  {
+   "subdomain": "thermondo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "westwing",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mbition",
+   "tld": "de"
+  },
+  {
+   "subdomain": "egym",
+   "tld": "com"
+  },
+  {
+   "subdomain": "holidu",
+   "tld": "de"
+  },
+  {
+   "subdomain": "jedox",
+   "tld": "de"
+  },
+  {
+   "subdomain": "chrono24",
+   "tld": "de"
+  },
+  {
+   "subdomain": "urbansportsclub",
+   "tld": "com"
+  },
+  {
+   "subdomain": "merantix",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kertos",
+   "tld": "de"
+  },
+  {
+   "subdomain": "holy",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cloover",
+   "tld": "de"
+  },
+  {
+   "subdomain": "atmosfair",
+   "tld": "de"
+  },
+  {
+   "subdomain": "varm",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mercanis",
+   "tld": "de"
+  },
+  {
+   "subdomain": "shyftplan",
+   "tld": "de"
+  },
+  {
+   "subdomain": "alasco",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gematik",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gocomo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "voiio",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lanch",
+   "tld": "de"
+  },
+  {
+   "subdomain": "entrix",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wunderflats",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tanso",
+   "tld": "de"
+  },
+  {
+   "subdomain": "knime",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ottonova",
+   "tld": "de"
+  },
+  {
+   "subdomain": "humanoo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vivira",
+   "tld": "de"
+  },
+  {
+   "subdomain": "exec",
+   "tld": "com"
+  },
+  {
+   "subdomain": "everphone",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wandelbots",
+   "tld": "de"
+  },
+  {
+   "subdomain": "proglove",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bounti",
+   "tld": "de"
+  },
+  {
+   "subdomain": "silvernova",
+   "tld": "de"
+  },
+  {
+   "subdomain": "resolve",
+   "tld": "com"
+  },
+  {
+   "subdomain": "clark",
+   "tld": "de"
+  },
+  {
+   "subdomain": "finoa",
+   "tld": "de"
+  },
+  {
+   "subdomain": "traviangames",
+   "tld": "de"
+  },
+  {
+   "subdomain": "7learnings",
+   "tld": "de"
+  },
+  {
+   "subdomain": "buildingminds",
+   "tld": "de"
+  },
+  {
+   "subdomain": "deeploi",
+   "tld": "de"
+  },
+  {
+   "subdomain": "elearnio",
+   "tld": "de"
+  },
+  {
+   "subdomain": "goodcarbon",
+   "tld": "de"
+  },
+  {
+   "subdomain": "juna-ai",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ratepay",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tandem",
+   "tld": "de"
+  },
+  {
+   "subdomain": "personio",
+   "tld": "com"
+  },
+  {
+   "subdomain": "blickfeld",
+   "tld": "de"
+  },
+  {
+   "subdomain": "webasto",
+   "tld": "de"
+  },
+  {
+   "subdomain": "edgeless-systems",
+   "tld": "de"
+  },
+  {
+   "subdomain": "forward-earth",
+   "tld": "de"
+  },
+  {
+   "subdomain": "freshflow",
+   "tld": "de"
+  },
+  {
+   "subdomain": "friendsurance",
+   "tld": "de"
+  },
+  {
+   "subdomain": "latana",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lumoview",
+   "tld": "de"
+  },
+  {
+   "subdomain": "xolife",
+   "tld": "de"
+  },
+  {
+   "subdomain": "buena",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ygo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "homeday",
+   "tld": "de"
+  },
+  {
+   "subdomain": "scalablecapital",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bigpoint",
+   "tld": "de"
+  },
+  {
+   "subdomain": "userlane",
+   "tld": "de"
+  },
+  {
+   "subdomain": "retresco",
+   "tld": "de"
+  },
+  {
+   "subdomain": "workpath",
+   "tld": "de"
+  },
+  {
+   "subdomain": "assistme",
+   "tld": "de"
+  },
+  {
+   "subdomain": "banxware",
+   "tld": "de"
+  },
+  {
+   "subdomain": "foodforecast",
+   "tld": "de"
+  },
+  {
+   "subdomain": "peeriot",
+   "tld": "de"
+  },
+  {
+   "subdomain": "quantica",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vara",
+   "tld": "de"
+  },
+  {
+   "subdomain": "doinstruct",
+   "tld": "com"
+  },
+  {
+   "subdomain": "voize",
+   "tld": "com"
+  },
+  {
+   "subdomain": "yoshi",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wos",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sam",
+   "tld": "de"
+  },
+  {
+   "subdomain": "yuma",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ten",
+   "tld": "de"
+  },
+  {
+   "subdomain": "verso",
+   "tld": "de"
+  },
+  {
+   "subdomain": "beglaubigt",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gus-germany",
+   "tld": "de"
+  },
+  {
+   "subdomain": "deltavision",
+   "tld": "de"
+  },
+  {
+   "subdomain": "homeserve",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tonies",
+   "tld": "de"
+  },
+  {
+   "subdomain": "q-energy",
+   "tld": "de"
+  },
+  {
+   "subdomain": "klickpiloten",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hygh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kalo-vor-ort",
+   "tld": "de"
+  },
+  {
+   "subdomain": "maltego",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cipsoft",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lrz",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aleno",
+   "tld": "de"
+  },
+  {
+   "subdomain": "deepslate",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pergolux",
+   "tld": "de"
+  },
+  {
+   "subdomain": "limehome",
+   "tld": "de"
+  },
+  {
+   "subdomain": "xitaso",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nexia",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dornier-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "krankenhaus-waldfriede",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lush",
+   "tld": "de"
+  },
+  {
+   "subdomain": "policum-berlin",
+   "tld": "de"
+  },
+  {
+   "subdomain": "orderbird",
+   "tld": "de"
+  },
+  {
+   "subdomain": "smartbroker",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dampsoft",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bettercallpaul",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ijgd",
+   "tld": "de"
+  },
+  {
+   "subdomain": "rebike-mobility",
+   "tld": "de"
+  },
+  {
+   "subdomain": "remind-me",
+   "tld": "de"
+  },
+  {
+   "subdomain": "eon-home",
+   "tld": "de"
+  },
+  {
+   "subdomain": "anextour",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aok-connect",
+   "tld": "de"
+  },
+  {
+   "subdomain": "forum-berufsbildung",
+   "tld": "de"
+  },
+  {
+   "subdomain": "eam-trusted-advisor",
+   "tld": "de"
+  },
+  {
+   "subdomain": "codecentric",
+   "tld": "de"
+  },
+  {
+   "subdomain": "zollsoft",
+   "tld": "de"
+  },
+  {
+   "subdomain": "scalian-germany",
+   "tld": "de"
+  },
+  {
+   "subdomain": "apoprojekt",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ommax",
+   "tld": "de"
+  },
+  {
+   "subdomain": "1sp-agency",
+   "tld": "de"
+  },
+  {
+   "subdomain": "acture-germany",
+   "tld": "de"
+  },
+  {
+   "subdomain": "novotergum",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dataciders",
+   "tld": "de"
+  },
+  {
+   "subdomain": "communardo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "logsol",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vantis",
+   "tld": "de"
+  },
+  {
+   "subdomain": "meierhofer",
+   "tld": "de"
+  },
+  {
+   "subdomain": "meindentist",
+   "tld": "de"
+  },
+  {
+   "subdomain": "encoviva",
+   "tld": "de"
+  },
+  {
+   "subdomain": "solactive",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hedikitas",
+   "tld": "de"
+  },
+  {
+   "subdomain": "carbyte",
+   "tld": "de"
+  },
+  {
+   "subdomain": "konfetti",
+   "tld": "de"
+  },
+  {
+   "subdomain": "secida",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dpa",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dymatrix",
+   "tld": "de"
+  },
+  {
+   "subdomain": "attempto",
+   "tld": "de"
+  },
+  {
+   "subdomain": "42watt",
+   "tld": "de"
+  },
+  {
+   "subdomain": "entroservice",
+   "tld": "de"
+  },
+  {
+   "subdomain": "doctarigroup",
+   "tld": "de"
+  },
+  {
+   "subdomain": "legalhero",
+   "tld": "de"
+  },
+  {
+   "subdomain": "allane",
+   "tld": "de"
+  },
+  {
+   "subdomain": "grandir",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lautsprecherteufel",
+   "tld": "de"
+  },
+  {
+   "subdomain": "odonnell-moonshine",
+   "tld": "de"
+  },
+  {
+   "subdomain": "driving-sales-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nscon",
+   "tld": "de"
+  },
+  {
+   "subdomain": "proliance",
+   "tld": "de"
+  },
+  {
+   "subdomain": "contabo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dnsnet",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aer-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "peak-one",
+   "tld": "de"
+  },
+  {
+   "subdomain": "airmo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "seniovo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "valuenet-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "funkeworks",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dgf",
+   "tld": "de"
+  },
+  {
+   "subdomain": "green-flexibility",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ckm-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "syseleven",
+   "tld": "de"
+  },
+  {
+   "subdomain": "saeki",
+   "tld": "de"
+  },
+  {
+   "subdomain": "jobrad-loop",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kompetenz-jugendhilfe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "promodata",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vdwbayern",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gustavogusto",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kinderwelt-hamburg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "demecan",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nordsee",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tauw",
+   "tld": "de"
+  },
+  {
+   "subdomain": "invia",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ftapi",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ambrock",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hiq",
+   "tld": "de"
+  },
+  {
+   "subdomain": "noventive",
+   "tld": "de"
+  },
+  {
+   "subdomain": "navax-software",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dmcgroup",
+   "tld": "de"
+  },
+  {
+   "subdomain": "assenagon",
+   "tld": "de"
+  },
+  {
+   "subdomain": "enernovix",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kaiserwetter",
+   "tld": "de"
+  },
+  {
+   "subdomain": "autorola",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aroundhome",
+   "tld": "de"
+  },
+  {
+   "subdomain": "timify",
+   "tld": "de"
+  },
+  {
+   "subdomain": "univativ-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "darkside",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mavig",
+   "tld": "de"
+  },
+  {
+   "subdomain": "qaware",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ubilabs",
+   "tld": "de"
+  },
+  {
+   "subdomain": "novomind",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bring-labs",
+   "tld": "de"
+  },
+  {
+   "subdomain": "publiccloudgroup",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dedicom",
+   "tld": "de"
+  },
+  {
+   "subdomain": "btelligent",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ryd",
+   "tld": "de"
+  },
+  {
+   "subdomain": "frommer-legal",
+   "tld": "de"
+  },
+  {
+   "subdomain": "conet",
+   "tld": "de"
+  },
+  {
+   "subdomain": "stiftung-spi",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cybercurriculum",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gustavepple",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pta",
+   "tld": "de"
+  },
+  {
+   "subdomain": "euro-trainings-centre-etc-ggmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fellowpro",
+   "tld": "de"
+  },
+  {
+   "subdomain": "59engineers",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pdv",
+   "tld": "de"
+  },
+  {
+   "subdomain": "urari",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mindeight",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wbg-friedrichshain",
+   "tld": "de"
+  },
+  {
+   "subdomain": "greenit",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bidt",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pramlgroup",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ebp-consulting",
+   "tld": "de"
+  },
+  {
+   "subdomain": "yer-deutschland",
+   "tld": "de"
+  },
+  {
+   "subdomain": "optikhallmann",
+   "tld": "de"
+  },
+  {
+   "subdomain": "welearn",
+   "tld": "de"
+  },
+  {
+   "subdomain": "1komma5grad",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ambior-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "academia-holding-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "armira-beteiligungen-gmbh-co-kg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "adsquare",
+   "tld": "de"
+  },
+  {
+   "subdomain": "atgde",
+   "tld": "de"
+  },
+  {
+   "subdomain": "amplio",
+   "tld": "de"
+  },
+  {
+   "subdomain": "adragos-leipzig",
+   "tld": "de"
+  },
+  {
+   "subdomain": "amnesty-international-deutschland",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aktivbank",
+   "tld": "de"
+  },
+  {
+   "subdomain": "antenne-deutschland",
+   "tld": "de"
+  },
+  {
+   "subdomain": "55birchstreet",
+   "tld": "de"
+  },
+  {
+   "subdomain": "abcfinlab",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ams-technologies-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "anybill",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aserto",
+   "tld": "de"
+  },
+  {
+   "subdomain": "audi-business-innovation-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bauer-elektroanlagen",
+   "tld": "de"
+  },
+  {
+   "subdomain": "project-a",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hornetsecurity",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bergmanclinics",
+   "tld": "de"
+  },
+  {
+   "subdomain": "autohaus-royal",
+   "tld": "de"
+  },
+  {
+   "subdomain": "autohaus-bleker-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "meteocontrol",
+   "tld": "de"
+  },
+  {
+   "subdomain": "artnight-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "undkrauss",
+   "tld": "de"
+  },
+  {
+   "subdomain": "moore-tk",
+   "tld": "de"
+  },
+  {
+   "subdomain": "carpus",
+   "tld": "de"
+  },
+  {
+   "subdomain": "okapiorbits",
+   "tld": "de"
+  },
+  {
+   "subdomain": "autarcenergy",
+   "tld": "de"
+  },
+  {
+   "subdomain": "finetech",
+   "tld": "de"
+  },
+  {
+   "subdomain": "auxmoney-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "asg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "p3-security",
+   "tld": "de"
+  },
+  {
+   "subdomain": "homaris",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ba-tax-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "raible",
+   "tld": "de"
+  },
+  {
+   "subdomain": "maxsolar",
+   "tld": "de"
+  },
+  {
+   "subdomain": "berlinhaus-verwaltung-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "steadforce",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bell-flavors-fragrances-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "greenwind-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "timpla",
+   "tld": "de"
+  },
+  {
+   "subdomain": "asellerate-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "albaberlin",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dornier-medtech",
+   "tld": "de"
+  },
+  {
+   "subdomain": "crozdach",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bralebau",
+   "tld": "de"
+  },
+  {
+   "subdomain": "norsan",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mehr-ampere",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gel-express-logistik",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ifg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "softdoor",
+   "tld": "de"
+  },
+  {
+   "subdomain": "solareins",
+   "tld": "de"
+  },
+  {
+   "subdomain": "klebl",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tng",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tum",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ass",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aw-algorithmwatch-ggmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bauer-kirch",
+   "tld": "de"
+  },
+  {
+   "subdomain": "scrapbees",
+   "tld": "de"
+  },
+  {
+   "subdomain": "honest-catch",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aventus",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bfgroup",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ampere",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aparts",
+   "tld": "de"
+  },
+  {
+   "subdomain": "landenberg-medical-institute",
+   "tld": "de"
+  },
+  {
+   "subdomain": "yepp",
+   "tld": "de"
+  },
+  {
+   "subdomain": "personal-partner",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gti-elektroanlagen",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fair-parken",
+   "tld": "de"
+  },
+  {
+   "subdomain": "flowprime",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ghcsolutions",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gutachterix",
+   "tld": "de"
+  },
+  {
+   "subdomain": "baeuerle",
+   "tld": "de"
+  },
+  {
+   "subdomain": "com-in",
+   "tld": "de"
+  },
+  {
+   "subdomain": "swiss-sense",
+   "tld": "de"
+  },
+  {
+   "subdomain": "twentyfour-industries",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bewunder",
+   "tld": "de"
+  },
+  {
+   "subdomain": "circus",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dida",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ethinking-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "imfusion",
+   "tld": "de"
+  },
+  {
+   "subdomain": "twaice",
+   "tld": "de"
+  },
+  {
+   "subdomain": "peakace",
+   "tld": "de"
+  },
+  {
+   "subdomain": "floy",
+   "tld": "de"
+  },
+  {
+   "subdomain": "autonomous-teaming",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aesir",
+   "tld": "de"
+  },
+  {
+   "subdomain": "checkmk-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nordic-hamburg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ariadne",
+   "tld": "de"
+  },
+  {
+   "subdomain": "youhamburg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "instaff-jobs",
+   "tld": "de"
+  },
+  {
+   "subdomain": "redalpine",
+   "tld": "de"
+  },
+  {
+   "subdomain": "real-digital",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nextbike",
+   "tld": "de"
+  },
+  {
+   "subdomain": "envelio",
+   "tld": "de"
+  },
+  {
+   "subdomain": "umh-systems-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "elastique-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "skalbach-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dental21",
+   "tld": "de"
+  },
+  {
+   "subdomain": "leitwerk-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kb1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "voessing",
+   "tld": "de"
+  },
+  {
+   "subdomain": "apelos",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ecovis-kso",
+   "tld": "de"
+  },
+  {
+   "subdomain": "zahneinsgmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kitarino-service-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dieseo-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "maibornwolff",
+   "tld": "de"
+  },
+  {
+   "subdomain": "becker-buettner-held-partgmbb-1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "palabra-praxisgruppe-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "rex",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hirschen-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "zfb",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tiemeyer",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hwp",
+   "tld": "de"
+  },
+  {
+   "subdomain": "brl",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mtr-rechtsanwaltsgesellschaft-mbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "zurheide-feine-kost-kg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "weber-ingenieure-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sungrow-emea",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fieldfisher",
+   "tld": "de"
+  },
+  {
+   "subdomain": "jungvonmatt",
+   "tld": "de"
+  },
+  {
+   "subdomain": "businessangels",
+   "tld": "de"
+  },
+  {
+   "subdomain": "goerg-partnerschaft-von-rechtsanwaelten",
+   "tld": "de"
+  },
+  {
+   "subdomain": "creso-ggmbh-gbb-mbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sirius",
+   "tld": "de"
+  },
+  {
+   "subdomain": "medermis-clinics-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "valeara",
+   "tld": "de"
+  },
+  {
+   "subdomain": "getec-holding",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hitzler",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pepco",
+   "tld": "de"
+  },
+  {
+   "subdomain": "karrieretutor-de",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lifelink-medical-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "es-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ramp106-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "authilde",
+   "tld": "de"
+  },
+  {
+   "subdomain": "enlite",
+   "tld": "de"
+  },
+  {
+   "subdomain": "falkensteg-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dci",
+   "tld": "de"
+  },
+  {
+   "subdomain": "afc-gruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "prime-time-fitness",
+   "tld": "de"
+  },
+  {
+   "subdomain": "viu-ventures",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ypog-law",
+   "tld": "de"
+  },
+  {
+   "subdomain": "rumble",
+   "tld": "de"
+  },
+  {
+   "subdomain": "arqis",
+   "tld": "de"
+  },
+  {
+   "subdomain": "intense-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "eckert-schulen",
+   "tld": "de"
+  },
+  {
+   "subdomain": "360volt-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "huz",
+   "tld": "de"
+  },
+  {
+   "subdomain": "swissbit",
+   "tld": "de"
+  },
+  {
+   "subdomain": "1000satellites-coworking",
+   "tld": "de"
+  },
+  {
+   "subdomain": "poellath-rechtsanwaelte",
+   "tld": "de"
+  },
+  {
+   "subdomain": "rosengarten-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "triple-a",
+   "tld": "de"
+  },
+  {
+   "subdomain": "comma-soft",
+   "tld": "de"
+  },
+  {
+   "subdomain": "digit4u-bs",
+   "tld": "de"
+  },
+  {
+   "subdomain": "knick-elektronische-messgeraete-gmbh-co",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hws",
+   "tld": "de"
+  },
+  {
+   "subdomain": "studyflix-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tpg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dr-born-dr-ermel-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "planqc-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "augprien",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aktiv-schuh-handelsgesellschaft-mbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "erste-hausverwaltung-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "e-shelter-security",
+   "tld": "de"
+  },
+  {
+   "subdomain": "go-express-logistics-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "thomassabo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "midea-europe-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "theod-mahr-soehne-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "q-ant-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "360t",
+   "tld": "de"
+  },
+  {
+   "subdomain": "christoph-dornier-klinik",
+   "tld": "de"
+  },
+  {
+   "subdomain": "epi-use",
+   "tld": "de"
+  },
+  {
+   "subdomain": "it-haus-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "marta",
+   "tld": "de"
+  },
+  {
+   "subdomain": "schuermann",
+   "tld": "de"
+  },
+  {
+   "subdomain": "velptec",
+   "tld": "de"
+  },
+  {
+   "subdomain": "reflex-aerospace-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "exmox-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "rottler",
+   "tld": "de"
+  },
+  {
+   "subdomain": "alexander-thamm-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "center",
+   "tld": "de"
+  },
+  {
+   "subdomain": "falk",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gross-und-partner",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gbc-gruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "europ-assistance-services-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "infratec-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "primestar-hospitality",
+   "tld": "de"
+  },
+  {
+   "subdomain": "prinzing-elektrotechnik-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "teamzukunft-ggmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wentzel-dr-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tmsgmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "prematch-sports-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "trusteq-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "globalct",
+   "tld": "de"
+  },
+  {
+   "subdomain": "arverio",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kita-kinderzimmer",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pbvi",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bikeleasing",
+   "tld": "de"
+  },
+  {
+   "subdomain": "byteclub",
+   "tld": "de"
+  },
+  {
+   "subdomain": "clarius",
+   "tld": "de"
+  },
+  {
+   "subdomain": "einhundert-energie-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cafedelsol",
+   "tld": "de"
+  },
+  {
+   "subdomain": "empira",
+   "tld": "de"
+  },
+  {
+   "subdomain": "haevg-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "joblinge",
+   "tld": "de"
+  },
+  {
+   "subdomain": "myra",
+   "tld": "de"
+  },
+  {
+   "subdomain": "maybach-medical-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "spotmyenergy",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hoffmann-eitle",
+   "tld": "de"
+  },
+  {
+   "subdomain": "outdooractive",
+   "tld": "de"
+  },
+  {
+   "subdomain": "penning-sanitaer-handel-gmbh-co-kg-1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gomedicus-group-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cycap",
+   "tld": "de"
+  },
+  {
+   "subdomain": "crc-clean-room-consulting-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dierck-gruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "landmarken-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "greenflash",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nimax-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mway",
+   "tld": "de"
+  },
+  {
+   "subdomain": "paperandtea",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pjm",
+   "tld": "de"
+  },
+  {
+   "subdomain": "plusyou-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sassyclassy",
+   "tld": "de"
+  },
+  {
+   "subdomain": "raith-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "synaforce-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "the-nu-company-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "saxoventwindpunx",
+   "tld": "de"
+  },
+  {
+   "subdomain": "construktiv-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "900grad-steuerberatung",
+   "tld": "de"
+  },
+  {
+   "subdomain": "amiconsult",
+   "tld": "de"
+  },
+  {
+   "subdomain": "govtech",
+   "tld": "de"
+  },
+  {
+   "subdomain": "effzeh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "adorsys",
+   "tld": "de"
+  },
+  {
+   "subdomain": "its-gruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "heinz-lackmann-gmbh-co-kg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lebenshilfe-wolfsburg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "munich-security-conference-1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bb-hotels-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "oxg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "conlab-solutions",
+   "tld": "de"
+  },
+  {
+   "subdomain": "profi-engineering-systems-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "towa",
+   "tld": "de"
+  },
+  {
+   "subdomain": "zasta-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "reverion",
+   "tld": "de"
+  },
+  {
+   "subdomain": "adbaker-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "msg-industry-advisors-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "proteros-biostructures-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "armedangels",
+   "tld": "de"
+  },
+  {
+   "subdomain": "acconsis-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dr-kleeberg-partner-gmbh-wpg-stbg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "baupal-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aampere",
+   "tld": "de"
+  },
+  {
+   "subdomain": "flex-capital-management-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "haeger-consulting",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hum-systems-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "heim-watt",
+   "tld": "de"
+  },
+  {
+   "subdomain": "linkbroker",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lemonaid-beverages-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "drive-consulting",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ineratec-gmbh-1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "karl-berrang-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "maisenbacher-hort-partner-1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "myty",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mynaric",
+   "tld": "de"
+  },
+  {
+   "subdomain": "semdor-pharma-group-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tablemedia",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wayes-gmbh-co-kg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vollcorner",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vielfaltmenue",
+   "tld": "de"
+  },
+  {
+   "subdomain": "quantum-diamond",
+   "tld": "de"
+  },
+  {
+   "subdomain": "3pc",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aktion-mensch",
+   "tld": "de"
+  },
+  {
+   "subdomain": "brandung",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dbs",
+   "tld": "de"
+  },
+  {
+   "subdomain": "doctorflix",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dr-schmidt-und-partner",
+   "tld": "de"
+  },
+  {
+   "subdomain": "derichebourg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hafen-und-hof",
+   "tld": "de"
+  },
+  {
+   "subdomain": "high-office-it-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hbm",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kalorimeta",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fastlta",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mediengruppe-bayern-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "indasys",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nextwind",
+   "tld": "de"
+  },
+  {
+   "subdomain": "neoshare",
+   "tld": "de"
+  },
+  {
+   "subdomain": "smartvillage",
+   "tld": "de"
+  },
+  {
+   "subdomain": "verivox",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pair",
+   "tld": "de"
+  },
+  {
+   "subdomain": "legartis",
+   "tld": "de"
+  },
+  {
+   "subdomain": "teamvet-verbund",
+   "tld": "de"
+  },
+  {
+   "subdomain": "weltenbauer-software-entwicklung-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wulf-objektbetreuung",
+   "tld": "de"
+  },
+  {
+   "subdomain": "peakpeak",
+   "tld": "de"
+  },
+  {
+   "subdomain": "csz",
+   "tld": "de"
+  },
+  {
+   "subdomain": "viehoff-gruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nicos-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aeyde",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bbdo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "autohaus-timmermanns",
+   "tld": "de"
+  },
+  {
+   "subdomain": "closed",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cps-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dehogabw",
+   "tld": "de"
+  },
+  {
+   "subdomain": "deinzer-weyland-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ecotel",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gesis",
+   "tld": "de"
+  },
+  {
+   "subdomain": "goodbytz",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lavera",
+   "tld": "de"
+  },
+  {
+   "subdomain": "m4c",
+   "tld": "de"
+  },
+  {
+   "subdomain": "metropol-immobiliengruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "segmenta",
+   "tld": "de"
+  },
+  {
+   "subdomain": "snocks",
+   "tld": "de"
+  },
+  {
+   "subdomain": "voltfang",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mueller-merkle",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vollack",
+   "tld": "de"
+  },
+  {
+   "subdomain": "liveeo-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "valuedesk",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wibau",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nunatak",
+   "tld": "de"
+  },
+  {
+   "subdomain": "academediaeducation-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "adn",
+   "tld": "de"
+  },
+  {
+   "subdomain": "argo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "asseco-solutions",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dfb",
+   "tld": "de"
+  },
+  {
+   "subdomain": "drachenreiter-ggmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "event-inc",
+   "tld": "de"
+  },
+  {
+   "subdomain": "german-airways",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hasenkamp",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gpnz",
+   "tld": "de"
+  },
+  {
+   "subdomain": "interaktiv-ggmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kindersprachbruecke-jena-ev",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kvlgroup",
+   "tld": "de"
+  },
+  {
+   "subdomain": "charlesundcharlottegmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "leonine",
+   "tld": "de"
+  },
+  {
+   "subdomain": "loxam-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "idealworks",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ounda-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mutabor",
+   "tld": "de"
+  },
+  {
+   "subdomain": "papkeconsulting",
+   "tld": "de"
+  },
+  {
+   "subdomain": "prenode",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tertianum",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tecvia",
+   "tld": "de"
+  },
+  {
+   "subdomain": "scalefree",
+   "tld": "de"
+  },
+  {
+   "subdomain": "theaterbremen",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wefralife",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wks-technik",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dmrz",
+   "tld": "com"
+  },
+  {
+   "subdomain": "skad",
+   "tld": "com"
+  },
+  {
+   "subdomain": "ahead-gmbh",
+   "tld": "com"
+  },
+  {
+   "subdomain": "ailylabs",
+   "tld": "com"
+  },
+  {
+   "subdomain": "ucm",
+   "tld": "com"
+  },
+  {
+   "subdomain": "veternicum-gmbh",
+   "tld": "com"
+  },
+  {
+   "subdomain": "vmc-gmbh",
+   "tld": "com"
+  },
+  {
+   "subdomain": "westbridge-group",
+   "tld": "com"
+  },
+  {
+   "subdomain": "assentio",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bik",
+   "tld": "de"
+  },
+  {
+   "subdomain": "appliedai",
+   "tld": "de"
+  },
+  {
+   "subdomain": "blueforte",
+   "tld": "de"
+  },
+  {
+   "subdomain": "blue-ocean-entertainment-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "carvia-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "crowe-bpg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "building-radar",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dbwv",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dc-datacenter-group-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dgi",
+   "tld": "de"
+  },
+  {
+   "subdomain": "etribes-connect",
+   "tld": "de"
+  },
+  {
+   "subdomain": "flossbach-von-storch-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "emil-group-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "enviria",
+   "tld": "de"
+  },
+  {
+   "subdomain": "freicon",
+   "tld": "de"
+  },
+  {
+   "subdomain": "frtg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "exolaunch",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fuchs-eule",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gpe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hhpberlin",
+   "tld": "de"
+  },
+  {
+   "subdomain": "house-of-yas",
+   "tld": "de"
+  },
+  {
+   "subdomain": "imaxxam",
+   "tld": "de"
+  },
+  {
+   "subdomain": "holidaycheck",
+   "tld": "de"
+  },
+  {
+   "subdomain": "insglueck",
+   "tld": "de"
+  },
+  {
+   "subdomain": "menio",
+   "tld": "de"
+  },
+  {
+   "subdomain": "metergrid",
+   "tld": "de"
+  },
+  {
+   "subdomain": "onventis",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nc-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "reev",
+   "tld": "de"
+  },
+  {
+   "subdomain": "remazing-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "safetonet-family-store",
+   "tld": "de"
+  },
+  {
+   "subdomain": "one-productivity",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pcs-systemtechnik-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "schickler",
+   "tld": "de"
+  },
+  {
+   "subdomain": "seitenbau-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sl-rasch-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "summitas",
+   "tld": "de"
+  },
+  {
+   "subdomain": "spread-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vitafy",
+   "tld": "de"
+  },
+  {
+   "subdomain": "telluride",
+   "tld": "de"
+  },
+  {
+   "subdomain": "stp-one",
+   "tld": "de"
+  },
+  {
+   "subdomain": "chp-gruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "achtung",
+   "tld": "de"
+  },
+  {
+   "subdomain": "antoni",
+   "tld": "de"
+  },
+  {
+   "subdomain": "asz",
+   "tld": "de"
+  },
+  {
+   "subdomain": "beratungscontor",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bold-epic-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "buendnis-90die-gruenen",
+   "tld": "de"
+  },
+  {
+   "subdomain": "baramundi-software-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "caigos-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "chp",
+   "tld": "de"
+  },
+  {
+   "subdomain": "capmo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "contentbird",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cresco",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dela-lebensversicherungen",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dekom-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "delta-sport-handelskontor-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "elona-health",
+   "tld": "de"
+  },
+  {
+   "subdomain": "docmedico",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dlubal",
+   "tld": "de"
+  },
+  {
+   "subdomain": "erhardt-unternehmensgruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "flh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "eshop-guide",
+   "tld": "de"
+  },
+  {
+   "subdomain": "getquin",
+   "tld": "de"
+  },
+  {
+   "subdomain": "govradar",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fraser-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "healy-world-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hemro",
+   "tld": "de"
+  },
+  {
+   "subdomain": "icb-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "honeysales-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "imap-gmbh-1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kabs-service-logistik-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kmpro-muenchen-gmbh-co-kg-stbg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gridx",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kopfsachen",
+   "tld": "de"
+  },
+  {
+   "subdomain": "leinemann-partner",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lumenaza",
+   "tld": "de"
+  },
+  {
+   "subdomain": "meinauto-de",
+   "tld": "de"
+  },
+  {
+   "subdomain": "oberender",
+   "tld": "de"
+  },
+  {
+   "subdomain": "memodo-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ocumeda-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "primedus",
+   "tld": "de"
+  },
+  {
+   "subdomain": "prokuras",
+   "tld": "de"
+  },
+  {
+   "subdomain": "puschwahlig-workplace-law",
+   "tld": "de"
+  },
+  {
+   "subdomain": "prologa-1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "quadriga",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tesvolt-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "platoon-aviation",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tte-strategy",
+   "tld": "de"
+  },
+  {
+   "subdomain": "urano",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vgda",
+   "tld": "de"
+  },
+  {
+   "subdomain": "visable",
+   "tld": "de"
+  },
+  {
+   "subdomain": "yes-investmedia-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vicegolf",
+   "tld": "de"
+  },
+  {
+   "subdomain": "claimini-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "collana",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aristo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "brokeberlin",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cellumation",
+   "tld": "de"
+  },
+  {
+   "subdomain": "christundcompany",
+   "tld": "de"
+  },
+  {
+   "subdomain": "damedic-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "entityx",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ecoplanet-green-operations-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "blaudirekt",
+   "tld": "de"
+  },
+  {
+   "subdomain": "everbrent",
+   "tld": "de"
+  },
+  {
+   "subdomain": "esa-grimma",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hello-1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "knk-gruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lesora",
+   "tld": "de"
+  },
+  {
+   "subdomain": "m3connect",
+   "tld": "de"
+  },
+  {
+   "subdomain": "magazino",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mtg-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "neptune",
+   "tld": "de"
+  },
+  {
+   "subdomain": "evidentiq",
+   "tld": "de"
+  },
+  {
+   "subdomain": "omikron",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nobilis",
+   "tld": "de"
+  },
+  {
+   "subdomain": "parasol",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pahnke",
+   "tld": "de"
+  },
+  {
+   "subdomain": "planorg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "procom-automation",
+   "tld": "de"
+  },
+  {
+   "subdomain": "saeger-cie-zinshaus-investments-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "storymachine",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tgm-kanzlei",
+   "tld": "de"
+  },
+  {
+   "subdomain": "rothenberger-gruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "usd-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "workist-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tradedoubler-en",
+   "tld": "de"
+  },
+  {
+   "subdomain": "zarinfar-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aam2core-holding-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vivid",
+   "tld": "de"
+  },
+  {
+   "subdomain": "climate",
+   "tld": "de"
+  },
+  {
+   "subdomain": "21future",
+   "tld": "de"
+  },
+  {
+   "subdomain": "anqa-itsecurity-de",
+   "tld": "de"
+  },
+  {
+   "subdomain": "asgoodasnew-electronics-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "asb-berlin",
+   "tld": "de"
+  },
+  {
+   "subdomain": "beb-immobilien-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "beilmann-marketing-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "biogeen",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bulex-rechtsanwaltsgesellschaft",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cloudbridge-consulting-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "codeblick",
+   "tld": "de"
+  },
+  {
+   "subdomain": "condo-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cureosity-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cyber-wear",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cyclize",
+   "tld": "de"
+  },
+  {
+   "subdomain": "deneff",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dishdigital",
+   "tld": "de"
+  },
+  {
+   "subdomain": "echte-mamas-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "edb",
+   "tld": "de"
+  },
+  {
+   "subdomain": "emp-1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "essentry",
+   "tld": "de"
+  },
+  {
+   "subdomain": "euprax",
+   "tld": "de"
+  },
+  {
+   "subdomain": "eqs-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "efeso-management-consultants-dach",
+   "tld": "de"
+  },
+  {
+   "subdomain": "exccon",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fairfood-freiburg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fcf-fox-corporate-finance-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fincite-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "freiburger-stadtbau-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "getpress-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fischbach-gruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "innolizer-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "framos",
+   "tld": "de"
+  },
+  {
+   "subdomain": "holoplot",
+   "tld": "de"
+  },
+  {
+   "subdomain": "johner-institut-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ionity-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kumi-health-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lime-tech",
+   "tld": "de"
+  },
+  {
+   "subdomain": "memox-deutschland-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lionment-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mev",
+   "tld": "de"
+  },
+  {
+   "subdomain": "michl-gruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kuhn-und-partner-ingenieure",
+   "tld": "de"
+  },
+  {
+   "subdomain": "muellerschupfner",
+   "tld": "de"
+  },
+  {
+   "subdomain": "netzlink",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nfon",
+   "tld": "de"
+  },
+  {
+   "subdomain": "noyes-robotics-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "omos-media-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pixum",
+   "tld": "de"
+  },
+  {
+   "subdomain": "rausgegangen",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ryl",
+   "tld": "de"
+  },
+  {
+   "subdomain": "schluetersche-mediengruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "skytanking",
+   "tld": "de"
+  },
+  {
+   "subdomain": "semron",
+   "tld": "de"
+  },
+  {
+   "subdomain": "security-research-labs",
+   "tld": "de"
+  },
+  {
+   "subdomain": "smf-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "social-dna",
+   "tld": "de"
+  },
+  {
+   "subdomain": "spiegel-institut",
+   "tld": "de"
+  },
+  {
+   "subdomain": "stan-studios-gmbh-co-kg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "synsero",
+   "tld": "de"
+  },
+  {
+   "subdomain": "talentrocket",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tegosgroup",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tempelhof-projekt-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "theion-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tli-stbg-dobner-gmbh-co-kg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "undconsorten",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vision-reality",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wibatax",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wecreate-germany-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "worksimple",
+   "tld": "de"
+  },
+  {
+   "subdomain": "y1-digital-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "viastore-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "yfoodlabs",
+   "tld": "de"
+  },
+  {
+   "subdomain": "zenveo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aimconsulting",
+   "tld": "de"
+  },
+  {
+   "subdomain": "allgeier-inovar-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cylib-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "afilio",
+   "tld": "de"
+  },
+  {
+   "subdomain": "adragos-pharma",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ambihome-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "albrings-mueller-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "amaranth-advisory-1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "anhalt",
+   "tld": "de"
+  },
+  {
+   "subdomain": "basecamp",
+   "tld": "de"
+  },
+  {
+   "subdomain": "brbappel-partner",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bridgemaker-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "caelo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "calm-tageskliniken-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "buchner-partner-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cansativa",
+   "tld": "de"
+  },
+  {
+   "subdomain": "carfax-europe-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ccf",
+   "tld": "de"
+  },
+  {
+   "subdomain": "checktur-io-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "civey-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "continum",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dachs-it",
+   "tld": "de"
+  },
+  {
+   "subdomain": "consileon",
+   "tld": "de"
+  },
+  {
+   "subdomain": "denkwerk-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "digital-manufaktur-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "digetiers-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "earnesto",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ea-holding",
+   "tld": "de"
+  },
+  {
+   "subdomain": "e-lyte",
+   "tld": "de"
+  },
+  {
+   "subdomain": "eeden",
+   "tld": "de"
+  },
+  {
+   "subdomain": "emeram-capital-partners-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "emma-noah-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "energy-software-holding-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "falling-walls",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gauly-advisors",
+   "tld": "de"
+  },
+  {
+   "subdomain": "faqhealth",
+   "tld": "de"
+  },
+  {
+   "subdomain": "exeltis",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gokarla-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "habona-invest-gmbh-1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "giga-green",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hagos-eg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hanseatickids",
+   "tld": "de"
+  },
+  {
+   "subdomain": "good-hood-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hck",
+   "tld": "de"
+  },
+  {
+   "subdomain": "heinekingmedia",
+   "tld": "de"
+  },
+  {
+   "subdomain": "iot-venture-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hubject-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "intumind",
+   "tld": "de"
+  },
+  {
+   "subdomain": "jochen-schweizer-gruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "krammer",
+   "tld": "de"
+  },
+  {
+   "subdomain": "koppla",
+   "tld": "de"
+  },
+  {
+   "subdomain": "liquida-inkasso-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "martin-et-karczinski-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lytra",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mehrsalz",
+   "tld": "de"
+  },
+  {
+   "subdomain": "jcb-deutschland-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "light-art-space-ggmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mum",
+   "tld": "de"
+  },
+  {
+   "subdomain": "natsana",
+   "tld": "de"
+  },
+  {
+   "subdomain": "node-energy",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mlgruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nova-smile",
+   "tld": "de"
+  },
+  {
+   "subdomain": "passion4business",
+   "tld": "de"
+  },
+  {
+   "subdomain": "oceanoutdoorde",
+   "tld": "de"
+  },
+  {
+   "subdomain": "penzilla-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pawlik",
+   "tld": "de"
+  },
+  {
+   "subdomain": "predium",
+   "tld": "de"
+  },
+  {
+   "subdomain": "quintas",
+   "tld": "de"
+  },
+  {
+   "subdomain": "planetafoods",
+   "tld": "de"
+  },
+  {
+   "subdomain": "rooflineai-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "roman-klis-design-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "schiffmann",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pick-pack-24-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "schmittgall",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sll-automotive-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "smight-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "siegwerk-ventures",
+   "tld": "de"
+  },
+  {
+   "subdomain": "soley-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "suedwestmetall",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sontowski-partner-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "stilfaser-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sustentio",
+   "tld": "de"
+  },
+  {
+   "subdomain": "svg-sued",
+   "tld": "de"
+  },
+  {
+   "subdomain": "terra-infrastructure",
+   "tld": "de"
+  },
+  {
+   "subdomain": "travelcircus",
+   "tld": "de"
+  },
+  {
+   "subdomain": "timeless-investments",
+   "tld": "de"
+  },
+  {
+   "subdomain": "truckoo-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vindelici",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vsquadrat",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vivimari",
+   "tld": "de"
+  },
+  {
+   "subdomain": "zausinger",
+   "tld": "de"
+  },
+  {
+   "subdomain": "zbf",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vmray-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "codex-partners",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dibberggmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "21dx-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "3st-kommunikation",
+   "tld": "de"
+  },
+  {
+   "subdomain": "albert-schweitzer-stiftung",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aliceandbob",
+   "tld": "de"
+  },
+  {
+   "subdomain": "amplimind",
+   "tld": "de"
+  },
+  {
+   "subdomain": "asset-one",
+   "tld": "de"
+  },
+  {
+   "subdomain": "amberra",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ausbildung-de",
+   "tld": "de"
+  },
+  {
+   "subdomain": "auretas",
+   "tld": "de"
+  },
+  {
+   "subdomain": "auvaria",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bbc-studios-germany-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "avenit-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "becken-holding-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bfv",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bookit",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cfl-cargo-deutschland-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "climedo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "consolinno",
+   "tld": "de"
+  },
+  {
+   "subdomain": "codecampn",
+   "tld": "de"
+  },
+  {
+   "subdomain": "correctiv",
+   "tld": "de"
+  },
+  {
+   "subdomain": "coppen",
+   "tld": "de"
+  },
+  {
+   "subdomain": "damm-bierbaum-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dh-mechatronic-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "d-o-b-landtechnik-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "deepdrive-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cycle",
+   "tld": "de"
+  },
+  {
+   "subdomain": "credium",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dreicad-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "edurino",
+   "tld": "de"
+  },
+  {
+   "subdomain": "e-ca",
+   "tld": "de"
+  },
+  {
+   "subdomain": "emondo-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "evolutiq-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "europcell",
+   "tld": "de"
+  },
+  {
+   "subdomain": "faaren",
+   "tld": "de"
+  },
+  {
+   "subdomain": "foxinsights",
+   "tld": "de"
+  },
+  {
+   "subdomain": "franzrosa",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fides-technology-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fit-reisen",
+   "tld": "de"
+  },
+  {
+   "subdomain": "getec-energie-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "glassdollar",
+   "tld": "de"
+  },
+  {
+   "subdomain": "goreha",
+   "tld": "de"
+  },
+  {
+   "subdomain": "grub-brugger",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gridfuse",
+   "tld": "de"
+  },
+  {
+   "subdomain": "friedrich-zufall-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gruenerpunkt",
+   "tld": "de"
+  },
+  {
+   "subdomain": "haendlerbund-management-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "goodlife",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hep-global-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "h2fly-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "htgf",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hako-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "huk-autowelt",
+   "tld": "de"
+  },
+  {
+   "subdomain": "huemmer",
+   "tld": "de"
+  },
+  {
+   "subdomain": "holidaypirates",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ihk-suedlicher-oberrhein",
+   "tld": "de"
+  },
+  {
+   "subdomain": "iamip",
+   "tld": "de"
+  },
+  {
+   "subdomain": "iits",
+   "tld": "de"
+  },
+  {
+   "subdomain": "immojects",
+   "tld": "de"
+  },
+  {
+   "subdomain": "invest4kids",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ip-cs",
+   "tld": "de"
+  },
+  {
+   "subdomain": "it-p",
+   "tld": "de"
+  },
+  {
+   "subdomain": "jamestown",
+   "tld": "de"
+  },
+  {
+   "subdomain": "june",
+   "tld": "de"
+  },
+  {
+   "subdomain": "jom-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kai-otto-architekten-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kern-microtechnik",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kinderwunsch",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kms-team-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "k-juergensen",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kraftling",
+   "tld": "de"
+  },
+  {
+   "subdomain": "leibniz-hki",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kugu",
+   "tld": "de"
+  },
+  {
+   "subdomain": "meltingelements",
+   "tld": "de"
+  },
+  {
+   "subdomain": "meteoviva-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "michael-wessel",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mobiko",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ml-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "moebel-de",
+   "tld": "de"
+  },
+  {
+   "subdomain": "niboline-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mrge-group-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "neonex",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nihon-kohden-europe-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nvbw-mbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nitrado",
+   "tld": "de"
+  },
+  {
+   "subdomain": "olando-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "onpier",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nuvotex",
+   "tld": "de"
+  },
+  {
+   "subdomain": "papair-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "optimax-energy-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pava-partners",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pharma4u",
+   "tld": "de"
+  },
+  {
+   "subdomain": "peoplex",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pmone",
+   "tld": "de"
+  },
+  {
+   "subdomain": "plantura",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pomelo-co",
+   "tld": "de"
+  },
+  {
+   "subdomain": "polarstern-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "portagon",
+   "tld": "de"
+  },
+  {
+   "subdomain": "positec-germany-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ppi-media-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "processand",
+   "tld": "de"
+  },
+  {
+   "subdomain": "recup",
+   "tld": "de"
+  },
+  {
+   "subdomain": "protekto-gruppe-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "realeyes",
+   "tld": "de"
+  },
+  {
+   "subdomain": "rocksmedia",
+   "tld": "de"
+  },
+  {
+   "subdomain": "rapid-data",
+   "tld": "de"
+  },
+  {
+   "subdomain": "saltrock",
+   "tld": "de"
+  },
+  {
+   "subdomain": "schmidhuber",
+   "tld": "de"
+  },
+  {
+   "subdomain": "schletter-solar-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "schoeffel",
+   "tld": "de"
+  },
+  {
+   "subdomain": "schoene-neue-kinder",
+   "tld": "de"
+  },
+  {
+   "subdomain": "schryver",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sda-software-defined-automation-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sensorberg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "selfbits",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sigo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "simplifa",
+   "tld": "de"
+  },
+  {
+   "subdomain": "slash-digital",
+   "tld": "de"
+  },
+  {
+   "subdomain": "stelp",
+   "tld": "de"
+  },
+  {
+   "subdomain": "stapelstein",
+   "tld": "de"
+  },
+  {
+   "subdomain": "strategis-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "strenger-gruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sunovis-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sportec-solutions",
+   "tld": "de"
+  },
+  {
+   "subdomain": "systema-datentechnik",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tantive",
+   "tld": "de"
+  },
+  {
+   "subdomain": "supercode-gmbh-co-kg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tandler",
+   "tld": "de"
+  },
+  {
+   "subdomain": "taskom",
+   "tld": "de"
+  },
+  {
+   "subdomain": "telecomputer-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tbinternational",
+   "tld": "de"
+  },
+  {
+   "subdomain": "techquartier",
+   "tld": "de"
+  },
+  {
+   "subdomain": "thjnkag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "thomas-henry-gmbh-co-kg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tngtech",
+   "tld": "de"
+  },
+  {
+   "subdomain": "temedica",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tri-train-rental-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "verbaneum",
+   "tld": "de"
+  },
+  {
+   "subdomain": "voraus",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vsti",
+   "tld": "de"
+  },
+  {
+   "subdomain": "webgo-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "agora-thinktanks",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ymesg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "algol-consulting",
+   "tld": "de"
+  },
+  {
+   "subdomain": "claneo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cloud-astro",
+   "tld": "de"
+  },
+  {
+   "subdomain": "alqemgmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "contentpass",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dhme",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ab-ct-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "acker",
+   "tld": "de"
+  },
+  {
+   "subdomain": "accscale",
+   "tld": "de"
+  },
+  {
+   "subdomain": "agnosconet",
+   "tld": "de"
+  },
+  {
+   "subdomain": "agora-transport-transformation-ggmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ambrosys",
+   "tld": "de"
+  },
+  {
+   "subdomain": "akademisches-bildungs-center",
+   "tld": "de"
+  },
+  {
+   "subdomain": "anna-schmidt-schule",
+   "tld": "de"
+  },
+  {
+   "subdomain": "apc-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "antares-consulting-1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "apploft",
+   "tld": "de"
+  },
+  {
+   "subdomain": "art-tempi",
+   "tld": "de"
+  },
+  {
+   "subdomain": "atd-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "arx",
+   "tld": "de"
+  },
+  {
+   "subdomain": "baden-wuerttemberg-international",
+   "tld": "de"
+  },
+  {
+   "subdomain": "avega",
+   "tld": "de"
+  },
+  {
+   "subdomain": "be-shaping-the-future",
+   "tld": "de"
+  },
+  {
+   "subdomain": "betterdoc",
+   "tld": "de"
+  },
+  {
+   "subdomain": "becker-kries",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bioweg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "boards-more-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "breuer-nachrichtentechnik-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bornholdt-lee-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "brumaire",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bauhauserde",
+   "tld": "de"
+  },
+  {
+   "subdomain": "battleroyalstudios",
+   "tld": "de"
+  },
+  {
+   "subdomain": "brighter-ai",
+   "tld": "de"
+  },
+  {
+   "subdomain": "business-by-nature-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "caphenia",
+   "tld": "de"
+  },
+  {
+   "subdomain": "chargecloud-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "christburg-campus-ggmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "complero-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "connox",
+   "tld": "de"
+  },
+  {
+   "subdomain": "convini-deutschland-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "crolla-lowis",
+   "tld": "de"
+  },
+  {
+   "subdomain": "credion-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "crowdfox-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cs-gp",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cybus-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ctrl-qs",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cyqueo-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "deutsche-giganetz",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dembach-goo-informatik-gmbh-co-kg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dieproduktmacher",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ecovery-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "digital-cuisine",
+   "tld": "de"
+  },
+  {
+   "subdomain": "db-rechtsanwaelte-mbb",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dammannworks",
+   "tld": "de"
+  },
+  {
+   "subdomain": "duh-group-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ecpmf-sce-mbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "elbkapitaene",
+   "tld": "de"
+  },
+  {
+   "subdomain": "eleganz",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ehret-klein-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "eurocres-consulting-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "euv-wohnen-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "evanium-healthcare",
+   "tld": "de"
+  },
+  {
+   "subdomain": "factory42",
+   "tld": "de"
+  },
+  {
+   "subdomain": "europa-center-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "filics",
+   "tld": "de"
+  },
+  {
+   "subdomain": "findiq-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ew-nutrition",
+   "tld": "de"
+  },
+  {
+   "subdomain": "flow",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fleishmanhillard",
+   "tld": "de"
+  },
+  {
+   "subdomain": "framen-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fulfin",
+   "tld": "de"
+  },
+  {
+   "subdomain": "geodata-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "financialcom",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gestalten",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gmk-markenberatung",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gwp",
+   "tld": "de"
+  },
+  {
+   "subdomain": "giata",
+   "tld": "de"
+  },
+  {
+   "subdomain": "haefft",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hateaid",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hoffnungstraeger-stiftung",
+   "tld": "de"
+  },
+  {
+   "subdomain": "her1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "horl-1993",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fritz-wahr-energie-gmbh-co-kg-1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ianus-simulation-gmbh-1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hsm",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ic-berlin-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "internations",
+   "tld": "de"
+  },
+  {
+   "subdomain": "intuity",
+   "tld": "de"
+  },
+  {
+   "subdomain": "island-collective",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kirberg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "itonics-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kiwi",
+   "tld": "de"
+  },
+  {
+   "subdomain": "knsk",
+   "tld": "de"
+  },
+  {
+   "subdomain": "koehler-group-stuttgart-fahrrad-de",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kvrn",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kochan",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kloeckner-i-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lightguard-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lindemann",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lawpilots",
+   "tld": "de"
+  },
+  {
+   "subdomain": "living-concept-werbeagentur-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "luis-technology",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lumaserv",
+   "tld": "de"
+  },
+  {
+   "subdomain": "manitz-finsterwald",
+   "tld": "de"
+  },
+  {
+   "subdomain": "markgraph",
+   "tld": "de"
+  },
+  {
+   "subdomain": "makeitfix",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mbgglobal",
+   "tld": "de"
+  },
+  {
+   "subdomain": "meinunterricht",
+   "tld": "de"
+  },
+  {
+   "subdomain": "metoda-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "merz-b-schwanen",
+   "tld": "de"
+  },
+  {
+   "subdomain": "markus-engel-holding-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mlc-direct",
+   "tld": "de"
+  },
+  {
+   "subdomain": "metro-markets-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "muli-cycles-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "metzen",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mybacs-vertriebs-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "neuhaus-consulting-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "muuuh-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nordantech",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nibe-systemtechnik-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "oneconcepts",
+   "tld": "de"
+  },
+  {
+   "subdomain": "paedquis-stiftung",
+   "tld": "de"
+  },
+  {
+   "subdomain": "partscloud",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pixel-photonics-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "now-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "praxis-dr-beer",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pixolith",
+   "tld": "de"
+  },
+  {
+   "subdomain": "primecapital-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "proveg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "reos",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pacemaker",
+   "tld": "de"
+  },
+  {
+   "subdomain": "radiohoreb",
+   "tld": "de"
+  },
+  {
+   "subdomain": "restlos",
+   "tld": "de"
+  },
+  {
+   "subdomain": "roast-market-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "rtc-rath-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "rft-kabel-brandenburg-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "saxess",
+   "tld": "de"
+  },
+  {
+   "subdomain": "rwth-international-academy",
+   "tld": "de"
+  },
+  {
+   "subdomain": "scale-energy-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "script-communications",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sawoo-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "shirtracer",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sfgroup",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sidekickhealth",
+   "tld": "de"
+  },
+  {
+   "subdomain": "silpion",
+   "tld": "de"
+  },
+  {
+   "subdomain": "simplesystem",
+   "tld": "de"
+  },
+  {
+   "subdomain": "somengo-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sinus-bfk",
+   "tld": "de"
+  },
+  {
+   "subdomain": "spirit21-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sportlaedchen",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sportspass",
+   "tld": "de"
+  },
+  {
+   "subdomain": "stimulus-consulting",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sts-evistra",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sykell-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sterzenbach-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "synaos-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tanktank-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tamara-comolli-fine-jewelry",
+   "tld": "de"
+  },
+  {
+   "subdomain": "thebase-fol-group-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "teveo-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "the-marmalade",
+   "tld": "de"
+  },
+  {
+   "subdomain": "threedy-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "titan-wind-energy-germany",
+   "tld": "de"
+  },
+  {
+   "subdomain": "troi",
+   "tld": "de"
+  },
+  {
+   "subdomain": "truemotion",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tuev-ai-lab",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vitagroup",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ueberseeinsel-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "u2d",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vyoma-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vysion-consulting-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vytal",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wavesix",
+   "tld": "de"
+  },
+  {
+   "subdomain": "zg-zentrum-gesundheit-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "acto",
+   "tld": "de"
+  },
+  {
+   "subdomain": "urbanheroes",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aevoloop",
+   "tld": "de"
+  },
+  {
+   "subdomain": "allea-consult",
+   "tld": "de"
+  },
+  {
+   "subdomain": "1nce",
+   "tld": "de"
+  },
+  {
+   "subdomain": "allocnow",
+   "tld": "de"
+  },
+  {
+   "subdomain": "anvajo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "comx",
+   "tld": "de"
+  },
+  {
+   "subdomain": "crate-io",
+   "tld": "de"
+  },
+  {
+   "subdomain": "daphos",
+   "tld": "de"
+  },
+  {
+   "subdomain": "deepspin-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cuculus-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "deromein-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "deskbird",
+   "tld": "de"
+  },
+  {
+   "subdomain": "devanthro",
+   "tld": "de"
+  },
+  {
+   "subdomain": "desotec",
+   "tld": "de"
+  },
+  {
+   "subdomain": "accantec-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "about-source-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "accure",
+   "tld": "de"
+  },
+  {
+   "subdomain": "actori-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "admi",
+   "tld": "de"
+  },
+  {
+   "subdomain": "admkrs-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ambratec-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bam-interactive",
+   "tld": "de"
+  },
+  {
+   "subdomain": "beyondfossilfuels",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bilden-tagen-bistum-mainz-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bitfactory",
+   "tld": "de"
+  },
+  {
+   "subdomain": "biz2byte-service-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "apheris",
+   "tld": "de"
+  },
+  {
+   "subdomain": "auvesy-mdt-holding-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bluu-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bib",
+   "tld": "de"
+  },
+  {
+   "subdomain": "brawoge",
+   "tld": "de"
+  },
+  {
+   "subdomain": "blue-tree-group-investment-banking",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bsakademie",
+   "tld": "de"
+  },
+  {
+   "subdomain": "brera",
+   "tld": "de"
+  },
+  {
+   "subdomain": "btc-echo-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "care-deutschland-e-v",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cactus",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bullfinch",
+   "tld": "de"
+  },
+  {
+   "subdomain": "captiq-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "buhl-data-service-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "carlnann",
+   "tld": "de"
+  },
+  {
+   "subdomain": "carl",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cdq-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cevotec",
+   "tld": "de"
+  },
+  {
+   "subdomain": "codered",
+   "tld": "de"
+  },
+  {
+   "subdomain": "channel-pilot-solutions-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cofinity-x-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "c-beuthel-gmbh-co-kg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "combridge-it-consulting-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "consist",
+   "tld": "de"
+  },
+  {
+   "subdomain": "competition-company-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "contracthero-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cormes-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "daa",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dayone",
+   "tld": "de"
+  },
+  {
+   "subdomain": "democracy-reporting",
+   "tld": "de"
+  },
+  {
+   "subdomain": "deepup",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dje-kapital-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dubag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "eagle-lsp",
+   "tld": "de"
+  },
+  {
+   "subdomain": "eddyson",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ediundsepp",
+   "tld": "de"
+  },
+  {
+   "subdomain": "education-partners",
+   "tld": "de"
+  },
+  {
+   "subdomain": "dtcf",
+   "tld": "de"
+  },
+  {
+   "subdomain": "eigenherd-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "e-mobil-bw-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "energiequelle-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "en-software",
+   "tld": "de"
+  },
+  {
+   "subdomain": "enyring",
+   "tld": "de"
+  },
+  {
+   "subdomain": "europeanexchange",
+   "tld": "de"
+  },
+  {
+   "subdomain": "exactag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "excelsea-gmbh-co-kg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "examion-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fiantec",
+   "tld": "de"
+  },
+  {
+   "subdomain": "f-h-bertling",
+   "tld": "de"
+  },
+  {
+   "subdomain": "finexity-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "finlex",
+   "tld": "de"
+  },
+  {
+   "subdomain": "formitas",
+   "tld": "de"
+  },
+  {
+   "subdomain": "formmed-1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "franka-robotics",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fuersattel",
+   "tld": "de"
+  },
+  {
+   "subdomain": "geno-kom",
+   "tld": "de"
+  },
+  {
+   "subdomain": "genericde",
+   "tld": "de"
+  },
+  {
+   "subdomain": "germania-steuerberatungsgesellschaft",
+   "tld": "de"
+  },
+  {
+   "subdomain": "greven-twt-gruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "groundies",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hahnair",
+   "tld": "de"
+  },
+  {
+   "subdomain": "haspa-next",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hawar-help",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hausgold",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hdt",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hoft-berlin",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hn-gruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "highq",
+   "tld": "de"
+  },
+  {
+   "subdomain": "i22",
+   "tld": "de"
+  },
+  {
+   "subdomain": "humanizing",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hypatos-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hseq",
+   "tld": "de"
+  },
+  {
+   "subdomain": "icongroup-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ifixit",
+   "tld": "de"
+  },
+  {
+   "subdomain": "igaming",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ihk-essen",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ihk-akademie-suedlicher-oberrhein",
+   "tld": "de"
+  },
+  {
+   "subdomain": "imusician-digital",
+   "tld": "de"
+  },
+  {
+   "subdomain": "impericon",
+   "tld": "de"
+  },
+  {
+   "subdomain": "interrogare-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "intrexx",
+   "tld": "de"
+  },
+  {
+   "subdomain": "intrafind-software-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "itemis",
+   "tld": "de"
+  },
+  {
+   "subdomain": "iterra-energy-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "k16-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "jodel",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kms-mobility-solutions-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kfzinnungschwaben",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kniff",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kunst-werke-berlin",
+   "tld": "de"
+  },
+  {
+   "subdomain": "komm-passion",
+   "tld": "de"
+  },
+  {
+   "subdomain": "laemmerzahl-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ld7",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lazars",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lumibit",
+   "tld": "de"
+  },
+  {
+   "subdomain": "magrathea",
+   "tld": "de"
+  },
+  {
+   "subdomain": "medelde",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mannl-hauck",
+   "tld": "de"
+  },
+  {
+   "subdomain": "medigo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mediserv-bank-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mec-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mediaire",
+   "tld": "de"
+  },
+  {
+   "subdomain": "liz-smart-office-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mellowmessage",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mice-portal-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "millerundmeier",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mobimeo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "msr-family-office",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ncs-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "neofonie-gmbh-1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "micronova",
+   "tld": "de"
+  },
+  {
+   "subdomain": "n4-4pace",
+   "tld": "de"
+  },
+  {
+   "subdomain": "obremba-partner",
+   "tld": "de"
+  },
+  {
+   "subdomain": "opisto-gruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nordic",
+   "tld": "de"
+  },
+  {
+   "subdomain": "orfo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "palettecad",
+   "tld": "de"
+  },
+  {
+   "subdomain": "orthopaedie-technik-kaechele-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mailo-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pec-project-engineers-consultants-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pflege-de",
+   "tld": "de"
+  },
+  {
+   "subdomain": "periti-digital-ltd",
+   "tld": "de"
+  },
+  {
+   "subdomain": "personalfactory",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lavita-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "plooniversum",
+   "tld": "de"
+  },
+  {
+   "subdomain": "phineo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "procedo-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "projecttogether-ggmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "prinzsportlich",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lhr",
+   "tld": "de"
+  },
+  {
+   "subdomain": "quinoa-bildung-ggmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "proteindistillery",
+   "tld": "de"
+  },
+  {
+   "subdomain": "quantilope-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "publicplan",
+   "tld": "de"
+  },
+  {
+   "subdomain": "regis24-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "remira",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ptg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "repareo",
+   "tld": "de"
+  },
+  {
+   "subdomain": "reverse-retail",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ryze-digital",
+   "tld": "de"
+  },
+  {
+   "subdomain": "savi",
+   "tld": "de"
+  },
+  {
+   "subdomain": "schoepflin-stiftung",
+   "tld": "de"
+  },
+  {
+   "subdomain": "seek-development",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sgh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sizekick",
+   "tld": "de"
+  },
+  {
+   "subdomain": "service4evu",
+   "tld": "de"
+  },
+  {
+   "subdomain": "salestechgroup",
+   "tld": "de"
+  },
+  {
+   "subdomain": "socialnatives",
+   "tld": "de"
+  },
+  {
+   "subdomain": "social-bee-ggmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "soveo-steuerberatungsgesellschaft-mbb",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sogedes",
+   "tld": "de"
+  },
+  {
+   "subdomain": "schwer-fittings-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "stenon-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "stock3-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "stratosphere-games",
+   "tld": "de"
+  },
+  {
+   "subdomain": "sug-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "taw",
+   "tld": "de"
+  },
+  {
+   "subdomain": "suitepad",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tam",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tenics",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tuerantuer",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tideways",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tiki",
+   "tld": "de"
+  },
+  {
+   "subdomain": "univention",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tegtmeier",
+   "tld": "de"
+  },
+  {
+   "subdomain": "uptodate-ventures-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "value-for-good",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vanham",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vanovate-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vdw-rheinland-westfalen-ev",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vereinigung-cockpit",
+   "tld": "de"
+  },
+  {
+   "subdomain": "virtual-solution-ag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vivaequality",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wapp",
+   "tld": "de"
+  },
+  {
+   "subdomain": "waveit-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vertwo-advisory",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wertemuseum",
+   "tld": "de"
+  },
+  {
+   "subdomain": "visiconsult-x-ray-systems-solutions-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wps-workplace-solutions",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wund",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wew",
+   "tld": "de"
+  },
+  {
+   "subdomain": "zeichen-wunder",
+   "tld": "de"
+  },
+  {
+   "subdomain": "zal",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aeceurope",
+   "tld": "de"
+  },
+  {
+   "subdomain": "zoologisch",
+   "tld": "de"
+  },
+  {
+   "subdomain": "3c-deutschland",
+   "tld": "de"
+  },
+  {
+   "subdomain": "agentur-medienlabor",
+   "tld": "de"
+  },
+  {
+   "subdomain": "clyso-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cosphatec",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cyber-valley-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cusp-capital-partners-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "digitalerhubregionbonnag",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cofinpro",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mai-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "personalberatung-florian-sommer",
+   "tld": "de"
+  },
+  {
+   "subdomain": "timetoact-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lupp-partner",
+   "tld": "de"
+  },
+  {
+   "subdomain": "diva-e",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pkf-wulf-gruppe",
+   "tld": "de"
+  },
+  {
+   "subdomain": "akquinet",
+   "tld": "de"
+  },
+  {
+   "subdomain": "netplans",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kinderhut",
+   "tld": "de"
+  },
+  {
+   "subdomain": "parte-verwaltung-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "waldemar-link-gmbh-co-kg",
+   "tld": "de"
+  },
+  {
+   "subdomain": "governikus",
+   "tld": "de"
+  },
+  {
+   "subdomain": "heidelbergengineering",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lang-consulting-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "statworx",
+   "tld": "de"
+  },
+  {
+   "subdomain": "avelion-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "kloepfel-consulting-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vier",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lidrotec",
+   "tld": "de"
+  },
+  {
+   "subdomain": "revive",
+   "tld": "de"
+  },
+  {
+   "subdomain": "codegaia",
+   "tld": "de"
+  },
+  {
+   "subdomain": "partspace",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lwlcom",
+   "tld": "de"
+  },
+  {
+   "subdomain": "quibiq",
+   "tld": "de"
+  },
+  {
+   "subdomain": "rwt",
+   "tld": "de"
+  },
+  {
+   "subdomain": "arvana",
+   "tld": "de"
+  },
+  {
+   "subdomain": "capera",
+   "tld": "de"
+  },
+  {
+   "subdomain": "haebmau",
+   "tld": "de"
+  },
+  {
+   "subdomain": "integration-factory",
+   "tld": "de"
+  },
+  {
+   "subdomain": "netlogix",
+   "tld": "de"
+  },
+  {
+   "subdomain": "nexmart",
+   "tld": "de"
+  },
+  {
+   "subdomain": "raysono",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bitop",
+   "tld": "de"
+  },
+  {
+   "subdomain": "e-farm",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ehoi",
+   "tld": "de"
+  },
+  {
+   "subdomain": "finnofleet",
+   "tld": "de"
+  },
+  {
+   "subdomain": "viataurus",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ecdb-gmbh-latest",
+   "tld": "de"
+  },
+  {
+   "subdomain": "syracom",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ubica-robotics",
+   "tld": "de"
+  },
+  {
+   "subdomain": "we-love-x",
+   "tld": "de"
+  },
+  {
+   "subdomain": "assecor-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "falstaff",
+   "tld": "de"
+  },
+  {
+   "subdomain": "makaro-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "mayflower",
+   "tld": "de"
+  },
+  {
+   "subdomain": "eleqtron",
+   "tld": "de"
+  },
+  {
+   "subdomain": "21torr",
+   "tld": "de"
+  },
+  {
+   "subdomain": "advasolutions",
+   "tld": "de"
+  },
+  {
+   "subdomain": "alteos",
+   "tld": "de"
+  },
+  {
+   "subdomain": "avisol",
+   "tld": "de"
+  },
+  {
+   "subdomain": "checkcars24",
+   "tld": "de"
+  },
+  {
+   "subdomain": "gwadriga",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ingestro",
+   "tld": "de"
+  },
+  {
+   "subdomain": "lissi",
+   "tld": "de"
+  },
+  {
+   "subdomain": "modulat-leasing",
+   "tld": "de"
+  },
+  {
+   "subdomain": "prodyna",
+   "tld": "de"
+  },
+  {
+   "subdomain": "scale",
+   "tld": "de"
+  },
+  {
+   "subdomain": "starface",
+   "tld": "de"
+  },
+  {
+   "subdomain": "vitaservices",
+   "tld": "de"
+  },
+  {
+   "subdomain": "yatta",
+   "tld": "de"
+  },
+  {
+   "subdomain": "atp-autoteile",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fahrrad-xxl-de",
+   "tld": "de"
+  },
+  {
+   "subdomain": "hairfree",
+   "tld": "de"
+  },
+  {
+   "subdomain": "inspace",
+   "tld": "de"
+  },
+  {
+   "subdomain": "movesell",
+   "tld": "de"
+  },
+  {
+   "subdomain": "pagnos",
+   "tld": "de"
+  },
+  {
+   "subdomain": "theobald-software-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wire-1",
+   "tld": "de"
+  },
+  {
+   "subdomain": "azadivine",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ceis-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "enopai",
+   "tld": "de"
+  },
+  {
+   "subdomain": "jemix-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "juit",
+   "tld": "de"
+  },
+  {
+   "subdomain": "tozero",
+   "tld": "de"
+  },
+  {
+   "subdomain": "accurids-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "cbe-digiden",
+   "tld": "de"
+  },
+  {
+   "subdomain": "choice",
+   "tld": "de"
+  },
+  {
+   "subdomain": "fassbender-tenten",
+   "tld": "de"
+  },
+  {
+   "subdomain": "growthartig-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "interlead",
+   "tld": "de"
+  },
+  {
+   "subdomain": "new",
+   "tld": "de"
+  },
+  {
+   "subdomain": "novases",
+   "tld": "de"
+  },
+  {
+   "subdomain": "spaceteams",
+   "tld": "de"
+  },
+  {
+   "subdomain": "wattfox",
+   "tld": "de"
+  },
+  {
+   "subdomain": "aeberle",
+   "tld": "de"
+  },
+  {
+   "subdomain": "allunity",
+   "tld": "de"
+  },
+  {
+   "subdomain": "ayunis",
+   "tld": "de"
+  },
+  {
+   "subdomain": "bauwert",
+   "tld": "de"
+  },
+  {
+   "subdomain": "edl-consulting",
+   "tld": "de"
+  },
+  {
+   "subdomain": "herchenbach",
+   "tld": "de"
+  },
+  {
+   "subdomain": "homify",
+   "tld": "de"
+  },
+  {
+   "subdomain": "huber",
+   "tld": "de"
+  },
+  {
+   "subdomain": "logitel",
+   "tld": "de"
+  },
+  {
+   "subdomain": "open-mind-technologies",
+   "tld": "de"
+  },
+  {
+   "subdomain": "proforsoftware",
+   "tld": "de"
+  },
+  {
+   "subdomain": "serview-gmbh",
+   "tld": "de"
+  },
+  {
+   "subdomain": "skopos-group",
+   "tld": "de"
+  },
+  {
+   "subdomain": "synology",
+   "tld": "de"
+  },
+  {
+   "subdomain": "teamative",
+   "tld": "de"
+  },
+  {
+   "subdomain": "clearwater",
+   "tld": "de"
+  },
+  {
+   "subdomain": "and-e",
+   "tld": "de"
+  },
+  {
+   "subdomain": "giant-swarm",
+   "tld": "de"
+  }
+ ],
+ "workday": [
+  {
+   "company": "leidos",
+   "instance": "wd5",
+   "site": "External",
+   "name": "Leidos"
+  },
+  {
+   "company": "cadence",
+   "instance": "wd1",
+   "site": "External_Careers",
+   "name": "Cadence"
+  },
+  {
+   "company": "redhat",
+   "instance": "wd5",
+   "site": "Jobs",
+   "name": "Red Hat"
+  },
+  {
+   "company": "paypal",
+   "instance": "wd1",
+   "site": "Jobs",
+   "name": "PayPal"
+  },
+  {
+   "company": "nxp",
+   "instance": "wd3",
+   "site": "Careers",
+   "name": "NXP"
+  },
+  {
+   "company": "astrazeneca",
+   "instance": "wd3",
+   "site": "Careers",
+   "name": "AstraZeneca"
+  },
+  {
+   "company": "takeda",
+   "instance": "wd3",
+   "site": "External",
+   "name": "Takeda"
+  },
+  {
+   "company": "analogdevices",
+   "instance": "wd1",
+   "site": "External",
+   "name": "Analog Devices"
+  },
+  {
+   "company": "kone",
+   "instance": "wd3",
+   "site": "Careers",
+   "name": "KONE"
+  },
+  {
+   "company": "equinix",
+   "instance": "wd1",
+   "site": "External",
+   "name": "Equinix"
+  },
+  {
+   "company": "trendmicro",
+   "instance": "wd3",
+   "site": "External",
+   "name": "Trend Micro"
+  },
+  {
+   "company": "broadridge",
+   "instance": "wd5",
+   "site": "Careers",
+   "name": "Broadridge"
+  },
+  {
+   "company": "thales",
+   "instance": "wd3",
+   "site": "Careers",
+   "name": "Thales"
+  },
+  {
+   "company": "dupont",
+   "instance": "wd5",
+   "site": "Jobs",
+   "name": "DuPont"
+  },
+  {
+   "company": "mars",
+   "instance": "wd3",
+   "site": "External",
+   "name": "Mars"
+  },
+  {
+   "company": "dell",
+   "instance": "wd1",
+   "site": "External",
+   "name": "Dell"
+  },
+  {
+   "company": "intel",
+   "instance": "wd1",
+   "site": "External",
+   "name": "Intel"
+  },
+  {
+   "company": "globalfoundries",
+   "instance": "wd1",
+   "site": "External",
+   "name": "GlobalFoundries"
+  },
+  {
+   "company": "micron",
+   "instance": "wd1",
+   "site": "External",
+   "name": "Micron"
+  },
+  {
+   "company": "shell",
+   "instance": "wd3",
+   "site": "ShellCareers",
+   "name": "Shell"
+  },
+  {
+   "company": "mufgub",
+   "instance": "wd3",
+   "site": "MUFG-Careers",
+   "name": "MUFG"
+  },
+  {
+   "company": "gsk",
+   "instance": "wd5",
+   "site": "GSKCareers",
+   "name": "GSK"
+  },
+  {
+   "company": "illumina",
+   "instance": "wd1",
+   "site": "illumina-careers",
+   "name": "Illumina"
+  },
+  {
+   "company": "fastretailing",
+   "instance": "wd3",
+   "site": "graduates_eu_Uniqlo",
+   "name": "Uniqlo"
+  },
+  {
+   "company": "aresmgmt",
+   "instance": "wd1",
+   "site": "External",
+   "name": "Ares Management"
+  },
+  {
+   "company": "tmhcc",
+   "instance": "wd108",
+   "site": "External",
+   "name": "Tokio Marine HCC"
+  },
+  {
+   "company": "sabre",
+   "instance": "wd1",
+   "site": "SabreJobs",
+   "name": "Sabre"
+  },
+  {
+   "company": "maersk",
+   "instance": "wd3",
+   "site": "Maersk_Careers",
+   "name": "Maersk"
+  },
+  {
+   "company": "philips",
+   "instance": "wd3",
+   "site": "jobs-and-careers",
+   "name": "Philips"
+  },
+  {
+   "company": "bdx",
+   "instance": "wd1",
+   "site": "EXTERNAL_CAREER_SITE_GERMANY",
+   "name": "BD (Becton Dickinson)"
+  },
+  {
+   "company": "alcon",
+   "instance": "wd5",
+   "site": "careers_alcon",
+   "name": "Alcon"
+  },
+  {
+   "company": "sandvik",
+   "instance": "wd3",
+   "site": "walter-jobs",
+   "name": "Walter (Sandvik)"
+  },
+  {
+   "company": "condenast",
+   "instance": "wd5",
+   "site": "CondeCareers",
+   "name": "Cond� Nast"
+  },
+  {
+   "company": "freseniusglobal",
+   "instance": "wd3",
+   "site": "FK_Careers",
+   "name": "Fresenius Kabi"
+  },
+  {
+   "company": "solenis",
+   "instance": "wd1",
+   "site": "Solenis",
+   "name": "Solenis"
+  },
+  {
+   "company": "athora",
+   "instance": "wd3",
+   "site": "athora-careers",
+   "name": "Athora"
+  },
+  {
+   "company": "alantra",
+   "instance": "wd3",
+   "site": "Alantra",
+   "name": "Alantra"
+  },
+  {
+   "company": "aesop",
+   "instance": "wd3",
+   "site": "aesopcareers",
+   "name": "Aesop"
+  },
+  {
+   "company": "bb",
+   "instance": "wd3",
+   "site": "BlackBerry",
+   "name": "BlackBerry"
+  },
+  {
+   "company": "novanta",
+   "instance": "wd5",
+   "site": "Novanta-Careers",
+   "name": "Novanta"
+  },
+  {
+   "company": "airliquidehr",
+   "instance": "wd3",
+   "site": "AirLiquideExternalCareer",
+   "name": "Air Liquide"
+  },
+  {
+   "company": "covestro",
+   "instance": "wd3",
+   "site": "cov_external",
+   "name": "Covestro"
+  },
+  {
+   "company": "galileo",
+   "instance": "wd3",
+   "site": "global_education_germany_career_site",
+   "name": "Galileo Global Education"
+  },
+  {
+   "company": "insulet",
+   "instance": "wd5",
+   "site": "insuletcareers",
+   "name": "Insulet (Omnipod)"
+  },
+  {
+   "company": "ossur",
+   "instance": "wd3",
+   "site": "ossurcareersglobal",
+   "name": "�ssur"
+  },
+  {
+   "company": "rentschler",
+   "instance": "wd3",
+   "site": "Rentschler_Career",
+   "name": "Rentschler Biopharma"
+  },
+  {
+   "company": "raymondjames",
+   "instance": "wd1",
+   "site": "RaymondJamesCareers",
+   "name": "Raymond James"
+  },
+  {
+   "company": "brenntag",
+   "instance": "wd3",
+   "site": "brenntag_jobs",
+   "name": "Brenntag"
+  },
+  {
+   "company": "unilever",
+   "instance": "wd3",
+   "site": "Unilever_Experienced_Professionals",
+   "name": "Unilever"
+  },
+  {
+   "company": "iberdrola",
+   "instance": "wd3",
+   "site": "Iberdrola",
+   "name": "Iberdrola"
+  },
+  {
+   "company": "hl",
+   "instance": "wd1",
+   "site": "Campus",
+   "name": "Houlihan Lokey"
+  },
+  {
+   "company": "bf",
+   "instance": "wd5",
+   "site": "International",
+   "name": "Brown-Forman"
+  },
+  {
+   "company": "wilhelmsen",
+   "instance": "wd3",
+   "site": "Wilhelmsen",
+   "name": "Wilhelmsen"
+  },
+  {
+   "company": "europcar",
+   "instance": "wd103",
+   "site": "EuropcarCareerPage",
+   "name": "Europcar"
+  },
+  {
+   "company": "db",
+   "instance": "wd3",
+   "site": "DBWebsite",
+   "name": "Deutsche Bank"
+  },
+  {
+   "company": "pae",
+   "instance": "wd1",
+   "site": "Amentum_Careers",
+   "name": "Amentum"
+  },
+  {
+   "company": "villeroyboch",
+   "instance": "wd3",
+   "site": "careers",
+   "name": "Villeroy & Boch"
+  },
+  {
+   "company": "holmanautogroup",
+   "instance": "wd1",
+   "site": "HolmanEnterprisesCareers",
+   "name": "Holman"
+  },
+  {
+   "company": "kbr",
+   "instance": "wd5",
+   "site": "KBR_Careers",
+   "name": "KBR"
+  },
+  {
+   "company": "movadogroup",
+   "instance": "wd1",
+   "site": "Careers",
+   "name": "Movado Group"
+  },
+  {
+   "company": "barrywehmiller",
+   "instance": "wd1",
+   "site": "BWCareers",
+   "name": "Barry-Wehmiller"
+  },
+  {
+   "company": "skechers",
+   "instance": "wd5",
+   "site": "One-career-site",
+   "name": "Skechers"
+  },
+  {
+   "company": "otis",
+   "instance": "wd5",
+   "site": "REC_Ext_Gateway",
+   "name": "Otis"
+  },
+  {
+   "company": "esab",
+   "instance": "wd5",
+   "site": "esabcareers",
+   "name": "ESAB"
+  },
+  {
+   "company": "ttiemea",
+   "instance": "wd3",
+   "site": "TTI",
+   "name": "TTI (Techtronic Industries)"
+  },
+  {
+   "company": "jm",
+   "instance": "wd103",
+   "site": "External",
+   "name": "Johnson Matthey"
+  },
+  {
+   "company": "faro",
+   "instance": "wd1",
+   "site": "FARO",
+   "name": "FARO Technologies"
+  },
+  {
+   "company": "cw",
+   "instance": "wd1",
+   "site": "External",
+   "name": "Curtiss-Wright"
+  },
+  {
+   "company": "livanova",
+   "instance": "wd5",
+   "site": "Search",
+   "name": "LivaNova"
+  },
+  {
+   "company": "relx",
+   "instance": "wd3",
+   "site": "ReedExhibitions",
+   "name": "RELX (Reed Exhibitions)"
+  },
+  {
+   "company": "zuehlke",
+   "instance": "wd3",
+   "site": "Zuhlke-Careers",
+   "name": "Z�hlke"
+  },
+  {
+   "company": "ag",
+   "instance": "wd3",
+   "site": "Airbus",
+   "name": "Airbus"
+  },
+  {
+   "company": "kiongroup",
+   "instance": "wd3",
+   "site": "KIONGroup",
+   "name": "KION Group"
+  },
+  {
+   "company": "levistraussandco",
+   "instance": "wd5",
+   "site": "External",
+   "name": "Levi Strauss & Co."
+  },
+  {
+   "company": "abbott",
+   "instance": "wd5",
+   "site": "abbottcareers",
+   "name": "Abbott"
+  },
+  {
+   "company": "stryker",
+   "instance": "wd1",
+   "site": "StrykerCareers",
+   "name": "Stryker"
+  },
+  {
+   "company": "mango",
+   "instance": "wd3",
+   "site": "Mango_Work_Your_Passion",
+   "name": "Mango"
+  },
+  {
+   "company": "circlek",
+   "instance": "wd3",
+   "site": "CircleKStoreJobs",
+   "name": "Circle K"
+  },
+  {
+   "company": "motorolasolutions",
+   "instance": "wd5",
+   "site": "Careers",
+   "name": "Motorola Solutions"
+  },
+  {
+   "company": "amgen",
+   "instance": "wd1",
+   "site": "Careers",
+   "name": "Amgen"
+  },
+  {
+   "company": "agilent",
+   "instance": "wd5",
+   "site": "agilent_careers",
+   "name": "Agilent"
+  },
+  {
+   "company": "fortrea",
+   "instance": "wd1",
+   "site": "Fortrea",
+   "name": "Fortrea"
+  },
+  {
+   "company": "vfc",
+   "instance": "wd5",
+   "site": "vfc_careers",
+   "name": "VF Corporation"
+  },
+  {
+   "company": "ur",
+   "instance": "wd1",
+   "site": "UnitedRentals-Germany",
+   "name": "United Rentals"
+  },
+  {
+   "company": "caa",
+   "instance": "wd1",
+   "site": "Careers",
+   "name": "Creative Artists Agency"
+  },
+  {
+   "company": "wework",
+   "instance": "wd1",
+   "site": "WeWork",
+   "name": "WeWork"
+  },
+  {
+   "company": "argenx",
+   "instance": "wd3",
+   "site": "External_Careers",
+   "name": "argenx"
+  },
+  {
+   "company": "modernatx",
+   "instance": "wd1",
+   "site": "M_tx",
+   "name": "Moderna"
+  },
+  {
+   "company": "fticonsulting",
+   "instance": "wd108",
+   "site": "CompassLexeconCareers",
+   "name": "Compass Lexecon (FTI)"
+  },
+  {
+   "company": "icg",
+   "instance": "wd3",
+   "site": "external_careers",
+   "name": "ICG"
+  },
+  {
+   "company": "biomarpeople",
+   "instance": "wd3",
+   "site": "biomar",
+   "name": "BioMar"
+  },
+  {
+   "company": "bernergroup",
+   "instance": "wd3",
+   "site": "Careers_Berner_Group",
+   "name": "Berner Group"
+  },
+  {
+   "company": "freshfields",
+   "instance": "wd3",
+   "site": "FBD_101",
+   "name": "Freshfields Bruckhaus Deringer"
+  },
+  {
+   "company": "galileo",
+   "instance": "wd3",
+   "site": "macromedia_university_career_site",
+   "name": "Macromedia University (Galileo)"
+  },
+  {
+   "company": "aig",
+   "instance": "wd1",
+   "site": "aig",
+   "name": "AIG"
+  },
+  {
+   "company": "djeholdings",
+   "instance": "wd5",
+   "site": "edelman-careers-E200",
+   "name": "Edelman"
+  },
+  {
+   "company": "salesforce",
+   "instance": "wd12",
+   "site": "External_Career_Site",
+   "name": "Salesforce"
+  },
+  {
+   "company": "sec",
+   "instance": "wd3",
+   "site": "Samsung_Careers",
+   "name": "Samsung"
+  },
+  {
+   "company": "fielmann",
+   "instance": "wd3",
+   "site": "external",
+   "name": "Fielmann"
+  },
+  {
+   "company": "debeka",
+   "instance": "wd3",
+   "site": "karriere",
+   "name": "debeka"
+  },
+  {
+   "company": "goldbeck",
+   "instance": "wd103",
+   "site": "goldbeck-jobs",
+   "name": "Goldbeck"
+  },
+  {
+   "company": "zeissgroup",
+   "instance": "wd3",
+   "site": "external",
+   "name": "Zeiss Group"
+  },
+  {
+   "company": "rhe",
+   "instance": "wd3",
+   "site": "R1111",
+   "name": "Rhe (1989)"
+  },
+  {
+   "company": "sulzer",
+   "instance": "wd502",
+   "site": "SulzerJobs",
+   "name": "Sulzer"
+  },
+  {
+   "company": "zeppelin",
+   "instance": "wd3",
+   "site": "careers",
+   "name": "Zeppelin Group"
+  },
+  {
+   "company": "abb",
+   "instance": "wd3",
+   "site": "External_Career_Page",
+   "name": "Abb"
+  },
+  {
+   "company": "belron",
+   "instance": "wd3",
+   "site": "Carglass_Deutschland",
+   "name": "Safelite"
+  },
+  {
+   "company": "freudenberg",
+   "instance": "wd3",
+   "site": "freudenberg-group",
+   "name": "Freudenberg"
+  },
+  {
+   "company": "cgm",
+   "instance": "wd3",
+   "site": "cgm",
+   "name": "CGM"
+  },
+  {
+   "company": "freseniusmedicalcare",
+   "instance": "wd3",
+   "site": "fme",
+   "name": "Freseniusmedicalcare"
+  },
+  {
+   "company": "hcmportal",
+   "instance": "wd5",
+   "site": "search",
+   "name": "Hcmportal"
+  },
+  {
+   "company": "michelinhr",
+   "instance": "wd3",
+   "site": "michelin",
+   "name": "Michelin"
+  },
+  {
+   "company": "stark",
+   "instance": "wd3",
+   "site": "STARK-Germany",
+   "name": "Karriär på Beijer"
+  },
+  {
+   "company": "kenvue",
+   "instance": "wd5",
+   "site": "kenvue",
+   "name": "Kenvue"
+  },
+  {
+   "company": "evonik",
+   "instance": "wd3",
+   "site": "external_careers",
+   "name": "Evonik"
+  },
+  {
+   "company": "mmc",
+   "instance": "wd1",
+   "site": "mmc",
+   "name": "Mmc"
+  },
+  {
+   "company": "carrier",
+   "instance": "wd5",
+   "site": "jobs",
+   "name": "Carrier"
+  },
+  {
+   "company": "miele",
+   "instance": "wd3",
+   "site": "miele-jobs",
+   "name": "Miele"
+  },
+  {
+   "company": "hellmann",
+   "instance": "wd103",
+   "site": "hellmannexternaljobs",
+   "name": "Hellmann"
+  },
+  {
+   "company": "heidelbergmaterials",
+   "instance": "wd3",
+   "site": "global_hm_career_site",
+   "name": "Heidelbergmaterials"
+  },
+  {
+   "company": "jci",
+   "instance": "wd5",
+   "site": "jci",
+   "name": "Jci"
+  },
+  {
+   "company": "db",
+   "instance": "wd3",
+   "site": "PBWebsite",
+   "name": "DWS"
+  },
+  {
+   "company": "magna",
+   "instance": "wd3",
+   "site": "magna",
+   "name": "Magna"
+  },
+  {
+   "company": "puma",
+   "instance": "wd502",
+   "site": "jobs_at_puma",
+   "name": "PUMA"
+  },
+  {
+   "company": "trumpf",
+   "instance": "wd3",
+   "site": "trumpf_graduates_and_professionals",
+   "name": "TRUMPF Graduates and Professionals"
+  },
+  {
+   "company": "santander",
+   "instance": "wd3",
+   "site": "santandercareers",
+   "name": "Santander"
+  },
+  {
+   "company": "abercrombie",
+   "instance": "wd108",
+   "site": "anf",
+   "name": "Abercrombie"
+  },
+  {
+   "company": "arcticwolf",
+   "instance": "wd1",
+   "site": "external",
+   "name": "Arctic Wolf"
+  },
+  {
+   "company": "lonza",
+   "instance": "wd3",
+   "site": "lonza_careers",
+   "name": "Lonza"
+  },
+  {
+   "company": "harman",
+   "instance": "wd3",
+   "site": "harman",
+   "name": "harman"
+  },
+  {
+   "company": "hoganlovells",
+   "instance": "wd3",
+   "site": "search",
+   "name": "Hogan Lovells"
+  },
+  {
+   "company": "outsystems",
+   "instance": "wd503",
+   "site": "outsystems",
+   "name": "OutSystems"
+  },
+  {
+   "company": "thermofisher",
+   "instance": "wd5",
+   "site": "thermofishercareers",
+   "name": "Thermofisher"
+  },
+  {
+   "company": "linklaters",
+   "instance": "wd3",
+   "site": "linklaters",
+   "name": "Linklaters"
+  },
+  {
+   "company": "ggwgroup",
+   "instance": "wd103",
+   "site": "GGWGroup",
+   "name": "Ggwgroup"
+  },
+  {
+   "company": "misterspex",
+   "instance": "wd103",
+   "site": "Mister_Spex_Careers",
+   "name": "Mister Spex"
+  },
+  {
+   "company": "kpluss",
+   "instance": "wd3",
+   "site": "career-kpluss",
+   "name": "Kpluss"
+  },
+  {
+   "company": "kardex",
+   "instance": "wd103",
+   "site": "kardex",
+   "name": "kardex"
+  },
+  {
+   "company": "linklaters",
+   "instance": "wd3",
+   "site": "DE_Linklaters",
+   "name": "Linklaters"
+  },
+  {
+   "company": "sbdinc",
+   "instance": "wd1",
+   "site": "stanley_black_decker_career_site",
+   "name": "Sbdinc"
+  },
+  {
+   "company": "techem",
+   "instance": "wd3",
+   "site": "techemgermanyexternalcareersitealljobs",
+   "name": "Techem (TechemGermanyCareerApprentice)"
+  },
+  {
+   "company": "valeo",
+   "instance": "wd3",
+   "site": "valeo_jobs",
+   "name": "Valeo"
+  },
+  {
+   "company": "basicfit",
+   "instance": "wd103",
+   "site": "BasicFit_Career_Site_DE",
+   "name": "Basicfit"
+  },
+  {
+   "company": "datev",
+   "instance": "wd3",
+   "site": "Datev_Careers",
+   "name": "Datev (Datev Careers)"
+  },
+  {
+   "company": "hengeler",
+   "instance": "wd502",
+   "site": "HM-Careers-Legal",
+   "name": "Hengeler (HM Candidate Events)"
+  },
+  {
+   "company": "synthomer",
+   "instance": "wd3",
+   "site": "synthomercareers",
+   "name": "Synthomer plc"
+  },
+  {
+   "company": "essity",
+   "instance": "wd3",
+   "site": "job_opportunities",
+   "name": "Essity"
+  },
+  {
+   "company": "nexperia",
+   "instance": "wd3",
+   "site": "careers",
+   "name": "Nexperia"
+  },
+  {
+   "company": "dssmith",
+   "instance": "wd3",
+   "site": "careers",
+   "name": "Dssmith"
+  },
+  {
+   "company": "mmc",
+   "instance": "wd1",
+   "site": "careers",
+   "name": "Mmc"
+  },
+  {
+   "company": "sanofi",
+   "instance": "wd3",
+   "site": "sanoficareers",
+   "name": "Sanofi"
+  },
+  {
+   "company": "juliusbaer",
+   "instance": "wd3",
+   "site": "external",
+   "name": "Wealth Managers"
+  },
+  {
+   "company": "fastretailing",
+   "instance": "wd3",
+   "site": "store_staff_eu_uniqlo",
+   "name": "UNIQLO"
+  },
+  {
+   "company": "myhr",
+   "instance": "wd3",
+   "site": "planseegroup_career",
+   "name": "Myhr"
+  },
+  {
+   "company": "spectris",
+   "instance": "wd3",
+   "site": "hbk_careers",
+   "name": "Spectris"
+  },
+  {
+   "company": "dentsuaegis",
+   "instance": "wd3",
+   "site": "dan_global",
+   "name": "Dentsuaegis"
+  },
+  {
+   "company": "wk",
+   "instance": "wd3",
+   "site": "external",
+   "name": "Wk"
+  },
+  {
+   "company": "woodward",
+   "instance": "wd5",
+   "site": "woodward",
+   "name": "Woodward"
+  },
+  {
+   "company": "georgfischer",
+   "instance": "wd103",
+   "site": "GeorgFischer_Careers",
+   "name": "Georgfischer"
+  },
+  {
+   "company": "wts",
+   "instance": "wd3",
+   "site": "wts",
+   "name": "wts"
+  },
+  {
+   "company": "henryschein",
+   "instance": "wd1",
+   "site": "external_careers",
+   "name": "Henryschein"
+  },
+  {
+   "company": "avnet",
+   "instance": "wd1",
+   "site": "external",
+   "name": "Avnet"
+  },
+  {
+   "company": "cat",
+   "instance": "wd5",
+   "site": "CaterpillarCareers",
+   "name": "Cat (CaterpillarCareers)"
+  },
+  {
+   "company": "pg",
+   "instance": "wd5",
+   "site": "1000",
+   "name": "P&G"
+  },
+  {
+   "company": "jj",
+   "instance": "wd5",
+   "site": "jj",
+   "name": "Jj"
+  },
+  {
+   "company": "tenbrinke",
+   "instance": "wd3",
+   "site": "tenbrinke",
+   "name": "tenbrinke"
+  },
+  {
+   "company": "4flow",
+   "instance": "wd3",
+   "site": "4flow",
+   "name": "4Flow"
+  },
+  {
+   "company": "amat",
+   "instance": "wd1",
+   "site": "external",
+   "name": "Applied Materials"
+  },
+  {
+   "company": "edenpeople",
+   "instance": "wd3",
+   "site": "edenred_careers",
+   "name": "edenpeople"
+  },
+  {
+   "company": "estrel",
+   "instance": "wd103",
+   "site": "estrel",
+   "name": "Estrel"
+  },
+  {
+   "company": "trumpf",
+   "instance": "wd3",
+   "site": "TRUMPF_Apprenticeships",
+   "name": "TRUMPF Graduates and Professionals"
+  },
+  {
+   "company": "prysmiangroup",
+   "instance": "wd3",
+   "site": "careers",
+   "name": "Prysmian"
+  },
+  {
+   "company": "ayvens",
+   "instance": "wd3",
+   "site": "ayvenscareers",
+   "name": "Ayvens"
+  },
+  {
+   "company": "globalhr",
+   "instance": "wd5",
+   "site": "rec_rtx_ext_gateway",
+   "name": "RTX"
+  },
+  {
+   "company": "elanco",
+   "instance": "wd5",
+   "site": "external_career",
+   "name": "Elanco"
+  },
+  {
+   "company": "clarios",
+   "instance": "wd5",
+   "site": "clarioscareers",
+   "name": "Clarios"
+  },
+  {
+   "company": "icon",
+   "instance": "wd3",
+   "site": "broadbean_external",
+   "name": "ICON"
+  },
+  {
+   "company": "tranetechnologies",
+   "instance": "wd12",
+   "site": "Trane_Technologies_Careers",
+   "name": "Trane Technologies"
+  },
+  {
+   "company": "vossloh",
+   "instance": "wd3",
+   "site": "vossloh_external_careers",
+   "name": "Vossloh"
+  },
+  {
+   "company": "swarovski",
+   "instance": "wd3",
+   "site": "swarovski",
+   "name": "Swarovski"
+  },
+  {
+   "company": "lindtspruengli",
+   "instance": "wd103",
+   "site": "LindtSpruengliGroupCareers",
+   "name": "lindtspruengli"
+  },
+  {
+   "company": "aveva",
+   "instance": "wd3",
+   "site": "rib_careers",
+   "name": "Aveva"
+  },
+  {
+   "company": "dyson",
+   "instance": "wd3",
+   "site": "dyson_careers",
+   "name": "Dyson"
+  },
+  {
+   "company": "ayvens",
+   "instance": "wd3",
+   "site": "SG-Ayvens",
+   "name": "Ayvens"
+  },
+  {
+   "company": "husqvarnagroup",
+   "instance": "wd3",
+   "site": "external_career_site",
+   "name": "Husqvarnagroup"
+  },
+  {
+   "company": "rohlig",
+   "instance": "wd103",
+   "site": "Rohlig_Careers",
+   "name": "Rohlig"
+  },
+  {
+   "company": "rosennxt",
+   "instance": "wd103",
+   "site": "rosenxt",
+   "name": "rosennxt"
+  },
+  {
+   "company": "grpr",
+   "instance": "wd3",
+   "site": "parques_reunidos",
+   "name": "Grpr"
+  },
+  {
+   "company": "rollsroyce",
+   "instance": "wd3",
+   "site": "Intern_Graduate",
+   "name": "Rollsroyce"
+  },
+  {
+   "company": "carharttwip",
+   "instance": "wd103",
+   "site": "carharttwip",
+   "name": "Carhartt WIP"
+  },
+  {
+   "company": "cisco",
+   "instance": "wd5",
+   "site": "cisco_careers",
+   "name": "Cisco"
+  },
+  {
+   "company": "bpinternational",
+   "instance": "wd3",
+   "site": "bpCareers",
+   "name": "Bpinternational (bpCareers)"
+  },
+  {
+   "company": "flaschenpost",
+   "instance": "wd103",
+   "site": "flaschenpost",
+   "name": "Flaschenpost"
+  },
+  {
+   "company": "getec",
+   "instance": "wd103",
+   "site": "external_careers",
+   "name": "getec"
+  },
+  {
+   "company": "ingrammicro",
+   "instance": "wd5",
+   "site": "ingrammicro",
+   "name": "Ingrammicro"
+  },
+  {
+   "company": "xylem",
+   "instance": "wd5",
+   "site": "xylem-careers",
+   "name": "Xylem"
+  },
+  {
+   "company": "mabanaft",
+   "instance": "wd3",
+   "site": "Mabanaft",
+   "name": "Mabanaft"
+  },
+  {
+   "company": "luxexperience",
+   "instance": "wd103",
+   "site": "luxexperience_careers",
+   "name": "luxexperience"
+  },
+  {
+   "company": "avisbudget",
+   "instance": "wd1",
+   "site": "abg_careers",
+   "name": "Avisbudget"
+  },
+  {
+   "company": "hpe",
+   "instance": "wd5",
+   "site": "acjobsite",
+   "name": "Hpe"
+  },
+  {
+   "company": "adtran",
+   "instance": "wd3",
+   "site": "ADTRAN",
+   "name": "Adtran (ADTRAN)"
+  },
+  {
+   "company": "nttlimited",
+   "instance": "wd3",
+   "site": "ntt_careers",
+   "name": "Nttlimited"
+  },
+  {
+   "company": "takkt",
+   "instance": "wd3",
+   "site": "takkt",
+   "name": "Takkt"
+  },
+  {
+   "company": "autodesk",
+   "instance": "wd1",
+   "site": "ext",
+   "name": "Autodesk"
+  },
+  {
+   "company": "lowell",
+   "instance": "wd3",
+   "site": "lowellgroup_careers2",
+   "name": "Broadbean"
+  },
+  {
+   "company": "resmed",
+   "instance": "wd3",
+   "site": "resmed_external_careers",
+   "name": "Resmed"
+  },
+  {
+   "company": "syneoshealth",
+   "instance": "wd12",
+   "site": "syneos_health_external_site",
+   "name": "Syneoshealth"
+  },
+  {
+   "company": "aptiv",
+   "instance": "wd5",
+   "site": "aptiv_careers",
+   "name": "Aptiv"
+  },
+  {
+   "company": "gartner",
+   "instance": "wd5",
+   "site": "ext",
+   "name": "Gartner"
+  },
+  {
+   "company": "fticonsulting",
+   "instance": "wd108",
+   "site": "FTIConsultingCareers",
+   "name": "Fticonsulting (CompassLexeconCareers)"
+  },
+  {
+   "company": "aureliusinvest",
+   "instance": "wd3",
+   "site": "AURELIUS",
+   "name": "aureliusinvest"
+  },
+  {
+   "company": "evotecgroup",
+   "instance": "wd3",
+   "site": "evotec_career_site",
+   "name": "Evotec"
+  },
+  {
+   "company": "ppg",
+   "instance": "wd5",
+   "site": "ppg_careers",
+   "name": "ppg"
+  },
+  {
+   "company": "meiningerhotels",
+   "instance": "wd103",
+   "site": "meiningerhotelscareers",
+   "name": "MEININGER"
+  },
+  {
+   "company": "bpinternational",
+   "instance": "wd3",
+   "site": "bpcwcareerssite",
+   "name": "Bpinternational (bpCareers)"
+  },
+  {
+   "company": "mitel",
+   "instance": "wd3",
+   "site": "mitelcareers",
+   "name": "Mitel"
+  },
+  {
+   "company": "synnex",
+   "instance": "wd5",
+   "site": "tdsynnexcareers",
+   "name": "Synnex"
+  },
+  {
+   "company": "leonardocompany",
+   "instance": "wd3",
+   "site": "leonardocareersite",
+   "name": "Leonardocompany"
+  },
+  {
+   "company": "microchiphr",
+   "instance": "wd5",
+   "site": "external",
+   "name": "Microchip"
+  },
+  {
+   "company": "lego",
+   "instance": "wd103",
+   "site": "lego_external",
+   "name": "LEGO"
+  },
+  {
+   "company": "mksinst",
+   "instance": "wd1",
+   "site": "MKSCareersEMEA",
+   "name": "Mksinst"
+  },
+  {
+   "company": "borgwarner",
+   "instance": "wd5",
+   "site": "borgwarner_careers",
+   "name": "BorgWarner"
+  },
+  {
+   "company": "kiongroup",
+   "instance": "wd3",
+   "site": "kion_scs",
+   "name": "Kiongroup"
+  },
+  {
+   "company": "megger",
+   "instance": "wd3",
+   "site": "meggercareers",
+   "name": "megger"
+  },
+  {
+   "company": "accelleron",
+   "instance": "wd3",
+   "site": "accelleron",
+   "name": "Accelleron"
+  },
+  {
+   "company": "forfarmers",
+   "instance": "wd3",
+   "site": "ecs",
+   "name": "forfarmers"
+  },
+  {
+   "company": "hyperiongrp",
+   "instance": "wd3",
+   "site": "hyperion_external",
+   "name": "Hyperiongrp (Broadbean External)"
+  },
+  {
+   "company": "abinbev",
+   "instance": "wd1",
+   "site": "eur",
+   "name": "abinbev"
+  },
+  {
+   "company": "statestreet",
+   "instance": "wd1",
+   "site": "global",
+   "name": "Statestreet"
+  },
+  {
+   "company": "gafsgi",
+   "instance": "wd5",
+   "site": "bmide",
+   "name": "Gafsgi"
+  },
+  {
+   "company": "jd",
+   "instance": "wd103",
+   "site": "campus_career_site",
+   "name": "Jd"
+  },
+  {
+   "company": "paloaltonetworks",
+   "instance": "wd5",
+   "site": "panwexternalcareers",
+   "name": "Paloaltonetworks"
+  },
+  {
+   "company": "harriscomputer",
+   "instance": "wd3",
+   "site": "SIV",
+   "name": "Harris"
+  },
+  {
+   "company": "db",
+   "instance": "wd3",
+   "site": "dwswebsite",
+   "name": "DWS"
+  },
+  {
+   "company": "fluenceenergy",
+   "instance": "wd12",
+   "site": "fluenceenergy-jobs",
+   "name": "Fluence Energy"
+  },
+  {
+   "company": "vontobel",
+   "instance": "wd3",
+   "site": "vontobel_external_career",
+   "name": "Vontobel"
+  },
+  {
+   "company": "3m",
+   "instance": "wd1",
+   "site": "search",
+   "name": "3M"
+  },
+  {
+   "company": "hpe",
+   "instance": "wd5",
+   "site": "jobsathpe",
+   "name": "Hpe"
+  },
+  {
+   "company": "onelinxens",
+   "instance": "wd3",
+   "site": "external_careers",
+   "name": "Linxens"
+  },
+  {
+   "company": "elobau",
+   "instance": "wd502",
+   "site": "elobau",
+   "name": "elobau"
+  },
+  {
+   "company": "bsigroup",
+   "instance": "wd3",
+   "site": "BSI_Careers",
+   "name": "BSI Group"
+  },
+  {
+   "company": "stageentertainment",
+   "instance": "wd3",
+   "site": "stageentertainment",
+   "name": "stageentertainment"
+  },
+  {
+   "company": "gategroup",
+   "instance": "wd3",
+   "site": "gategroup_external_careers",
+   "name": "Gategroup"
+  },
+  {
+   "company": "lyreco",
+   "instance": "wd3",
+   "site": "lyreco_careers",
+   "name": "Lyreco Group"
+  },
+  {
+   "company": "arianegroup",
+   "instance": "wd3",
+   "site": "externalall",
+   "name": "ArianeGroup"
+  },
+  {
+   "company": "armacell",
+   "instance": "wd3",
+   "site": "career-armacell",
+   "name": "armacell"
+  },
+  {
+   "company": "mdlz",
+   "instance": "wd3",
+   "site": "external",
+   "name": "Mdlz"
+  },
+  {
+   "company": "gevernova",
+   "instance": "wd5",
+   "site": "vernova_externalsite",
+   "name": "Gevernova"
+  },
+  {
+   "company": "upm",
+   "instance": "wd103",
+   "site": "careers",
+   "name": "upm"
+  },
+  {
+   "company": "chtgroup",
+   "instance": "wd3",
+   "site": "CHT-jobs",
+   "name": "Chtgroup"
+  },
+  {
+   "company": "springernature",
+   "instance": "wd3",
+   "site": "springernaturecareers",
+   "name": "Springernature"
+  },
+  {
+   "company": "strada",
+   "instance": "wd12",
+   "site": "careers",
+   "name": "Strada"
+  },
+  {
+   "company": "healthcare",
+   "instance": "wd1",
+   "site": "search",
+   "name": "Healthcare"
+  },
+  {
+   "company": "bah",
+   "instance": "wd1",
+   "site": "bah_jobs",
+   "name": "Bah"
+  },
+  {
+   "company": "tapestry",
+   "instance": "wd108",
+   "site": "Tapestry_Careers",
+   "name": "Tapestry"
+  },
+  {
+   "company": "slihrms",
+   "instance": "wd3",
+   "site": "linxon",
+   "name": "Linxon"
+  },
+  {
+   "company": "littelfuse",
+   "instance": "wd1",
+   "site": "littelfuse-careers",
+   "name": "Littelfuse"
+  },
+  {
+   "company": "seminolehardrock",
+   "instance": "wd503",
+   "site": "seminolehardrockcareers",
+   "name": "seminolehardrock"
+  },
+  {
+   "company": "fastretailing",
+   "instance": "wd3",
+   "site": "headquarters_eu_uniqlo",
+   "name": "UNIQLO"
+  },
+  {
+   "company": "alsglobal",
+   "instance": "wd103",
+   "site": "external",
+   "name": "ALS"
+  },
+  {
+   "company": "beigene",
+   "instance": "wd5",
+   "site": "beigene",
+   "name": "Beigene"
+  },
+  {
+   "company": "galderma",
+   "instance": "wd3",
+   "site": "external",
+   "name": "Galderma"
+  },
+  {
+   "company": "velux",
+   "instance": "wd3",
+   "site": "velux_residential",
+   "name": "velux"
+  },
+  {
+   "company": "catalent",
+   "instance": "wd1",
+   "site": "external",
+   "name": "Catalent, Inc"
+  },
+  {
+   "company": "relx",
+   "instance": "wd3",
+   "site": "relx",
+   "name": "LexisNexis® Risk Solutions"
+  },
+  {
+   "company": "myhrabc",
+   "instance": "wd5",
+   "site": "global",
+   "name": "Myhrabc"
+  },
+  {
+   "company": "enovis",
+   "instance": "wd5",
+   "site": "enovis",
+   "name": "enovis"
+  },
+  {
+   "company": "copeland",
+   "instance": "wd5",
+   "site": "copeland_external_careers_page",
+   "name": "Copeland"
+  },
+  {
+   "company": "galileo",
+   "instance": "wd3",
+   "site": "galileo_career_site",
+   "name": "Istituto Marangoni"
+  },
+  {
+   "company": "sandvik",
+   "instance": "wd3",
+   "site": "sandvik-jobs",
+   "name": "Walter"
+  },
+  {
+   "company": "nttglobaldatacenters",
+   "instance": "wd501",
+   "site": "external",
+   "name": "Data centers"
+  },
+  {
+   "company": "hp",
+   "instance": "wd5",
+   "site": "exteu-ac-careersite",
+   "name": "Hp"
+  },
+  {
+   "company": "icf",
+   "instance": "wd5",
+   "site": "icfexternal_career_site",
+   "name": "ICF"
+  },
+  {
+   "company": "ing",
+   "instance": "wd3",
+   "site": "icsgblcor",
+   "name": "Ing"
+  },
+  {
+   "company": "alleima",
+   "instance": "wd3",
+   "site": "alleima-jobs",
+   "name": "Alleima (Alleima Jobs)"
+  },
+  {
+   "company": "adient",
+   "instance": "wd3",
+   "site": "external",
+   "name": "Adient"
+  },
+  {
+   "company": "axalta",
+   "instance": "wd1",
+   "site": "axalta",
+   "name": "Axalta"
+  },
+  {
+   "company": "copart",
+   "instance": "wd12",
+   "site": "copart",
+   "name": "Copart"
+  },
+  {
+   "company": "fugro",
+   "instance": "wd3",
+   "site": "careers",
+   "name": "Fugro"
+  },
+  {
+   "company": "cc",
+   "instance": "wd3",
+   "site": "chanelcareers",
+   "name": "Chanel"
+  },
+  {
+   "company": "viatris",
+   "instance": "wd5",
+   "site": "external",
+   "name": "Viatris"
+  },
+  {
+   "company": "crowdstrike",
+   "instance": "wd5",
+   "site": "crowdstrikecareers",
+   "name": "CrowdStrike"
+  },
+  {
+   "company": "baxter",
+   "instance": "wd1",
+   "site": "baxter",
+   "name": "Baxter"
+  },
+  {
+   "company": "accenture",
+   "instance": "wd103",
+   "site": "avanadecareers",
+   "name": "Avanade"
+  },
+  {
+   "company": "nrf",
+   "instance": "wd3",
+   "site": "external",
+   "name": "Nrf"
+  },
+  {
+   "company": "monolithicpower",
+   "instance": "wd12",
+   "site": "mps_careers",
+   "name": "Power the World"
+  },
+  {
+   "company": "constructoruniversity",
+   "instance": "wd103",
+   "site": "careers",
+   "name": "Constructor University"
+  },
+  {
+   "company": "centricsoftware",
+   "instance": "wd501",
+   "site": "centric",
+   "name": "centricsoftware"
+  },
+  {
+   "company": "allegion",
+   "instance": "wd5",
+   "site": "careers",
+   "name": "Allegion"
+  },
+  {
+   "company": "planet",
+   "instance": "wd3",
+   "site": "planet",
+   "name": "Company Background Planet"
+  },
+  {
+   "company": "logicalis",
+   "instance": "wd3",
+   "site": "logicaliscareers",
+   "name": "logicalis"
+  },
+  {
+   "company": "aareon",
+   "instance": "wd103",
+   "site": "Aareon",
+   "name": "Aareon"
+  },
+  {
+   "company": "embl",
+   "instance": "wd103",
+   "site": "EMBL",
+   "name": "Embl"
+  },
+  {
+   "company": "sumitomoheavyindustries",
+   "instance": "wd103",
+   "site": "external",
+   "name": "Sumitomoheavyindustries"
+  },
+  {
+   "company": "esridech",
+   "instance": "wd103",
+   "site": "ESRI",
+   "name": "esridech"
+  },
+  {
+   "company": "fronius",
+   "instance": "wd3",
+   "site": "job_board",
+   "name": "JOB BOARD"
+  },
+  {
+   "company": "nilfisk",
+   "instance": "wd3",
+   "site": "nilfisk",
+   "name": "Nilfisk"
+  },
+  {
+   "company": "brambles",
+   "instance": "wd5",
+   "site": "brambles_careers",
+   "name": "CHEP Brambles"
+  },
+  {
+   "company": "regalrexnord",
+   "instance": "wd1",
+   "site": "careers",
+   "name": "Regal Rexnord"
+  },
+  {
+   "company": "zoll",
+   "instance": "wd5",
+   "site": "zollmedicalcorp",
+   "name": "ZOLL Medical Corporation"
+  },
+  {
+   "company": "davidlloyd",
+   "instance": "wd3",
+   "site": "101",
+   "name": "davidlloyd"
+  },
+  {
+   "company": "pfizer",
+   "instance": "wd1",
+   "site": "pfizercareers",
+   "name": "Pfizer"
+  },
+  {
+   "company": "visa",
+   "instance": "wd5",
+   "site": "visa",
+   "name": "Visa"
+  },
+  {
+   "company": "chubbfiresecurity",
+   "instance": "wd3",
+   "site": "chubbfs",
+   "name": "Chubbfiresecurity"
+  },
+  {
+   "company": "magellanhealth",
+   "instance": "wd5",
+   "site": "magellan_health_careers",
+   "name": "Magellanhealth"
+  },
+  {
+   "company": "fil",
+   "instance": "wd3",
+   "site": "001",
+   "name": "Fil"
+  },
+  {
+   "company": "takeaway",
+   "instance": "wd3",
+   "site": "jet-ecs-r",
+   "name": "takeaway"
+  },
+  {
+   "company": "ironmountain",
+   "instance": "wd5",
+   "site": "iron-mountain-jobs",
+   "name": "Iron Mountain"
+  },
+  {
+   "company": "parexel",
+   "instance": "wd1",
+   "site": "parexel_external_careers",
+   "name": "Parexel"
+  },
+  {
+   "company": "columbiasportswearcompany",
+   "instance": "wd5",
+   "site": "csc_careers",
+   "name": "Csc"
+  },
+  {
+   "company": "agcbio",
+   "instance": "wd5",
+   "site": "agcbio_careers",
+   "name": "AGC Biologics"
+  },
+  {
+   "company": "vantagedc",
+   "instance": "wd1",
+   "site": "vantage",
+   "name": "Vantagedc"
+  },
+  {
+   "company": "flextronics",
+   "instance": "wd1",
+   "site": "careers",
+   "name": "Flextronics"
+  },
+  {
+   "company": "travelhrportal",
+   "instance": "wd1",
+   "site": "jobs",
+   "name": "Travelhrportal"
+  },
+  {
+   "company": "cae",
+   "instance": "wd3",
+   "site": "career",
+   "name": "Cae"
+  },
+  {
+   "company": "erm",
+   "instance": "wd3",
+   "site": "erm_careers",
+   "name": "Erm"
+  },
+  {
+   "company": "asml",
+   "instance": "wd3",
+   "site": "asmlext1",
+   "name": "asml"
+  },
+  {
+   "company": "maersk",
+   "instance": "wd3",
+   "site": "apmt_careers",
+   "name": "A.P. Moller - Maersk"
+  },
+  {
+   "company": "deckers",
+   "instance": "wd5",
+   "site": "deckers",
+   "name": "Deckers"
+  },
+  {
+   "company": "nordsonhcm",
+   "instance": "wd501",
+   "site": "nordsoncareers",
+   "name": "Nordson"
+  },
+  {
+   "company": "vanderlande",
+   "instance": "wd3",
+   "site": "careers",
+   "name": "Vanderlande"
+  },
+  {
+   "company": "adobe",
+   "instance": "wd5",
+   "site": "external_experienced",
+   "name": "Adobe"
+  },
+  {
+   "company": "ingredion",
+   "instance": "wd1",
+   "site": "ingredioncareers",
+   "name": "Ingredion"
+  },
+  {
+   "company": "endurance",
+   "instance": "wd103",
+   "site": "sompointernational",
+   "name": "endurance"
+  },
+  {
+   "company": "juliusbaer",
+   "instance": "wd3",
+   "site": "wealth_managers",
+   "name": "Wealth Managers"
+  },
+  {
+   "company": "johnsonelectric",
+   "instance": "wd3",
+   "site": "career_je",
+   "name": "johnsonelectric"
+  },
+  {
+   "company": "hp",
+   "instance": "wd5",
+   "site": "externalcareersite",
+   "name": "Hp"
+  },
+  {
+   "company": "mesalvo",
+   "instance": "wd103",
+   "site": "Mesalvo",
+   "name": "Mesalvo"
+  },
+  {
+   "company": "astemo",
+   "instance": "wd102",
+   "site": "global_career_site",
+   "name": "Astemo"
+  },
+  {
+   "company": "ardian",
+   "instance": "wd103",
+   "site": "ardiancareers",
+   "name": "Ardian"
+  },
+  {
+   "company": "erm",
+   "instance": "wd3",
+   "site": "erm_experiencedprofessionals",
+   "name": "Erm"
+  },
+  {
+   "company": "fiserv",
+   "instance": "wd5",
+   "site": "ext",
+   "name": "There\\'s a reason why Fiserv"
+  },
+  {
+   "company": "cohesity",
+   "instance": "wd5",
+   "site": "cohesity_careers",
+   "name": "Cohesity"
+  },
+  {
+   "company": "revvity",
+   "instance": "wd103",
+   "site": "external",
+   "name": "Revvity"
+  },
+  {
+   "company": "imerys",
+   "instance": "wd3",
+   "site": "imerys-careers",
+   "name": "Imerys"
+  },
+  {
+   "company": "takraf",
+   "instance": "wd103",
+   "site": "takraf_external_careers",
+   "name": "TAKRAF Group"
+  },
+  {
+   "company": "yougov",
+   "instance": "wd103",
+   "site": "yougov_external_careers",
+   "name": "Yougov"
+  },
+  {
+   "company": "mercedesbenztechinnovation",
+   "instance": "wd3",
+   "site": "mbti_jobportal",
+   "name": "mercedesbenztechinnovation"
+  },
+  {
+   "company": "regeneron",
+   "instance": "wd1",
+   "site": "careers",
+   "name": "Regeneron"
+  },
+  {
+   "company": "sailpoint",
+   "instance": "wd1",
+   "site": "sailpoint",
+   "name": "SailPoint"
+  },
+  {
+   "company": "sandvik",
+   "instance": "wd3",
+   "site": "coromant-jobs",
+   "name": "Walter"
+  },
+  {
+   "company": "jabil",
+   "instance": "wd5",
+   "site": "jabil_careers",
+   "name": "Jabil"
+  },
+  {
+   "company": "astrazeneca",
+   "instance": "wd3",
+   "site": "Alexion",
+   "name": "AstraZeneca"
+  },
+  {
+   "company": "allegion",
+   "instance": "wd5",
+   "site": "careers_SimonsVoss_English",
+   "name": "Allegion"
+  },
+  {
+   "company": "nkg",
+   "instance": "wd103",
+   "site": "nkg",
+   "name": "nkg"
+  },
+  {
+   "company": "globusmedical",
+   "instance": "wd5",
+   "site": "gmed_careers",
+   "name": "Globus Medical"
+  },
+  {
+   "company": "greif",
+   "instance": "wd5",
+   "site": "greif",
+   "name": "Greif"
+  },
+  {
+   "company": "hbfuller",
+   "instance": "wd1",
+   "site": "careers",
+   "name": "hbfuller"
+  },
+  {
+   "company": "smithnephew",
+   "instance": "wd5",
+   "site": "external",
+   "name": "Smith+Nephew"
+  },
+  {
+   "company": "nutreco",
+   "instance": "wd3",
+   "site": "nutreco_external",
+   "name": "Nutreco"
+  },
+  {
+   "company": "zentiva",
+   "instance": "wd3",
+   "site": "zentiva",
+   "name": "zentiva"
+  },
+  {
+   "company": "mastercard",
+   "instance": "wd1",
+   "site": "corporatecareers",
+   "name": "Mastercard"
+  },
+  {
+   "company": "agilent",
+   "instance": "wd5",
+   "site": "agilent_student_careers",
+   "name": "Agilent"
+  },
+  {
+   "company": "merit",
+   "instance": "wd503",
+   "site": "Merit",
+   "name": "Merit"
+  },
+  {
+   "company": "bridgestone",
+   "instance": "wd5",
+   "site": "wf_external_careers",
+   "name": "Bridgestone"
+  },
+  {
+   "company": "bacardi",
+   "instance": "wd3",
+   "site": "jobs_bacardi",
+   "name": "Bacardi"
+  },
+  {
+   "company": "envista",
+   "instance": "wd1",
+   "site": "envistacareers",
+   "name": "Envista"
+  },
+  {
+   "company": "maersk",
+   "instance": "wd3",
+   "site": "maersk_manual",
+   "name": "A.P. Moller - Maersk"
+  },
+  {
+   "company": "genpact",
+   "instance": "wd108",
+   "site": "External_Careers",
+   "name": "Genpact"
+  },
+  {
+   "company": "urw",
+   "instance": "wd3",
+   "site": "urw_career_site",
+   "name": "Urw"
+  },
+  {
+   "company": "jda",
+   "instance": "wd5",
+   "site": "jda_careers",
+   "name": "Jda"
+  },
+  {
+   "company": "roche",
+   "instance": "wd3",
+   "site": "roche-ext",
+   "name": "Roche"
+  },
+  {
+   "company": "peopleservices",
+   "instance": "wd3",
+   "site": "external",
+   "name": "Peopleservices"
+  },
+  {
+   "company": "msamlin",
+   "instance": "wd3",
+   "site": "msigeuropecareers",
+   "name": "MS Amlin"
+  },
+  {
+   "company": "packsize",
+   "instance": "wd108",
+   "site": "packsize_careers",
+   "name": "packsize"
+  },
+  {
+   "company": "itw",
+   "instance": "wd5",
+   "site": "external",
+   "name": "itw"
+  },
+  {
+   "company": "magnitudesoftware",
+   "instance": "wd1",
+   "site": "external",
+   "name": "magnitudesoftware"
+  },
+  {
+   "company": "hiscox",
+   "instance": "wd3",
+   "site": "hiscox_external_site",
+   "name": "Hiscox"
+  },
+  {
+   "company": "solera",
+   "instance": "wd5",
+   "site": "global_career_site",
+   "name": "Solera"
+  },
+  {
+   "company": "veralto",
+   "instance": "wd1",
+   "site": "videojetjobs",
+   "name": "Veralto"
+  },
+  {
+   "company": "hexcel",
+   "instance": "wd5",
+   "site": "HexcelCareers",
+   "name": "Hexcel (EarlyHexcelCareers)"
+  },
+  {
+   "company": "hengeler",
+   "instance": "wd502",
+   "site": "HM-Candidate_Events",
+   "name": "Hengeler (HM Candidate Events)"
+  },
+  {
+   "company": "celltrionhealthcare",
+   "instance": "wd3",
+   "site": "celltrionglobal",
+   "name": "Celltrion Global Website Celltrion Group"
+  },
+  {
+   "company": "alfalaval",
+   "instance": "wd3",
+   "site": "alfa_laval_jobs",
+   "name": "Alfalaval"
+  },
+  {
+   "company": "edwards",
+   "instance": "wd5",
+   "site": "edwardscareers",
+   "name": "Edwards Lifesciences"
+  },
+  {
+   "company": "bristolmyerssquibb",
+   "instance": "wd5",
+   "site": "bms",
+   "name": "Bristolmyerssquibb"
+  },
+  {
+   "company": "alirahealth",
+   "instance": "wd3",
+   "site": "alirahealth",
+   "name": "alirahealth"
+  },
+  {
+   "company": "gdit",
+   "instance": "wd5",
+   "site": "external_career_site",
+   "name": "Gdit"
+  },
+  {
+   "company": "aquilacapital",
+   "instance": "wd3",
+   "site": "aquilacapital",
+   "name": "aquilacapital"
+  },
+  {
+   "company": "cree",
+   "instance": "wd108",
+   "site": "ext",
+   "name": "Ext"
+  },
+  {
+   "company": "cloudimperiumgames",
+   "instance": "wd503",
+   "site": "cig_global_careers",
+   "name": "Cloud Imperium Games"
+  },
+  {
+   "company": "warnerbros",
+   "instance": "wd5",
+   "site": "global",
+   "name": "Warner Bros. Discovery"
+  },
+  {
+   "company": "pierrefabre",
+   "instance": "wd3",
+   "site": "external_career_site",
+   "name": "Pierre Fabre Laboratories"
+  },
+  {
+   "company": "topcon",
+   "instance": "wd1",
+   "site": "topconpositioningcareers",
+   "name": "topcon"
+  },
+  {
+   "company": "canadiansolar",
+   "instance": "wd5",
+   "site": "canadiansolar",
+   "name": "canadiansolar"
+  },
+  {
+   "company": "columbiasportswearcompany",
+   "instance": "wd5",
+   "site": "retail",
+   "name": "Csc"
+  },
+  {
+   "company": "hengeler",
+   "instance": "wd502",
+   "site": "HM-Careers-Business-Services",
+   "name": "Hengeler (HM Candidate Events)"
+  },
+  {
+   "company": "adtran",
+   "instance": "wd3",
+   "site": "ANS",
+   "name": "Adtran (ADTRAN)"
+  },
+  {
+   "company": "ferring",
+   "instance": "wd3",
+   "site": "ferring",
+   "name": "Ferring"
+  },
+  {
+   "company": "boseallaboutme",
+   "instance": "wd503",
+   "site": "bose_careers",
+   "name": "Boseallaboutme"
+  },
+  {
+   "company": "ipsen",
+   "instance": "wd103",
+   "site": "ipsen_careers",
+   "name": "Ipsen"
+  },
+  {
+   "company": "hl",
+   "instance": "wd1",
+   "site": "lateral",
+   "name": "Lateral"
+  },
+  {
+   "company": "valmet",
+   "instance": "wd103",
+   "site": "external",
+   "name": "Valmet"
+  },
+  {
+   "company": "roquette",
+   "instance": "wd3",
+   "site": "external",
+   "name": "Roquette"
+  },
+  {
+   "company": "suse",
+   "instance": "wd3",
+   "site": "jobsatsuse",
+   "name": "Suse"
+  },
+  {
+   "company": "zalando",
+   "instance": "wd3",
+   "site": "zalandositewd",
+   "name": "Zalando"
+  },
+  {
+   "company": "specialized",
+   "instance": "wd5",
+   "site": "specialized_external_career_site",
+   "name": "Specialized"
+  },
+  {
+   "company": "zrg",
+   "instance": "wd3",
+   "site": "jobs",
+   "name": "zrg"
+  },
+  {
+   "company": "workiva",
+   "instance": "wd503",
+   "site": "careers",
+   "name": "Workiva"
+  },
+  {
+   "company": "wattswater",
+   "instance": "wd5",
+   "site": "external",
+   "name": "Wattswater"
+  },
+  {
+   "company": "iff",
+   "instance": "wd5",
+   "site": "iff_careers",
+   "name": "IFF"
+  },
+  {
+   "company": "darktrace",
+   "instance": "wd3",
+   "site": "darktaceexternal",
+   "name": "darktrace"
+  },
+  {
+   "company": "alkegen",
+   "instance": "wd5",
+   "site": "alkegen",
+   "name": "Alkegen"
+  },
+  {
+   "company": "biotechne",
+   "instance": "wd5",
+   "site": "biotechne",
+   "name": "Biotechne"
+  },
+  {
+   "company": "canadagoose",
+   "instance": "wd3",
+   "site": "canadagoosecareers",
+   "name": "Canada Goose"
+  },
+  {
+   "company": "biibhr",
+   "instance": "wd3",
+   "site": "external",
+   "name": "Biibhr"
+  },
+  {
+   "company": "digitalturbine",
+   "instance": "wd501",
+   "site": "digital_turbine_external_careers",
+   "name": "Digital Turbine"
+  },
+  {
+   "company": "diptyqueparis",
+   "instance": "wd103",
+   "site": "diptyquecareers",
+   "name": "Diptyque"
+  },
+  {
+   "company": "gsknch",
+   "instance": "wd3",
+   "site": "GSKCareers",
+   "name": "Gsknch"
+  },
+  {
+   "company": "pluxee",
+   "instance": "wd3",
+   "site": "pluxee_career_site",
+   "name": "Pluxee"
+  },
+  {
+   "company": "relx",
+   "instance": "wd3",
+   "site": "ElsevierJobs",
+   "name": "LexisNexis® Risk Solutions"
+  },
+  {
+   "company": "tencent",
+   "instance": "wd1",
+   "site": "tencent_careers",
+   "name": "Timi Montreal"
+  },
+  {
+   "company": "logitech",
+   "instance": "wd5",
+   "site": "logitech",
+   "name": "Logitech"
+  },
+  {
+   "company": "prologis",
+   "instance": "wd5",
+   "site": "prologis_external_careers",
+   "name": "Prologis"
+  },
+  {
+   "company": "sandvik",
+   "instance": "wd3",
+   "site": "seco-jobs",
+   "name": "Walter"
+  },
+  {
+   "company": "exfo",
+   "instance": "wd10",
+   "site": "EXFO_Careers",
+   "name": "EXFO"
+  },
+  {
+   "company": "tateandlyle",
+   "instance": "wd3",
+   "site": "tlcareers",
+   "name": "Tl"
+  },
+  {
+   "company": "teamwass",
+   "instance": "wd5",
+   "site": "wassermancareers",
+   "name": "Teamwass"
+  },
+  {
+   "company": "pernodricard",
+   "instance": "wd3",
+   "site": "pernod-ricard",
+   "name": "Pernod Ricard"
+  },
+  {
+   "company": "ms",
+   "instance": "wd5",
+   "site": "external",
+   "name": "Ms"
+  },
+  {
+   "company": "thinkbrg",
+   "instance": "wd5",
+   "site": "brg_external_career_site",
+   "name": "Thinkbrg"
+  },
+  {
+   "company": "maxon",
+   "instance": "wd103",
+   "site": "maxo",
+   "name": "maxon"
+  },
+  {
+   "company": "exos",
+   "instance": "wd501",
+   "site": "exoscareers",
+   "name": "exos"
+  },
+  {
+   "company": "corteva",
+   "instance": "wd5",
+   "site": "corteva",
+   "name": "corteva"
+  },
+  {
+   "company": "tempurpedic",
+   "instance": "wd108",
+   "site": "tempur-sealy-careers",
+   "name": "tempurpedic"
+  },
+  {
+   "company": "spectris",
+   "instance": "wd3",
+   "site": "malvern_panalytical_careers",
+   "name": "Spectris"
+  },
+  {
+   "company": "northlandpower",
+   "instance": "wd3",
+   "site": "externalcs",
+   "name": "northlandpower"
+  },
+  {
+   "company": "astara",
+   "instance": "wd3",
+   "site": "Career_Site_Astara_External",
+   "name": "Astara"
+  },
+  {
+   "company": "nrf",
+   "instance": "wd3",
+   "site": "Graduates",
+   "name": "Nrf"
+  },
+  {
+   "company": "aggreko",
+   "instance": "wd3",
+   "site": "Aggreko_Careers_1",
+   "name": "Aggreko"
+  },
+  {
+   "company": "acushnetgolf",
+   "instance": "wd12",
+   "site": "acu",
+   "name": "Acushnetgolf"
+  },
+  {
+   "company": "aliaxis",
+   "instance": "wd3",
+   "site": "aliaxis_emea",
+   "name": "IPEX"
+  },
+  {
+   "company": "aliaxis",
+   "instance": "wd3",
+   "site": "aliaxis",
+   "name": "IPEX"
+  },
+  {
+   "company": "albemarle",
+   "instance": "wd5",
+   "site": "external",
+   "name": "Albemarle"
+  },
+  {
+   "company": "disney",
+   "instance": "wd5",
+   "site": "disneycareerdc",
+   "name": "Disney"
+  },
+  {
+   "company": "clydeco",
+   "instance": "wd103",
+   "site": "clydecocareers",
+   "name": "Clydeco"
+  },
+  {
+   "company": "aveva",
+   "instance": "wd3",
+   "site": "aveva_careers",
+   "name": "Aveva"
+  },
+  {
+   "company": "chevron",
+   "instance": "wd5",
+   "site": "jobs",
+   "name": "Chevron Corporation"
+  },
+  {
+   "company": "gehc",
+   "instance": "wd5",
+   "site": "gehc_externalsite",
+   "name": "Gehc"
+  },
+  {
+   "company": "ameriprise",
+   "instance": "wd5",
+   "site": "ameriprise",
+   "name": "Ameriprise"
+  },
+  {
+   "company": "aspentech",
+   "instance": "wd5",
+   "site": "aspentech",
+   "name": "AspenTech"
+  },
+  {
+   "company": "airproducts",
+   "instance": "wd5",
+   "site": "ap0001",
+   "name": "Air Products"
+  },
+  {
+   "company": "disney",
+   "instance": "wd5",
+   "site": "disneycareer",
+   "name": "Disney"
+  },
+  {
+   "company": "relx",
+   "instance": "wd3",
+   "site": "LexisNexisLegal",
+   "name": "LexisNexis® Risk Solutions"
+  },
+  {
+   "company": "intrum",
+   "instance": "wd3",
+   "site": "external",
+   "name": "Intrum"
+  },
+  {
+   "company": "hmhw",
+   "instance": "wd12",
+   "site": "hmh_careers",
+   "name": "HMH"
+  },
+  {
+   "company": "ciena",
+   "instance": "wd5",
+   "site": "careers",
+   "name": "Ciena"
+  },
+  {
+   "company": "wmg",
+   "instance": "wd1",
+   "site": "WMGGERMANY",
+   "name": "Wmg"
+  },
+  {
+   "company": "ilb",
+   "instance": "wd103",
+   "site": "ilb_karriere",
+   "name": "ilb"
+  },
+  {
+   "company": "lhoist",
+   "instance": "wd3",
+   "site": "careers",
+   "name": "Lhoist Group"
+  },
+  {
+   "company": "luminegrp",
+   "instance": "wd3",
+   "site": "vidispine",
+   "name": "Luminegrp"
+  },
+  {
+   "company": "trellix",
+   "instance": "wd1",
+   "site": "enterprisecareers",
+   "name": "Trellix"
+  },
+  {
+   "company": "galileo",
+   "instance": "wd3",
+   "site": "akad_career_site",
+   "name": "Istituto Marangoni"
+  },
+  {
+   "company": "repligen",
+   "instance": "wd108",
+   "site": "repligen_careers",
+   "name": "repligen"
+  },
+  {
+   "company": "pru",
+   "instance": "wd5",
+   "site": "pgim_careers",
+   "name": "PGIM"
+  },
+  {
+   "company": "lighting",
+   "instance": "wd3",
+   "site": "jobs-and-careers",
+   "name": "Lighting"
+  },
+  {
+   "company": "relx",
+   "instance": "wd3",
+   "site": "risksolutions",
+   "name": "LexisNexis® Risk Solutions"
+  },
+  {
+   "company": "allegion",
+   "instance": "wd5",
+   "site": "careers_normbau_germany",
+   "name": "Allegion"
+  },
+  {
+   "company": "pru",
+   "instance": "wd5",
+   "site": "careers",
+   "name": "PGIM"
+  },
+  {
+   "company": "wellington",
+   "instance": "wd5",
+   "site": "external",
+   "name": "Wellington"
+  },
+  {
+   "company": "spscommerce",
+   "instance": "wd108",
+   "site": "sps",
+   "name": "spscommerce"
+  },
+  {
+   "company": "xpel",
+   "instance": "wd5",
+   "site": "xpel_careers",
+   "name": "xpel"
+  },
+  {
+   "company": "covestro",
+   "instance": "wd3",
+   "site": "cov_de_apprentice_external",
+   "name": "Covestro"
+  },
+  {
+   "company": "tel",
+   "instance": "wd3",
+   "site": "tee_careers",
+   "name": "TEL"
+  },
+  {
+   "company": "chemours",
+   "instance": "wd103",
+   "site": "chemours",
+   "name": "Every day Chemours"
+  },
+  {
+   "company": "storaenso",
+   "instance": "wd502",
+   "site": "Stora_Enso_site_opportunities",
+   "name": "Storaenso"
+  },
+  {
+   "company": "talentmanagementsolution",
+   "instance": "wd3",
+   "site": "JonasSoftwareUK",
+   "name": "Jonas"
+  },
+  {
+   "company": "corpay",
+   "instance": "wd103",
+   "site": "ext_001",
+   "name": "Corpay"
+  },
+  {
+   "company": "cerence",
+   "instance": "wd5",
+   "site": "Cerence",
+   "name": "Cerence"
+  },
+  {
+   "company": "axis",
+   "instance": "wd3",
+   "site": "external_career_site",
+   "name": "Axis"
+  },
+  {
+   "company": "azenta",
+   "instance": "wd1",
+   "site": "azentajobs",
+   "name": "Azenta"
+  },
+  {
+   "company": "bydeluxe",
+   "instance": "wd5",
+   "site": "deluxe_external",
+   "name": "Deluxe"
+  },
+  {
+   "company": "bbva",
+   "instance": "wd3",
+   "site": "bbva",
+   "name": "Bbva"
+  },
+  {
+   "company": "rhe",
+   "instance": "wd3",
+   "site": "1989",
+   "name": "Rhe (1989)"
+  },
+  {
+   "company": "chrobinson",
+   "instance": "wd5",
+   "site": "chrobinson",
+   "name": "Chrobinson"
+  },
+  {
+   "company": "diageo",
+   "instance": "wd3",
+   "site": "diageo_careers",
+   "name": "Diageo"
+  },
+  {
+   "company": "elekta",
+   "instance": "wd3",
+   "site": "elekta_careers",
+   "name": "Elekta"
+  },
+  {
+   "company": "cloudera",
+   "instance": "wd5",
+   "site": "external_career",
+   "name": "Cloudera"
+  },
+  {
+   "company": "gadventures",
+   "instance": "wd3",
+   "site": "gadventures",
+   "name": "Gadventures"
+  },
+  {
+   "company": "multitude",
+   "instance": "wd103",
+   "site": "careers_multitude",
+   "name": "Multitude"
+  },
+  {
+   "company": "ffive",
+   "instance": "wd5",
+   "site": "f5jobs",
+   "name": "Ffive"
+  },
+  {
+   "company": "guidewire",
+   "instance": "wd5",
+   "site": "external",
+   "name": "Guidewire"
+  },
+  {
+   "company": "rothschildandco",
+   "instance": "wd3",
+   "site": "rothschildandco_lateral",
+   "name": "Rothschildandco"
+  },
+  {
+   "company": "kbi",
+   "instance": "wd5",
+   "site": "kontoor",
+   "name": "Kontoor Brands, Inc. Kontoor Brands"
+  },
+  {
+   "company": "kcura",
+   "instance": "wd1",
+   "site": "external_career_site",
+   "name": "Kcura"
+  },
+  {
+   "company": "markelcorp",
+   "instance": "wd5",
+   "site": "globalcareers",
+   "name": "Markelcorp"
+  },
+  {
+   "company": "lseg",
+   "instance": "wd3",
+   "site": "careers",
+   "name": "Lseg"
+  },
+  {
+   "company": "sensata",
+   "instance": "wd1",
+   "site": "sensata-careers",
+   "name": "Sensata"
+  },
+  {
+   "company": "tritonpartners",
+   "instance": "wd3",
+   "site": "external",
+   "name": "Tritonpartners"
+  },
+  {
+   "company": "starrcompanies",
+   "instance": "wd1",
+   "site": "careers",
+   "name": "Starr"
+  },
+  {
+   "company": "agrana",
+   "instance": "wd3",
+   "site": "careers",
+   "name": "AGRANA"
+  },
+  {
+   "company": "exclusivenetworks",
+   "instance": "wd103",
+   "site": "exclusive-networks-career",
+   "name": "exclusivenetworks"
+  },
+  {
+   "company": "omya",
+   "instance": "wd3",
+   "site": "Omya",
+   "name": "Omya"
+  },
+  {
+   "company": "materion",
+   "instance": "wd5",
+   "site": "materion",
+   "name": "Materion"
+  },
+  {
+   "company": "canadiansolar",
+   "instance": "wd5",
+   "site": "estorage",
+   "name": "canadiansolar"
+  },
+  {
+   "company": "vfc",
+   "instance": "wd5",
+   "site": "timberland_careers",
+   "name": "Vfc"
+  },
+  {
+   "company": "wellington",
+   "instance": "wd5",
+   "site": "efc",
+   "name": "Wellington"
+  },
+  {
+   "company": "cabotcorp",
+   "instance": "wd12",
+   "site": "careers",
+   "name": "cabotcorp"
+  },
+  {
+   "company": "beautyhealth",
+   "instance": "wd12",
+   "site": "BeautyHealthCareer",
+   "name": "Beauty Health"
+  },
+  {
+   "company": "rabobank",
+   "instance": "wd3",
+   "site": "jobs",
+   "name": "Rabobank"
+  },
+  {
+   "company": "uniphar",
+   "instance": "wd3",
+   "site": "uniphar_external_careers",
+   "name": "uniphar"
+  },
+  {
+   "company": "galileo",
+   "instance": "wd3",
+   "site": "macromedia_akademie_career_site",
+   "name": "Istituto Marangoni"
+  },
+  {
+   "company": "namsa",
+   "instance": "wd5",
+   "site": "namsa",
+   "name": "namsa"
+  },
+  {
+   "company": "barcelo",
+   "instance": "wd3",
+   "site": "Barcelo_Careers",
+   "name": "barcelo"
+  },
+  {
+   "company": "vfc",
+   "instance": "wd5",
+   "site": "kipling_careers",
+   "name": "Vfc"
+  },
+  {
+   "company": "allegion",
+   "instance": "wd5",
+   "site": "Careers_Normbau",
+   "name": "Allegion"
+  },
+  {
+   "company": "politico",
+   "instance": "wd108",
+   "site": "POLITICOEU",
+   "name": "Politico (POLITICO)"
+  },
+  {
+   "company": "soterahealth",
+   "instance": "wd501",
+   "site": "External",
+   "name": "Soterahealth"
+  },
+  {
+   "company": "livenation",
+   "instance": "wd503",
+   "site": "tmexternalsite",
+   "name": "Livenation"
+  },
+  {
+   "company": "cochlear",
+   "instance": "wd3",
+   "site": "cochlear_careers",
+   "name": "Cochlear"
+  },
+  {
+   "company": "aveva",
+   "instance": "wd3",
+   "site": "ETAP_Careers",
+   "name": "Aveva"
+  },
+  {
+   "company": "fmc",
+   "instance": "wd12",
+   "site": "fmc",
+   "name": "FMC Corporation"
+  },
+  {
+   "company": "amplity",
+   "instance": "wd1",
+   "site": "amplityhealth",
+   "name": "Amplity"
+  },
+  {
+   "company": "renishaw",
+   "instance": "wd3",
+   "site": "Renishaw",
+   "name": "Renishaw"
+  },
+  {
+   "company": "goto",
+   "instance": "wd5",
+   "site": "gotocareers",
+   "name": "GoTo"
+  },
+  {
+   "company": "helenoftroy",
+   "instance": "wd503",
+   "site": "main_hot",
+   "name": "Helenoftroy"
+  },
+  {
+   "company": "electrolux",
+   "instance": "wd3",
+   "site": "electroluxcareersite",
+   "name": "Electrolux Group"
+  },
+  {
+   "company": "msd",
+   "instance": "wd5",
+   "site": "searchjobs",
+   "name": "Msd"
+  },
+  {
+   "company": "munters",
+   "instance": "wd3",
+   "site": "external_careers",
+   "name": "Munters"
+  },
+  {
+   "company": "safeguardglobal",
+   "instance": "wd3",
+   "site": "external_careers",
+   "name": "Safeguardglobal"
+  },
+  {
+   "company": "jotun",
+   "instance": "wd3",
+   "site": "jotun_careers",
+   "name": "Jotun"
+  },
+  {
+   "company": "heidrick",
+   "instance": "wd1",
+   "site": "heidrickandstruggles",
+   "name": "Heidrick & Struggles"
+  },
+  {
+   "company": "livenation",
+   "instance": "wd503",
+   "site": "lnexternalsite",
+   "name": "Livenation"
+  },
+  {
+   "company": "pluralsight",
+   "instance": "wd1",
+   "site": "careers",
+   "name": "Pluralsight"
+  },
+  {
+   "company": "vfc",
+   "instance": "wd5",
+   "site": "vans_careers",
+   "name": "Vfc"
+  },
+  {
+   "company": "beyondmeat",
+   "instance": "wd1",
+   "site": "external_careers",
+   "name": "Beyond The Plant Protein Company"
+  },
+  {
+   "company": "soti",
+   "instance": "wd3",
+   "site": "careers",
+   "name": "SOTI"
+  },
+  {
+   "company": "vfc",
+   "instance": "wd5",
+   "site": "northface_careers",
+   "name": "Vfc"
+  },
+  {
+   "company": "premierresearch",
+   "instance": "wd12",
+   "site": "premierresearch",
+   "name": "Premier Research"
+  },
+  {
+   "company": "kyriba",
+   "instance": "wd5",
+   "site": "Kyriba-Careers",
+   "name": "Kyriba"
+  },
+  {
+   "company": "unisys",
+   "instance": "wd5",
+   "site": "external",
+   "name": "Unisys"
+  },
+  {
+   "company": "fedrigoni",
+   "instance": "wd3",
+   "site": "fedrigoni",
+   "name": "fedrigoni"
+  },
+  {
+   "company": "corelab",
+   "instance": "wd12",
+   "site": "clb",
+   "name": "corelab"
+  },
+  {
+   "company": "axcelis",
+   "instance": "wd1",
+   "site": "axcelis",
+   "name": "axcelis"
+  },
+  {
+   "company": "zillow",
+   "instance": "wd5",
+   "site": "zillow_group_external",
+   "name": "Zillow"
+  },
+  {
+   "company": "canopygrowth",
+   "instance": "wd3",
+   "site": "canopy_growth_external_career_site",
+   "name": "canopygrowth"
+  },
+  {
+   "company": "immatics",
+   "instance": "wd3",
+   "site": "immatics_external",
+   "name": "immatics"
+  },
+  {
+   "company": "ppdigital",
+   "instance": "wd103",
+   "site": "isiexternal",
+   "name": "ppdigital"
+  },
+  {
+   "company": "heinz",
+   "instance": "wd1",
+   "site": "kraftheinz_careers_ur",
+   "name": "US Kraft Heinz"
+  },
+  {
+   "company": "kidsii",
+   "instance": "wd1",
+   "site": "kidsii_career_site",
+   "name": "kidsii"
+  },
+  {
+   "company": "talentmanagementsolution",
+   "instance": "wd3",
+   "site": "vestauk",
+   "name": "Jonas"
+  },
+  {
+   "company": "phinia",
+   "instance": "wd5",
+   "site": "phinia_careers",
+   "name": "phinia"
+  },
+  {
+   "company": "tollgroup",
+   "instance": "wd5",
+   "site": "tollgroup",
+   "name": "tollgroup"
+  },
+  {
+   "company": "schreiberfoods",
+   "instance": "wd115",
+   "site": "schreiber_careers",
+   "name": "schreiberfoods"
+  },
+  {
+   "company": "rbc",
+   "instance": "wd3",
+   "site": "rbcglobal1",
+   "name": "Rbc"
+  },
+  {
+   "company": "cip",
+   "instance": "wd103",
+   "site": "CIP_Careers",
+   "name": "CIP Terra Technologies"
+  },
+  {
+   "company": "madrigalpharma",
+   "instance": "wd501",
+   "site": "Madrigal",
+   "name": "Madrigalpharma"
+  },
+  {
+   "company": "biamp",
+   "instance": "wd12",
+   "site": "biamp",
+   "name": "Biamp"
+  },
+  {
+   "company": "puma",
+   "instance": "wd502",
+   "site": "Work_at_stichd",
+   "name": "PUMA"
+  },
+  {
+   "company": "stem",
+   "instance": "wd12",
+   "site": "StemInc",
+   "name": "Stem"
+  },
+  {
+   "company": "talentmanagementsolution",
+   "instance": "wd3",
+   "site": "VestaEurope",
+   "name": "Jonas"
+  },
+  {
+   "company": "alleima",
+   "instance": "wd3",
+   "site": "kanthal-jobs",
+   "name": "Alleima (Alleima Jobs)"
+  },
+  {
+   "company": "cmcmarkets",
+   "instance": "wd3",
+   "site": "cmc_markets_careers",
+   "name": "CMC Markets"
+  },
+  {
+   "company": "americanredcross",
+   "instance": "wd1",
+   "site": "American_Red_Cross_Careers",
+   "name": "Americanredcross"
+  },
+  {
+   "company": "datev",
+   "instance": "wd3",
+   "site": "ENG_DATEV",
+   "name": "Datev (Datev Careers)"
+  },
+  {
+   "company": "enzazaden",
+   "instance": "wd103",
+   "site": "enza-careers",
+   "name": "Enzazaden"
+  },
+  {
+   "company": "haier",
+   "instance": "wd3",
+   "site": "HaierEurope_Professional_Careers",
+   "name": "GE Appliances"
+  },
+  {
+   "company": "rollsroyce",
+   "instance": "wd3",
+   "site": "rrpowersystemsearlycareer",
+   "name": "Rollsroyce"
+  },
+  {
+   "company": "cryoport",
+   "instance": "wd12",
+   "site": "external",
+   "name": "Cryoport, Inc"
+  },
+  {
+   "company": "epicorsoftware",
+   "instance": "wd5",
+   "site": "epicorjobs",
+   "name": "Epicor"
+  },
+  {
+   "company": "grpr",
+   "instance": "wd3",
+   "site": "palace_jobs",
+   "name": "Grpr"
+  },
+  {
+   "company": "infios",
+   "instance": "wd502",
+   "site": "infios",
+   "name": "Infios"
+  },
+  {
+   "company": "harriscomputer",
+   "instance": "wd3",
+   "site": "1",
+   "name": "Harris"
+  },
+  {
+   "company": "generac",
+   "instance": "wd5",
+   "site": "externalcareers",
+   "name": "Generac"
+  },
+  {
+   "company": "monotype",
+   "instance": "wd1",
+   "site": "monotype",
+   "name": "Monotype"
+  },
+  {
+   "company": "manh",
+   "instance": "wd5",
+   "site": "external",
+   "name": "Manhattan Associates"
+  },
+  {
+   "company": "nwis",
+   "instance": "wd12",
+   "site": "nw",
+   "name": "Nwis"
+  },
+  {
+   "company": "moelis",
+   "instance": "wd1",
+   "site": "experienced-hires",
+   "name": "Moelis & Company (“Moelis”)"
+  },
+  {
+   "company": "millerknoll",
+   "instance": "wd1",
+   "site": "millerknoll",
+   "name": "MillerKnoll"
+  },
+  {
+   "company": "oxfordcorp",
+   "instance": "wd108",
+   "site": "Oxford_Careers",
+   "name": "Oxfordcorp"
+  },
+  {
+   "company": "omnissa",
+   "instance": "wd501",
+   "site": "omnissa_external_career_site",
+   "name": "Omnissa"
+  },
+  {
+   "company": "zoetis",
+   "instance": "wd5",
+   "site": "zoetis_intl",
+   "name": "Zoetis"
+  },
+  {
+   "company": "pjtpartners",
+   "instance": "wd1",
+   "site": "careers",
+   "name": "Pjtpartners"
+  },
+  {
+   "company": "tarkett",
+   "instance": "wd3",
+   "site": "tarkett_careers",
+   "name": "Tarkett"
+  },
+  {
+   "company": "priceline",
+   "instance": "wd1",
+   "site": "priceline",
+   "name": "Priceline"
+  },
+  {
+   "company": "theapexgroup",
+   "instance": "wd3",
+   "site": "apexgroupcareers",
+   "name": "Theapexgroup"
+  },
+  {
+   "company": "oshkoshcorporation",
+   "instance": "wd5",
+   "site": "oshkosh",
+   "name": "Oshkoshcorporation"
+  },
+  {
+   "company": "galileo",
+   "instance": "wd3",
+   "site": "european_university_cyprus_career_site",
+   "name": "Istituto Marangoni"
+  },
+  {
+   "company": "medela",
+   "instance": "wd103",
+   "site": "medela_careers",
+   "name": "medela"
+  },
+  {
+   "company": "fortra",
+   "instance": "wd12",
+   "site": "fortracareers",
+   "name": "fortra"
+  },
+  {
+   "company": "ts",
+   "instance": "wd5",
+   "site": "tishmanspeyer",
+   "name": "Ts"
+  },
+  {
+   "company": "erm",
+   "instance": "wd3",
+   "site": "erm_earlycareers",
+   "name": "Erm"
+  },
+  {
+   "company": "plugpower",
+   "instance": "wd5",
+   "site": "plug_power_inc",
+   "name": "Plug Power"
+  },
+  {
+   "company": "gafsgi",
+   "instance": "wd5",
+   "site": "bmi",
+   "name": "Gafsgi"
+  },
+  {
+   "company": "heidrick",
+   "instance": "wd1",
+   "site": "businesstalentgroup",
+   "name": "Heidrick & Struggles"
+  },
+  {
+   "company": "worldpay",
+   "instance": "wd5",
+   "site": "worldpay_external_careers_site",
+   "name": "Worldpay"
+  },
+  {
+   "company": "qdusa",
+   "instance": "wd108",
+   "site": "quantumdesigncareers",
+   "name": "qdusa"
+  },
+  {
+   "company": "wlt",
+   "instance": "wd3",
+   "site": "wl_careers",
+   "name": "wlt"
+  },
+  {
+   "company": "pjtpartners",
+   "instance": "wd1",
+   "site": "Studentevents",
+   "name": "Pjtpartners"
+  },
+  {
+   "company": "salesforce",
+   "instance": "wd12",
+   "site": "futureforce_newgradroles",
+   "name": "Slack"
+  },
+  {
+   "company": "spellmanhv",
+   "instance": "wd1",
+   "site": "spellmanhvcareers",
+   "name": "spellmanhv"
+  },
+  {
+   "company": "idexcorp",
+   "instance": "wd5",
+   "site": "thinxxs",
+   "name": "Idexcorp"
+  },
+  {
+   "company": "visa",
+   "instance": "wd5",
+   "site": "visa_early_careers",
+   "name": "Visa"
+  },
+  {
+   "company": "northerndata",
+   "instance": "wd3",
+   "site": "northerndatacareers",
+   "name": "Peak Mining"
+  },
+  {
+   "company": "allegion",
+   "instance": "wd5",
+   "site": "interflex_german",
+   "name": "Interflex (Allegion)"
+  }
+ ]
+}
