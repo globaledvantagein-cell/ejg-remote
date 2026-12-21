@@ -26,7 +26,7 @@ export const COMPANY_SLUGS = [
     // --- DISCOVERED 2026-08-04 ---
     'conclusion', 'centric', 'cz', 'bunq', 'channable', 'multisafepay',
     'holded', 'funda', 'make', 'famly', 'nmbrs', 'robovision',
-    'bamboohr', 'pay', 'gorgias', 'coursera', 'personio', 'twisto',
+    'bamboohr', 'personio', 'twisto',
 ];
 
 const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms));

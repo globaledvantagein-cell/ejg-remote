@@ -31,7 +31,6 @@ const REQUEST_TIMEOUT_MS = 20000;
 const USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)';
 
 export const COMPANY_SLUGS = [
-    'welocalize',
     'veeva',
     'crytek',
     'sonarsource',
@@ -45,56 +44,56 @@ export const COMPANY_SLUGS = [
     // --- DISCOVERED 2026-08-04 ---
     'gopuff', 'lyrahealth', 'ninjavan', 'includedhealth', 'ro', 'anchorage',
     'nium', 'zopa', 'linkedin', 'angellist', 'swordhealth', 'wealthfront',
-    'secureframe', 'neon', 'deputy', 'alloy', 'sysdig', 'loopreturns',
+    'neon', 'deputy', 'alloy', 'sysdig', 'loopreturns',
     'logrocket', 'prismic', 'boltjobs', 'brilliant', 'fundrise', 'immutable',
-    '15five', 'anyscale', 'ledger',
+    '15five',
 
     // --- DISCOVERED 2026-08-04 ---
     'distro', 'sila', 'tractian', 'aleph', 'hive', 'meesho',
     'canarytechnologies', 'emburse', 'netomi', 'captivateiq', 'porter', 'h1',
     'jobandtalent', 'glide', 'gridware', 'mable', 'swile', 'skyways',
-    'trustly', 'mashgin', 'snappr', 'superside', 'theathletic', 'frontify',
+    'mashgin', 'snappr', 'superside', 'theathletic', 'frontify',
     'pyka', 'fampay', 'proper', 'omnisend', 'bloom', 'teleo',
-    'finch', 'suger', 'nimblerx', 'tovala', 'unusual', 'blue',
-    'copia', 'mytos', 'emilabs', 'doola', 'unify', 'fleetzero',
+    'finch', 'nimblerx', 'tovala', 'unusual', 'blue',
+    'copia', 'mytos', 'emilabs', 'doola', 'fleetzero',
     'prosper', 'revi', 'younited', 'people-ai', 'zippi', 'starkbank',
     'epsilon3', 'musixmatch', 'multiplylabs', 'handoff', 'trellis', 'eternal',
-    'skio', 'verifiable', 'twodots', 'maverickx', 'plume', 'thunkable',
+    'skio', 'verifiable', 'maverickx', 'plume', 'thunkable',
     'synapticure', 'newton', 'quartzy', 'picktrace', 'evry-health', 'plexus',
-    'postera', 'smartcuts', 'bolster', 'polleverywhere', 'backerkit', 'biorender',
-    'fintual', 'shiru', 'kinter', 'livingcarbon', 'marqvision',
+    'postera', 'smartcuts', 'bolster', 'polleverywhere', 'backerkit',
+    'fintual', 'kinter', 'livingcarbon', 'marqvision',
 
     // --- DISCOVERED 2026-08-04 ---
     'deliverect', 'bloomon', 'ion', 'intersect', 'rise', 'zeta',
     'tekton', 'rigetti', 'vida', 'gemcareers', 'enable', 'voltalabs',
-    'text', 'relay', 'proof', 'sapling',
+    'text', 'proof', 'sapling',
 
     // --- DISCOVERED 2026-08-04 ---
-    'coins', 'pattern', 'life', 'protective', 'belong', 'capital',
+    'coins', 'pattern', 'life', 'protective', 'capital',
     'vacancies', 'reply', 'outreach', 'doctrine', 'rover', 'until',
     'gate', 'safe', 'dutch', 'retro', 'neighbor', 'objective',
-    'mega', 'grand', 'florence', 'factor', 'planned', 'harmony',
+    'mega', 'grand', 'florence', 'factor', 'planned',
     'instrument', 'integrate', 'cents', 'pleased', 'advocate', 'source',
-    'choose', 'fantasy', 'genesis', 'ranger', 'unlikely', 'employ',
+    'fantasy', 'genesis', 'ranger', 'employ',
     'find', 'super', 'syntax', 'nobody', 'sure', 'engine',
     'career', 'basis', 'signal', 'healthcare', 'candidate', 'retired',
-    'horizon', 'trio',
+    'horizon',
 
     // --- DISCOVERED 2026-08-04 ---
     'ajax', 'spear', 'pigment', 'disher', 'mulberry', 'lessen',
     'silhouette', 'malt', 'kepler', 'pivotal', 'dexterity', 'waterworks',
     'biggie', 'ecosystem', 'mantra', 'azul', 'promenade', 'playbook',
     'outlast', 'arcadia', 'riverdale', 'hush', 'tiberius', 'mindful',
-    'procreate', 'purvis', 'minted', 'noodle', 'pendulum', 'waterfall',
+    'procreate', 'purvis', 'minted', 'noodle', 'pendulum',
     'markham', 'gauntlet', 'raya', 'maya', 'mcgovern', 'mindy',
     'serotonin', 'centrifuge', 'teller', 'renegade', 'ladders', 'krypton',
-    'tact', 'cred', 'magnify', 'raine', 'slate', 'latch',
-    'autonomous', 'checker', 'nimbus', 'crossfit', 'tonic', 'anomaly',
-    'sesame', 'articulate', 'rupa', 'whereby', 'giddyup', 'illumination',
-    'stockpile', 'precede',
+    'tact', 'cred', 'magnify', 'raine', 'slate',
+    'checker', 'nimbus', 'crossfit', 'anomaly',
+    'sesame', 'articulate', 'whereby', 'giddyup', 'illumination',
+    'precede',
 
     // --- DISCOVERED 2026-08-05 ---
-    'fresha', 'filevine', 'lodgify', 'metabase', 'restaurant365', 'voltus',
+    'filevine', 'lodgify', 'metabase', 'restaurant365', 'voltus',
     'truv', 'immuta', 'olo', 'chownow', 'coderpad', 'findem',
     'deepgenomics', 'dwolla', 'benchsci',
 

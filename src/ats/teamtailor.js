@@ -58,14 +58,14 @@ export const COMPANY_SLUGS = [
     'constant', 'waypoint', 'dialect', 'valinktherapeutics', 'enso', 'converge',
 
     // --- DISCOVERED 2026-08-04 ---
-    'sweet', 'fresha', 'next', 'key', 'bios', 'thrive',
+    'sweet', 'next', 'key', 'bios', 'thrive',
     'loft', 'five', 'sendcloud', 'spectrocloud', 'color', 'rho',
     'dharma', 'sigma', 'anima', 'varnish-software', 'level', 'lead',
     'puzzle', 'dbt', 'lightyear', 'scalr',
 
     // --- DISCOVERED 2026-10-19 ---
     'infotreeglobalsolutions', 'letuelezioni', 'crimsoneducation', 'humana', 'mgroup', 'bdo',
-    'talentlify', 'norr', 'starship', 'jungheinrich', 'root', 'higherfrogltd',
+    'norr', 'starship', 'jungheinrich', 'root', 'higherfrogltd',
     'swile',
 ];
 
