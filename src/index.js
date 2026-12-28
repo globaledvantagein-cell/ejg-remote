@@ -42,6 +42,7 @@ import { categorizeFromTitle, buildDedupKey, normalizeCountryCode } from './remo
 import { resolveAll } from './remote/filterNormalizer.js';
 import { deriveExperienceLevelFromTitle, deriveIsEntryLevelFromTitle } from './utils/jobFields.js';
 import { runConcurrent } from './utils/concurrent.js';
+import { isTextInHtml } from './utils/jobText.js';
 
 import {
     loadAllScrapeStates,
@@ -165,6 +166,7 @@ function buildJobDocument(ats, job, sourceSlug) {
     const department = ats.extractDepartment(job) || 'N/A';
     const country = ats.extractCountry(job);
     const description = ats.extractDescription(job) || '';
+    const descriptionHtml = callOptional(ats, 'extractDescriptionHtml', job, '') || '';
     const { category, domain } = categorizeFromTitle(jobTitle, department);
 
     const experienceLevel = callOptional(ats, 'extractExperienceLevel', job)
@@ -179,8 +181,9 @@ function buildJobDocument(ats, job, sourceSlug) {
         Location: ats.extractLocation(job) || '',
         AllLocations: callOptional(ats, 'extractAllLocations', job, []) || [],
         Country: normalizeCountryCode(country),
-        Description: description,
-        DescriptionHtml: callOptional(ats, 'extractDescriptionHtml', job, '') || '',
+        // The ad's text is stored once (utils/jobText.js).
+        ...(!isTextInHtml(description, descriptionHtml) && { Description: description }),
+        DescriptionHtml: descriptionHtml,
         ApplicationURL: ats.extractURL(job),
         DirectApplyURL: callOptional(ats, 'extractDirectApplyURL', job),
         PostedDate: ats.extractPostedDate(job),
